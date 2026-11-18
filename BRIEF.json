@@ -1,0 +1,1001 @@
+{
+  "ok": true,
+  "envelope_version": "0.1",
+  "cli_version": "0.1.0",
+  "envelope_kind": "ok",
+  "data": {
+    "schema_version": "brief.v1",
+    "as_of": "2026-11-18",
+    "generated_at": "2026-11-18T21:12:08.655565833Z",
+    "sources": [
+      {
+        "name": "beads",
+        "status": "present",
+        "observed_at": "2026-11-18T16:22:16Z",
+        "staleness": "fresh",
+        "detail": "6 malformed line(s) skipped in .beads/issues.jsonl"
+      },
+      {
+        "name": "git",
+        "status": "present",
+        "observed_at": "2026-11-18T16:31:17Z",
+        "staleness": "fresh",
+        "detail": null
+      },
+      {
+        "name": "openspec",
+        "status": "present",
+        "observed_at": "2026-11-18T14:53:50.129865609Z",
+        "staleness": "fresh",
+        "detail": null
+      },
+      {
+        "name": "whisper",
+        "status": "present",
+        "observed_at": "2026-10-14T21:18:30Z",
+        "staleness": "stale",
+        "detail": null
+      },
+      {
+        "name": "curation",
+        "status": "present",
+        "observed_at": "2026-11-18T21:12:08.647748858Z",
+        "staleness": "fresh",
+        "detail": null
+      }
+    ],
+    "curation": {
+      "updated_at": "2026-11-18T21:12:08.647748858Z",
+      "confirmed_at": null
+    },
+    "purpose_lite": null,
+    "focus": [],
+    "in_flight": [
+      {
+        "id": "dont-b95h",
+        "title": "Implement Hegel property tests",
+        "status": "open",
+        "priority": 1,
+        "blocked_by": [
+          "dont-prqg"
+        ],
+        "age_days": 2,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-mpr7",
+        "title": "docs: apply README front-door standard v0.4 (§5.1)",
+        "status": "open",
+        "priority": 1,
+        "blocked_by": [],
+        "age_days": 2,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-pnx",
+        "title": "Implement Core MCP Server Mode",
+        "status": "open",
+        "priority": 1,
+        "blocked_by": [],
+        "age_days": 194,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-prqg",
+        "title": "Research: Hegel property-based testing plan (antithesis-research)",
+        "status": "open",
+        "priority": 1,
+        "blocked_by": [],
+        "age_days": 2,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-0u0",
+        "title": "Implement dont prime session-start orientation",
+        "status": "open",
+        "priority": 2,
+        "blocked_by": [],
+        "age_days": 197,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-0x6t",
+        "title": "adoption: genesis provenance footer + ManagedBlockDrift drift lint",
+        "status": "open",
+        "priority": 2,
+        "blocked_by": [],
+        "age_days": 48,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-137",
+        "title": "Implement dont import obo adapter",
+        "status": "open",
+        "priority": 2,
+        "blocked_by": [
+          "dont-3ul"
+        ],
+        "age_days": 197,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-1hc",
+        "title": "Implement dont import linkml adapter",
+        "status": "open",
+        "priority": 2,
+        "blocked_by": [
+          "dont-3ul"
+        ],
+        "age_days": 197,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-2nu",
+        "title": "Implement dont import ttl adapter",
+        "status": "open",
+        "priority": 2,
+        "blocked_by": [
+          "dont-3ul"
+        ],
+        "age_days": 197,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-3ul",
+        "title": "Implement shared import infrastructure",
+        "status": "open",
+        "priority": 2,
+        "blocked_by": [],
+        "age_days": 197,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-4j1",
+        "title": "Implement dont import ols adapter",
+        "status": "open",
+        "priority": 2,
+        "blocked_by": [
+          "dont-3ul"
+        ],
+        "age_days": 197,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-50h",
+        "title": "Implement dont import wikidata adapter",
+        "status": "open",
+        "priority": 2,
+        "blocked_by": [
+          "dont-3ul"
+        ],
+        "age_days": 197,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-5hg",
+        "title": "Implement dont mcp server mode over stdio",
+        "status": "open",
+        "priority": 2,
+        "blocked_by": [],
+        "age_days": 197,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-5p1",
+        "title": "Implement dont overlook spawn verb",
+        "status": "open",
+        "priority": 2,
+        "blocked_by": [],
+        "age_days": 197,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-6k1",
+        "title": "[TEST-COVERAGE] dont import — adapter integration test",
+        "status": "open",
+        "priority": 2,
+        "blocked_by": [],
+        "age_days": 191,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-6vv9",
+        "title": "Add dont log export and dont log import CLI subcommands",
+        "status": "open",
+        "priority": 2,
+        "blocked_by": [],
+        "age_days": 131,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-72gk",
+        "title": "Add dont doctor check for git-tracked db.cozo",
+        "status": "open",
+        "priority": 2,
+        "blocked_by": [],
+        "age_days": 131,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-867",
+        "title": "Implement dont schema and dont examples commands",
+        "status": "open",
+        "priority": 2,
+        "blocked_by": [],
+        "age_days": 197,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-8ap",
+        "title": "Implement dont guess spawn verb",
+        "status": "open",
+        "priority": 2,
+        "blocked_by": [],
+        "age_days": 197,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-8psd",
+        "title": "import: HTTP rate limiting and SSRF/URL safety checks not implemented",
+        "status": "open",
+        "priority": 2,
+        "blocked_by": [],
+        "age_days": 184,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-a2sk",
+        "title": "Add integration tests for export/import",
+        "status": "open",
+        "priority": 2,
+        "blocked_by": [],
+        "age_days": 131,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-a84",
+        "title": "Implement harness-mode detection",
+        "status": "open",
+        "priority": 2,
+        "blocked_by": [],
+        "age_days": 197,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-atn1",
+        "title": "Document export/import workflow in AGENTS.md and docs/",
+        "status": "open",
+        "priority": 2,
+        "blocked_by": [
+          "dont-6vv9",
+          "dont-cfep"
+        ],
+        "age_days": 131,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-c0y",
+        "title": "Implement dont import bioregistry adapter",
+        "status": "open",
+        "priority": 2,
+        "blocked_by": [
+          "dont-3ul"
+        ],
+        "age_days": 197,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-cfep",
+        "title": "Add git scaffolding to dont init (gitignore/gitattributes)",
+        "status": "open",
+        "priority": 2,
+        "blocked_by": [],
+        "age_days": 131,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-d3r",
+        "title": "Implement dont examples command",
+        "status": "open",
+        "priority": 2,
+        "blocked_by": [],
+        "age_days": 197,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-e7b",
+        "title": "Author Diataxis tutorial and how-to guide content for dont help",
+        "status": "open",
+        "priority": 2,
+        "blocked_by": [
+          "dont-zoc"
+        ],
+        "age_days": 197,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-g1t",
+        "title": "Implement dont import jsonld adapter",
+        "status": "open",
+        "priority": 2,
+        "blocked_by": [
+          "dont-3ul"
+        ],
+        "age_days": 197,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-ikmi",
+        "title": "coverage: tx_ids_are_unique_across_concurrent_store_instances fails deterministically under tarpaulin",
+        "status": "open",
+        "priority": 2,
+        "blocked_by": [],
+        "age_days": 48,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-kq0",
+        "title": "Implement dont why explanatory query",
+        "status": "open",
+        "priority": 2,
+        "blocked_by": [],
+        "age_days": 197,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-lei",
+        "title": "Implement spawn lifecycle: expiry, callbacks, and dont spawns command",
+        "status": "open",
+        "priority": 2,
+        "blocked_by": [],
+        "age_days": 197,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-maw",
+        "title": "Implement dont sync-docs managed block rewriting",
+        "status": "open",
+        "priority": 2,
+        "blocked_by": [],
+        "age_days": 197,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-nwck",
+        "title": "Explore feedback loop: log rejected-claim patterns to inform future research",
+        "status": "open",
+        "priority": 2,
+        "blocked_by": [],
+        "age_days": 190,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-p0ow",
+        "title": "[CLI-CONSISTENCY] Completions accuracy — output matches actual CLI surface",
+        "status": "in_progress",
+        "priority": 2,
+        "blocked_by": [],
+        "age_days": 191,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-piwl",
+        "title": "Port whisper release fixes: sync Cargo.lock, gitignore bins/dist, add locked-build CI",
+        "status": "open",
+        "priority": 2,
+        "blocked_by": [],
+        "age_days": 64,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-rws",
+        "title": "Implement dont spawns inspection command",
+        "status": "open",
+        "priority": 2,
+        "blocked_by": [
+          "dont-lei"
+        ],
+        "age_days": 197,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-rxs",
+        "title": "[CLI-CONSISTENCY] Flag naming conventions — long and short flags consistent",
+        "status": "in_progress",
+        "priority": 2,
+        "blocked_by": [],
+        "age_days": 191,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-v8n",
+        "title": "Implement dont assume spawn verb",
+        "status": "open",
+        "priority": 2,
+        "blocked_by": [],
+        "age_days": 197,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-w36",
+        "title": "Add ephemeral session wrapper for transient investigation work",
+        "status": "open",
+        "priority": 2,
+        "blocked_by": [],
+        "age_days": 191,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-w75",
+        "title": "Implement dont vocab term listing",
+        "status": "open",
+        "priority": 2,
+        "blocked_by": [],
+        "age_days": 197,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-wf5",
+        "title": "[CLI-CONSISTENCY] Required vs optional argument conventions across commands",
+        "status": "in_progress",
+        "priority": 2,
+        "blocked_by": [],
+        "age_days": 191,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-wvxc",
+        "title": "Run mine-claims on remaining repos (testaruda, miblioteca, pretender, etc.)",
+        "status": "open",
+        "priority": 2,
+        "blocked_by": [],
+        "age_days": 113,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-xou",
+        "title": "Implement dont doctor substrate health check",
+        "status": "open",
+        "priority": 2,
+        "blocked_by": [],
+        "age_days": 197,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-zoc",
+        "title": "Implement dont help command with Diataxis structure and topics",
+        "status": "open",
+        "priority": 2,
+        "blocked_by": [],
+        "age_days": 197,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-zum",
+        "title": "Implement dont import openalex adapter",
+        "status": "open",
+        "priority": 2,
+        "blocked_by": [
+          "dont-3ul"
+        ],
+        "age_days": 197,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-0mxq",
+        "title": "[PORTABILITY] Cross-platform assumptions",
+        "status": "open",
+        "priority": 3,
+        "blocked_by": [],
+        "age_days": 191,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-2unl",
+        "title": "[MISSING-SPEC] evidence drift detection: drift definition and detection algorithm not specced",
+        "status": "open",
+        "priority": 3,
+        "blocked_by": [],
+        "age_days": 191,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-36t",
+        "title": "[MISSING-SPEC] completions --json: envelope format for completions not specced",
+        "status": "open",
+        "priority": 3,
+        "blocked_by": [],
+        "age_days": 191,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-3png",
+        "title": "Docs: `docs/status.md` incorrectly lists `dont import linkml` as not built",
+        "status": "open",
+        "priority": 3,
+        "blocked_by": [],
+        "age_days": 110,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-419p",
+        "title": "[REFACTOR] Extract shared test helpers to tests/common.rs",
+        "status": "open",
+        "priority": 3,
+        "blocked_by": [],
+        "age_days": 190,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-5doz",
+        "title": "`dont stats --session <id>` always returns \"not yet implemented\"",
+        "status": "open",
+        "priority": 3,
+        "blocked_by": [],
+        "age_days": 110,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-5s9x",
+        "title": "openspec 1.x upgrade blocked: 33 validation failures under @fission-ai/openspec@1.14.2",
+        "status": "open",
+        "priority": 3,
+        "blocked_by": [],
+        "age_days": 33,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-6077",
+        "title": "[MISSING-SPEC] config block inheritance: override precedence rules not specced",
+        "status": "open",
+        "priority": 3,
+        "blocked_by": [],
+        "age_days": 191,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-72yi",
+        "title": "[MISSING-SPEC] term label SK11 format: format definition lives in code, not spec",
+        "status": "open",
+        "priority": 3,
+        "blocked_by": [],
+        "age_days": 191,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-7oif",
+        "title": "`flock()`-based lock silently non-exclusive within single process",
+        "status": "open",
+        "priority": 3,
+        "blocked_by": [],
+        "age_days": 110,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-7wp4",
+        "title": "[MISSING-SPEC] store file format: event log on-disk format not specced",
+        "status": "open",
+        "priority": 3,
+        "blocked_by": [],
+        "age_days": 191,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-8m5y",
+        "title": "[MISSING-SPEC] atom lifecycle: create/dismiss/status transitions not specced",
+        "status": "open",
+        "priority": 3,
+        "blocked_by": [],
+        "age_days": 191,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-9xt",
+        "title": "[MISSING-SPEC] dont prime: orientation command lacks spec document",
+        "status": "open",
+        "priority": 3,
+        "blocked_by": [],
+        "age_days": 191,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-a0un",
+        "title": "[MISSING-SPEC] harness mode detection: detection mechanism not specced",
+        "status": "open",
+        "priority": 3,
+        "blocked_by": [],
+        "age_days": 191,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-a3uh",
+        "title": "[MISSING-SPEC] rule test framework: rules test command spec missing",
+        "status": "open",
+        "priority": 3,
+        "blocked_by": [],
+        "age_days": 191,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-d8jf",
+        "title": "[DX] dont check should distinguish vacuous pass (no claims) from grounded pass",
+        "status": "open",
+        "priority": 3,
+        "blocked_by": [],
+        "age_days": 64,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-fslk",
+        "title": "pre-commit end-of-file-fixer trips ARG_MAX on large staged sets",
+        "status": "open",
+        "priority": 3,
+        "blocked_by": [],
+        "age_days": 0,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-gihc",
+        "title": "Add --dry-run support to dont log import",
+        "status": "open",
+        "priority": 3,
+        "blocked_by": [
+          "dont-6vv9"
+        ],
+        "age_days": 131,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-hbry",
+        "title": "[PERFORMANCE] Binary size regression",
+        "status": "open",
+        "priority": 3,
+        "blocked_by": [],
+        "age_days": 191,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-hp6o",
+        "title": "[MISSING-SPEC] mode tracking: mode change recording spec missing",
+        "status": "open",
+        "priority": 3,
+        "blocked_by": [],
+        "age_days": 191,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-i0a4",
+        "title": "[MISSING-SPEC] evidence locator anchor syntax: anchor format not fully specced",
+        "status": "open",
+        "priority": 3,
+        "blocked_by": [],
+        "age_days": 191,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-jrbs",
+        "title": "[MISSING-SPEC] claim structure validation: structural rules not specced separately",
+        "status": "open",
+        "priority": 3,
+        "blocked_by": [],
+        "age_days": 191,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-k4rr",
+        "title": "`dont-grill` skill pack referenced in `dont prime` output without install instructions",
+        "status": "open",
+        "priority": 3,
+        "blocked_by": [],
+        "age_days": 110,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-nqj4",
+        "title": "[MISSING-SPEC] hypothesis assessment: assessment criteria and workflow not specced",
+        "status": "open",
+        "priority": 3,
+        "blocked_by": [],
+        "age_days": 191,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-ocoy",
+        "title": "[MISSING-SPEC] stdin batch processing: stdin pipe behavior not specced",
+        "status": "open",
+        "priority": 3,
+        "blocked_by": [],
+        "age_days": 191,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-ugp5",
+        "title": "[CODE-QUALITY] dangling_definition rule: add reverse-index scan for unused term definitions",
+        "status": "open",
+        "priority": 3,
+        "blocked_by": [],
+        "age_days": 190,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-x7d9",
+        "title": "Two `[[bin]]` entries pointing to same `src/main.rs` — double compilation warning",
+        "status": "open",
+        "priority": 3,
+        "blocked_by": [],
+        "age_days": 110,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-z9c4",
+        "title": "[PERFORMANCE] Memory ceiling for large event logs",
+        "status": "open",
+        "priority": 3,
+        "blocked_by": [],
+        "age_days": 191,
+        "reason": null,
+        "confirmed_at": null
+      }
+    ],
+    "blocked": [
+      {
+        "id": "dont-b95h",
+        "title": "Implement Hegel property tests",
+        "status": "open",
+        "priority": 1,
+        "blocked_by": [
+          "dont-prqg"
+        ],
+        "age_days": 2,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-137",
+        "title": "Implement dont import obo adapter",
+        "status": "open",
+        "priority": 2,
+        "blocked_by": [
+          "dont-3ul"
+        ],
+        "age_days": 197,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-1hc",
+        "title": "Implement dont import linkml adapter",
+        "status": "open",
+        "priority": 2,
+        "blocked_by": [
+          "dont-3ul"
+        ],
+        "age_days": 197,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-2nu",
+        "title": "Implement dont import ttl adapter",
+        "status": "open",
+        "priority": 2,
+        "blocked_by": [
+          "dont-3ul"
+        ],
+        "age_days": 197,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-4j1",
+        "title": "Implement dont import ols adapter",
+        "status": "open",
+        "priority": 2,
+        "blocked_by": [
+          "dont-3ul"
+        ],
+        "age_days": 197,
+        "reason": null,
+        "confirmed_at": null
+      }
+    ],
+    "next": [
+      {
+        "id": "dont-mpr7",
+        "title": "docs: apply README front-door standard v0.4 (§5.1)",
+        "status": "open",
+        "priority": 1,
+        "blocked_by": [],
+        "age_days": 2,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-pnx",
+        "title": "Implement Core MCP Server Mode",
+        "status": "open",
+        "priority": 1,
+        "blocked_by": [],
+        "age_days": 194,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-prqg",
+        "title": "Research: Hegel property-based testing plan (antithesis-research)",
+        "status": "open",
+        "priority": 1,
+        "blocked_by": [],
+        "age_days": 2,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-0u0",
+        "title": "Implement dont prime session-start orientation",
+        "status": "open",
+        "priority": 2,
+        "blocked_by": [],
+        "age_days": 197,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "dont-0x6t",
+        "title": "adoption: genesis provenance footer + ManagedBlockDrift drift lint",
+        "status": "open",
+        "priority": 2,
+        "blocked_by": [],
+        "age_days": 48,
+        "reason": null,
+        "confirmed_at": null
+      }
+    ],
+    "parked": [],
+    "needs_retriage": [],
+    "recent": [
+      {
+        "sha": "6450ac0fe39d45ce68a2e279eefe4e38e4cc3c59",
+        "committed_at": "2026-11-18T16:31:17Z",
+        "subject": "test: always init the testaruda store before exec",
+        "outcome": null
+      },
+      {
+        "sha": "83f4156b0e7cc5f2b60b531724d8215a8508591c",
+        "committed_at": "2026-11-18T16:22:28Z",
+        "subject": "beads: file the end-of-file-fixer ARG_MAX defect",
+        "outcome": null
+      },
+      {
+        "sha": "4a7ef7f1c6b49225c9e9a14cfb7815465ed604eb",
+        "committed_at": "2026-11-18T16:20:54Z",
+        "subject": "ci: install the pinned testaruda that 'just test' runs",
+        "outcome": null
+      },
+      {
+        "sha": "a177892bcddefd2c8c1d2c0f79d489cc65583cdd",
+        "committed_at": "2026-11-18T16:02:36Z",
+        "subject": "chore(gates): record the gate commands in .ddl/config.toml",
+        "outcome": null
+      },
+      {
+        "sha": "ac4a0a0c0e4295e6e8c18411309e8b6508263142",
+        "committed_at": "2026-11-18T15:59:54Z",
+        "subject": "chore(gates): render the managed gate blocks from .ddl/config.toml",
+        "outcome": null
+      }
+    ],
+    "health": {
+      "status": "amber",
+      "basis": "signals",
+      "signals": [
+        {
+          "kind": "orphan_commits",
+          "reason": "13 commits in the 14-day window link no tracker id or open work-item path: 217608271fd6870566107e1f955cde2162f67fe0 (docs: file README front-door and release tickets); 327b52e1b4265ed5659d2f68bca6e15ce81d13cb (docs(brief): pretender debt fix brief (dont) — orchestrator artifact); 4a7ef7f1c6b49225c9e9a14cfb7815465ed604eb (ci: install the pinned testaruda that 'just test' runs); 6450ac0fe39d45ce68a2e279eefe4e38e4cc3c59 (test: always init the testaruda store before exec); 68618ed1b3c3b9bf932994141cff25d566ddb4df (chore(openspec): make change deltas plain; migrate project.md; pin 2.1.0); 83f4156b0e7cc5f2b60b531724d8215a8508591c (beads: file the end-of-file-fixer ARG_MAX defect); 998c4e8cbc6491fdfeac273df8538a60dab518a1 (release: 0.4.2 — the binary reports the version the tag names); a011e747cc3b855765a1966bfa21b56721e47057 (docs: apply issue-review fixes to README/release tickets); a177892bcddefd2c8c1d2c0f79d489cc65583cdd (chore(gates): record the gate commands in .ddl/config.toml); a769d642826d4d230edc1ff87c27c89052a7104e (chore(openspec): adopt the 2.1 artifact layout); ac4a0a0c0e4295e6e8c18411309e8b6508263142 (chore(gates): render the managed gate blocks from .ddl/config.toml); df1ce2cb5a026350354e648503c6db295d2679b2 (test(testaruda): stop routing .py at a pytest adapter with no suite); e38d8187729b4fed00c18fb1fe943d041b126a0c (docs: apply issue-review fixes to README/release tickets)"
+        },
+        {
+          "kind": "spec_change_without_bead",
+          "reason": "openspec changes link no tracker id: `add-eval-readiness` changed 0 days ago, `add-log-sync` changed 0 days ago, `add-managed-agent-skills` changed 0 days ago, `add-mdbook-docs-site` changed 0 days ago, `add-wasm-claims-query` changed 0 days ago"
+        }
+      ],
+      "owner": null,
+      "reason": "orphan_commits: 13 commits in the 14-day window link no tracker id or open work-item path: 217608271fd6870566107e1f955cde2162f67fe0 (docs: file README front-door and release tickets); 327b52e1b4265ed5659d2f68bca6e15ce81d13cb (docs(brief): pretender debt fix brief (dont) — orchestrator artifact); 4a7ef7f1c6b49225c9e9a14cfb7815465ed604eb (ci: install the pinned testaruda that 'just test' runs); 6450ac0fe39d45ce68a2e279eefe4e38e4cc3c59 (test: always init the testaruda store before exec); 68618ed1b3c3b9bf932994141cff25d566ddb4df (chore(openspec): make change deltas plain; migrate project.md; pin 2.1.0); 83f4156b0e7cc5f2b60b531724d8215a8508591c (beads: file the end-of-file-fixer ARG_MAX defect); 998c4e8cbc6491fdfeac273df8538a60dab518a1 (release: 0.4.2 — the binary reports the version the tag names); a011e747cc3b855765a1966bfa21b56721e47057 (docs: apply issue-review fixes to README/release tickets); a177892bcddefd2c8c1d2c0f79d489cc65583cdd (chore(gates): record the gate commands in .ddl/config.toml); a769d642826d4d230edc1ff87c27c89052a7104e (chore(openspec): adopt the 2.1 artifact layout); ac4a0a0c0e4295e6e8c18411309e8b6508263142 (chore(gates): render the managed gate blocks from .ddl/config.toml); df1ce2cb5a026350354e648503c6db295d2679b2 (test(testaruda): stop routing .py at a pytest adapter with no suite); e38d8187729b4fed00c18fb1fe943d041b126a0c (docs: apply issue-review fixes to README/release tickets); spec_change_without_bead: openspec changes link no tracker id: `add-eval-readiness` changed 0 days ago, `add-log-sync` changed 0 days ago, `add-managed-agent-skills` changed 0 days ago, `add-mdbook-docs-site` changed 0 days ago, `add-wasm-claims-query` changed 0 days ago"
+    },
+    "truncation": {
+      "applied": true,
+      "omitted_counts": {
+        "blocked": 8,
+        "next": 52,
+        "recent": 195
+      }
+    },
+    "head_sha": "6450ac0fe39d45ce68a2e279eefe4e38e4cc3c59",
+    "source_hash": "fbeb2c017e743c5cfec3ec0ffa7a1725f82de845c846ad9808c8e152e2efbe9c",
+    "warnings": [
+      {
+        "source": "beads",
+        "code": "beads_parse_error",
+        "detail": "6 malformed line(s) skipped in .beads/issues.jsonl"
+      }
+    ]
+  },
+  "warnings": [],
+  "hints": [],
+  "meta": {
+    "duration_ms": 0,
+    "tx": null,
+    "request_id": null
+  }
+}
