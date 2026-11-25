@@ -18,5 +18,9 @@ extend-exclude = [
   ".wai/",
   ".agents/",
   "0-*.md",
-  "theme/charly.css"
+  "theme/charly.css",
+  # Generated from beads issue data by `dont brief` — issue ids like
+  # dont-7oif are opaque tokens, not prose to spell-check.
+  "BRIEF.md",
+  "BRIEF.json"
 ]
