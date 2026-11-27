@@ -1321,6 +1321,7 @@ fn emit_error_no_exit(err: ErrorResult, warnings: Vec<Warning>, code: i32) -> i3
             exit: code,
             footer: scratch_footer,
             kind: err_code,
+            ..Default::default()
         };
         scratch::write_scratch_best_effort("dont", &record);
     }

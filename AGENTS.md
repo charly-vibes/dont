@@ -12,6 +12,21 @@
 <!-- provenance: generator=podras version=0.13.2 source=PODRAS sha=1ace28e8 -->
 <!-- PODRAS:END -->
 
+## PRIMARY OBJECTIVE
+
+**dont** will enable developers running autonomous LLM agents to keep
+ungrounded claims out of their merged record by cutting the share of claims
+merged in unverified or doubted status to 0% within 30 days of wiring
+`dont check` into CI, as measured by `dont list` claim statuses at merge
+time, compared to the pre-`dont` baseline in which 100% of agent claims
+entered the record unverified.
+
+**Kill criteria:** **Test** (dont maintainer, per `bd`) reviews this on
+**2027-01-27**: if the share of claims merged in unverified or doubted status
+is still above 0% after any project has run `dont check` in CI for a full 30
+days, the value proposition is falsified — simplify the grounding discipline
+per the existing 30-day retrospective rule or retire `dont`.
+
 <!-- BEADS:START -->
 <!-- BEGIN BEADS INTEGRATION v:1 profile:minimal hash:ca08a54f -->
 ## Beads Issue Tracker
@@ -268,3 +283,18 @@ Commands:
 - **Full suite**: `just test-full` is the plain cargo test run. The push
   gate remains lefthook pre-push (testaruda select/exec + the other
   gates); selection is for fast feedback, never a gate substitute.
+
+## PRIMARY OBJECTIVE (echo)
+
+**dont** will enable developers running autonomous LLM agents to keep
+ungrounded claims out of their merged record by cutting the share of claims
+merged in unverified or doubted status to 0% within 30 days of wiring
+`dont check` into CI, as measured by `dont list` claim statuses at merge
+time, compared to the pre-`dont` baseline in which 100% of agent claims
+entered the record unverified.
+
+**Kill criteria:** **Test** (dont maintainer, per `bd`) reviews this on
+**2027-01-27**: if the share of claims merged in unverified or doubted status
+is still above 0% after any project has run `dont check` in CI for a full 30
+days, the value proposition is falsified — simplify the grounding discipline
+per the existing 30-day retrospective rule or retire `dont`.

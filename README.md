@@ -10,10 +10,19 @@
 
 # dont
 
-> **Why:** autonomous LLM agents assert claims they never grounded — hallucinated
-> facts compound silently across a session. dont forces epistemic discipline:
-> claims must be flagged, grounded, and concluded before the agent may act on
-> them, enforced as a hard gate in its own and other tools' CI.
+> **Why:** **dont** will enable developers running autonomous LLM agents to keep
+> ungrounded claims out of their merged record by cutting the share of claims
+> merged in unverified or doubted status to 0% within 30 days of wiring
+> `dont check` into CI, as measured by `dont list` claim statuses at merge
+> time, compared to the pre-`dont` baseline in which 100% of agent claims
+> entered the record unverified.
+>
+> **Kill criteria:** **Test** (dont maintainer, per `bd`) reviews this on
+> **2027-01-27**: if the share of claims merged in unverified or doubted status
+> is still above 0% after any project has run `dont check` in CI for a full 30
+> days, the value proposition is falsified — simplify the grounding discipline
+> per the existing 30-day retrospective rule or retire `dont`.
+>
 > **Status:** [beta](docs/src/status.md) · check/define/flag/conclude shipped · [Motivation & design](docs/src/index.md) · [charly-vibes Tool Ecosystem](https://charly-vibes.github.io/dulce-de-leche/ecosystem-map.html)
 `dont` is a Rust CLI for forcing epistemic discipline in autonomous LLM workflows.
 

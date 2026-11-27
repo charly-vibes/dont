@@ -1,8 +1,10 @@
-//! Structured CLI output envelope.
+//! Thin dont façade over `genesis::envelope` 0.14.
 //!
-//! Re-exports shared types from `genesis::envelope` while preserving
-//! dont's `envelope_version` ("0.2") contract and dont-specific
-//! `EnvelopeKind` variants.
+//! The former full fork of the envelope module is gone: shared types
+//! (`Meta`, `Warning`, `ErrorResult`, …) and author tracking are re-exported
+//! from `genesis::envelope`, and the envelope protocol version is passed
+//! explicitly at construction (genesis-la4 — genesis no longer hardcodes an
+//! `ENVELOPE_VERSION` for downstream tools).
 //!
 //! ## Contract (envelope_version 0.2)
 //!
@@ -11,41 +13,25 @@
 //! `envelope_version` must be `"0.2"` for backward compatibility with
 //! consumers that depend on the dont envelope shape.
 
-pub use genesis::envelope::{ErrorResult, HintEntry, Meta, RemediationEntry, UnmetClause, Warning};
-
-use std::sync::OnceLock;
+pub use genesis::envelope::{
+    EnvelopeKind as GenesisEnvelopeKind, ErrorResult, HintEntry, Meta, RemediationEntry,
+    UnmetClause, Warning, current_author, set_author,
+};
 
 use serde::{Deserialize, Serialize};
 
-/// Local author tracking mirroring genesis's private `CURRENT_AUTHOR`.
-///
-/// Genesis's `current_author()` is private, so we maintain a local copy
-/// for constructing [`Meta`] in our wrapper types. If genesis ever makes
-/// `current_author()` public, this local copy and the wrapper `set_author`
-/// can be removed in favor of a direct re-export.
-static CURRENT_AUTHOR: OnceLock<String> = OnceLock::new();
-
-/// Wrap genesis's `set_author` to also set the local copy.
-///
-/// Both copies are set so that code using `genesis::envelope::set_author`
-/// directly (if any) stays in sync.
-pub fn set_author(author: String) {
-    let _ = CURRENT_AUTHOR.set(author.clone());
-    genesis::envelope::set_author(author);
-}
-
-fn current_author() -> Option<String> {
-    CURRENT_AUTHOR.get().cloned()
-}
-
 /// Envelope protocol version — dont maintains "0.2" for backward compatibility.
+///
+/// Passed explicitly to every [`Envelope`] constructor; never derived from
+/// genesis's own version.
 pub const ENVELOPE_VERSION: &str = "0.2";
 
 /// Discriminator for the kind of data carried in the envelope.
 ///
-/// dont-specific variants preserved for backward compatibility with
-/// the existing command surface. Genesis's generic `EnvelopeKind`
-/// is not used directly; this local enum is the canonical one.
+/// dont-specific variants preserved for byte-identical public output with the
+/// pre-0.14 command surface (genesis generalized these to generic kinds).
+/// Use [`EnvelopeKind::genesis`] when a genesis generic kind is needed; the
+/// serialized form of this enum remains the canonical dont wire values.
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(rename_all = "snake_case")]
 pub enum EnvelopeKind {
@@ -74,10 +60,40 @@ pub enum EnvelopeKind {
     Check,
 }
 
+impl EnvelopeKind {
+    /// Map onto genesis's generic [`GenesisEnvelopeKind`] for interop with
+    /// genesis-side tooling that speaks only generic kinds.
+    pub fn genesis(self) -> GenesisEnvelopeKind {
+        match self {
+            Self::Doctor => GenesisEnvelopeKind::Doctor,
+            Self::Version => GenesisEnvelopeKind::Version,
+            Self::Stats => GenesisEnvelopeKind::Stats,
+            Self::Error => GenesisEnvelopeKind::Error,
+            Self::Empty => GenesisEnvelopeKind::Empty,
+            Self::Check | Self::EvidenceCheck => GenesisEnvelopeKind::Check,
+            Self::Claims
+            | Self::TermList
+            | Self::Events
+            | Self::RuleList
+            | Self::EvalExport
+            | Self::All => GenesisEnvelopeKind::List,
+            Self::Claim
+            | Self::Term
+            | Self::Rule
+            | Self::RuleResult
+            | Self::Prime
+            | Self::Why
+            | Self::DontExplain
+            | Self::DontCompletions => GenesisEnvelopeKind::Ok,
+        }
+    }
+}
+
 /// The universal CLI output envelope.
 ///
-/// Structurally identical to `genesis::envelope::Envelope` but uses
-/// dont's local `EnvelopeKind` enum and version constants.
+/// Uses dont's own `envelope_version` ("0.2") and `cli_version`, both stamped
+/// explicitly at construction; all shared field types come from
+/// `genesis::envelope`.
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Envelope<T: Serialize> {
     pub ok: bool,
@@ -101,6 +117,17 @@ impl<T: Serialize> Envelope<T> {
         warnings: Vec<Warning>,
         hints: Vec<HintEntry>,
     ) -> Self {
+        Self::success_with_tx(cli_version, kind, data, warnings, hints, None)
+    }
+
+    pub fn success_with_tx(
+        cli_version: &str,
+        kind: EnvelopeKind,
+        data: T,
+        warnings: Vec<Warning>,
+        hints: Vec<HintEntry>,
+        tx: Option<u64>,
+    ) -> Self {
         Self {
             ok: true,
             envelope_version: ENVELOPE_VERSION.to_string(),
@@ -112,24 +139,11 @@ impl<T: Serialize> Envelope<T> {
             ephemeral: None,
             meta: Meta {
                 duration_ms: 0,
-                tx: None,
+                tx,
                 request_id: None,
                 author: current_author(),
             },
         }
-    }
-
-    pub fn success_with_tx(
-        cli_version: &str,
-        kind: EnvelopeKind,
-        data: T,
-        warnings: Vec<Warning>,
-        hints: Vec<HintEntry>,
-        tx: Option<u64>,
-    ) -> Self {
-        let mut env = Self::success(cli_version, kind, data, warnings, hints);
-        env.meta.tx = tx;
-        env
     }
 }
 
