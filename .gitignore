@@ -72,3 +72,10 @@ docs/src/https:/
 !.pretender/history/
 .pretender/history/*
 !.pretender/history/last-findings.json
+
+# tool data dirs (managed by `ddl init --gates`)
+.pretender/
+
+# ddl: tracked beads export negates the global ignore (DDL-9kz.2)
+!.beads/
+.beads/embeddeddolt/

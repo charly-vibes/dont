@@ -1,0 +1,2594 @@
+{
+  "ok": true,
+  "envelope_version": "0.1",
+  "schema_version": "repo-status.v1",
+  "generated_at": "2026-12-01T21:58:09.698688559+00:00",
+  "header": "Repo status record — produced by ddl (ddl status --refresh); the generated_at timestamp is the write stamp of this record, and this file (.ddl/status.json) is the single source of truth for repo status. Hand-written status documents are not authoritative.",
+  "data": {
+    "feeds": [
+      {
+        "name": "podras",
+        "observed_at": "2026-12-01T21:58:08.051920714+00:00",
+        "staleness": "stale",
+        "payload": {
+          "cli_version": "0.3.1",
+          "data": {
+            "as_of": "2026-12-01",
+            "blocked": [
+              {
+                "age_days": 15,
+                "blocked_by": [
+                  "dont-prqg"
+                ],
+                "confirmed_at": null,
+                "id": "dont-b95h",
+                "priority": 1,
+                "reason": null,
+                "status": "open",
+                "title": "Implement Hegel property tests"
+              },
+              {
+                "age_days": 6,
+                "blocked_by": [
+                  "dont-gwx9.1"
+                ],
+                "confirmed_at": null,
+                "id": "dont-gwx9.5",
+                "priority": 1,
+                "reason": null,
+                "status": "open",
+                "title": "kaya record gates: hooks, CI parity, record-lag"
+              },
+              {
+                "age_days": 6,
+                "blocked_by": [
+                  "dont-gwx9.5"
+                ],
+                "confirmed_at": null,
+                "id": "dont-gwx9.6",
+                "priority": 1,
+                "reason": null,
+                "status": "open",
+                "title": "kaya publication: generated dossier in docs + link check"
+              },
+              {
+                "age_days": 6,
+                "blocked_by": [
+                  "dont-gwx9.6"
+                ],
+                "confirmed_at": null,
+                "id": "dont-gwx9.7",
+                "priority": 1,
+                "reason": null,
+                "status": "open",
+                "title": "kaya SSOT cutover: versions.ddl.toml pin + duplicate-doc retirement"
+              },
+              {
+                "age_days": 210,
+                "blocked_by": [
+                  "dont-3ul"
+                ],
+                "confirmed_at": null,
+                "id": "dont-137",
+                "priority": 2,
+                "reason": null,
+                "status": "open",
+                "title": "Implement dont import obo adapter"
+              }
+            ],
+            "curation": {
+              "confirmed_at": null,
+              "updated_at": "2026-11-18T21:12:08.647748858Z"
+            },
+            "focus": [],
+            "generated_at": "2026-12-01T21:58:07.974235936Z",
+            "head_sha": "3eb75f500d112b15e8408df58f7724cbbd66f91b",
+            "health": {
+              "basis": "signals",
+              "owner": null,
+              "reason": "orphan_commits: 12 commits in the 14-day window link no tracker id or open work-item path: 1f8f24c0fd08d9393bbb83ef0ede3f362e5b09da (fix(lint): exclude generated brief files from typos); 3eb75f500d112b15e8408df58f7724cbbd66f91b (feat(release): attach wild contract bundle to releases (bd wild-0tk)); 4a7ef7f1c6b49225c9e9a14cfb7815465ed604eb (ci: install the pinned testaruda that 'just test' runs); 5a08d77fbd3b296693aa8e5e18935a1a0b4c8749 (refactor(envelope): delete envelope fork, use genesis::envelope 0.14 with caller-supplied versions (genesis-la4)); 6450ac0fe39d45ce68a2e279eefe4e38e4cc3c59 (test: always init the testaruda store before exec); 68618ed1b3c3b9bf932994141cff25d566ddb4df (chore(openspec): make change deltas plain; migrate project.md; pin 2.1.0); 83f4156b0e7cc5f2b60b531724d8215a8508591c (beads: file the end-of-file-fixer ARG_MAX defect); a177892bcddefd2c8c1d2c0f79d489cc65583cdd (chore(gates): record the gate commands in .ddl/config.toml); a71ce96a95ca2b3f76b7219a7f11b4b2e6a9390e (chore: dogfood podras — managed block, curation scaffold, committed brief); a769d642826d4d230edc1ff87c27c89052a7104e (chore(openspec): adopt the 2.1 artifact layout); ac4a0a0c0e4295e6e8c18411309e8b6508263142 (chore(gates): render the managed gate blocks from .ddl/config.toml); df1ce2cb5a026350354e648503c6db295d2679b2 (test(testaruda): stop routing .py at a pytest adapter with no suite); spec_change_without_bead: openspec changes link no tracker id: `add-eval-readiness` changed 13 days ago, `add-log-sync` changed 13 days ago, `add-managed-agent-skills` changed 13 days ago, `add-mdbook-docs-site` changed 13 days ago, `add-wasm-claims-query` changed 13 days ago",
+              "signals": [
+                {
+                  "kind": "orphan_commits",
+                  "reason": "12 commits in the 14-day window link no tracker id or open work-item path: 1f8f24c0fd08d9393bbb83ef0ede3f362e5b09da (fix(lint): exclude generated brief files from typos); 3eb75f500d112b15e8408df58f7724cbbd66f91b (feat(release): attach wild contract bundle to releases (bd wild-0tk)); 4a7ef7f1c6b49225c9e9a14cfb7815465ed604eb (ci: install the pinned testaruda that 'just test' runs); 5a08d77fbd3b296693aa8e5e18935a1a0b4c8749 (refactor(envelope): delete envelope fork, use genesis::envelope 0.14 with caller-supplied versions (genesis-la4)); 6450ac0fe39d45ce68a2e279eefe4e38e4cc3c59 (test: always init the testaruda store before exec); 68618ed1b3c3b9bf932994141cff25d566ddb4df (chore(openspec): make change deltas plain; migrate project.md; pin 2.1.0); 83f4156b0e7cc5f2b60b531724d8215a8508591c (beads: file the end-of-file-fixer ARG_MAX defect); a177892bcddefd2c8c1d2c0f79d489cc65583cdd (chore(gates): record the gate commands in .ddl/config.toml); a71ce96a95ca2b3f76b7219a7f11b4b2e6a9390e (chore: dogfood podras — managed block, curation scaffold, committed brief); a769d642826d4d230edc1ff87c27c89052a7104e (chore(openspec): adopt the 2.1 artifact layout); ac4a0a0c0e4295e6e8c18411309e8b6508263142 (chore(gates): render the managed gate blocks from .ddl/config.toml); df1ce2cb5a026350354e648503c6db295d2679b2 (test(testaruda): stop routing .py at a pytest adapter with no suite)"
+                },
+                {
+                  "kind": "spec_change_without_bead",
+                  "reason": "openspec changes link no tracker id: `add-eval-readiness` changed 13 days ago, `add-log-sync` changed 13 days ago, `add-managed-agent-skills` changed 13 days ago, `add-mdbook-docs-site` changed 13 days ago, `add-wasm-claims-query` changed 13 days ago"
+                }
+              ],
+              "status": "amber"
+            },
+            "in_flight": [
+              {
+                "age_days": 15,
+                "blocked_by": [
+                  "dont-prqg"
+                ],
+                "confirmed_at": null,
+                "id": "dont-b95h",
+                "priority": 1,
+                "reason": null,
+                "status": "open",
+                "title": "Implement Hegel property tests"
+              },
+              {
+                "age_days": 6,
+                "blocked_by": [],
+                "confirmed_at": null,
+                "id": "dont-gwx9",
+                "priority": 1,
+                "reason": null,
+                "status": "open",
+                "title": "Adopt kaya: research record as the single source of truth"
+              },
+              {
+                "age_days": 6,
+                "blocked_by": [],
+                "confirmed_at": null,
+                "id": "dont-gwx9.1",
+                "priority": 1,
+                "reason": null,
+                "status": "open",
+                "title": "Bootstrap kaya record: inventory, seed, capture recipe, kaya check green locally"
+              },
+              {
+                "age_days": 6,
+                "blocked_by": [
+                  "dont-gwx9.1"
+                ],
+                "confirmed_at": null,
+                "id": "dont-gwx9.5",
+                "priority": 1,
+                "reason": null,
+                "status": "open",
+                "title": "kaya record gates: hooks, CI parity, record-lag"
+              },
+              {
+                "age_days": 6,
+                "blocked_by": [
+                  "dont-gwx9.5"
+                ],
+                "confirmed_at": null,
+                "id": "dont-gwx9.6",
+                "priority": 1,
+                "reason": null,
+                "status": "open",
+                "title": "kaya publication: generated dossier in docs + link check"
+              },
+              {
+                "age_days": 6,
+                "blocked_by": [
+                  "dont-gwx9.6"
+                ],
+                "confirmed_at": null,
+                "id": "dont-gwx9.7",
+                "priority": 1,
+                "reason": null,
+                "status": "open",
+                "title": "kaya SSOT cutover: versions.ddl.toml pin + duplicate-doc retirement"
+              },
+              {
+                "age_days": 4,
+                "blocked_by": [],
+                "confirmed_at": null,
+                "id": "dont-k55o",
+                "priority": 1,
+                "reason": null,
+                "status": "in_progress",
+                "title": "P1: Upgrade value proposition to falsifiable VP in README, AGENTS.md, openspec"
+              },
+              {
+                "age_days": 15,
+                "blocked_by": [],
+                "confirmed_at": null,
+                "id": "dont-mpr7",
+                "priority": 1,
+                "reason": null,
+                "status": "open",
+                "title": "docs: apply README front-door standard v0.4 (§5.1)"
+              },
+              {
+                "age_days": 207,
+                "blocked_by": [],
+                "confirmed_at": null,
+                "id": "dont-pnx",
+                "priority": 1,
+                "reason": null,
+                "status": "open",
+                "title": "Implement Core MCP Server Mode"
+              },
+              {
+                "age_days": 15,
+                "blocked_by": [],
+                "confirmed_at": null,
+                "id": "dont-prqg",
+                "priority": 1,
+                "reason": null,
+                "status": "open",
+                "title": "Research: Hegel property-based testing plan (antithesis-research)"
+              },
+              {
+                "age_days": 210,
+                "blocked_by": [],
+                "confirmed_at": null,
+                "id": "dont-0u0",
+                "priority": 2,
+                "reason": null,
+                "status": "open",
+                "title": "Implement dont prime session-start orientation"
+              },
+              {
+                "age_days": 61,
+                "blocked_by": [],
+                "confirmed_at": null,
+                "id": "dont-0x6t",
+                "priority": 2,
+                "reason": null,
+                "status": "open",
+                "title": "adoption: genesis provenance footer + ManagedBlockDrift drift lint"
+              },
+              {
+                "age_days": 210,
+                "blocked_by": [
+                  "dont-3ul"
+                ],
+                "confirmed_at": null,
+                "id": "dont-137",
+                "priority": 2,
+                "reason": null,
+                "status": "open",
+                "title": "Implement dont import obo adapter"
+              },
+              {
+                "age_days": 210,
+                "blocked_by": [
+                  "dont-3ul"
+                ],
+                "confirmed_at": null,
+                "id": "dont-1hc",
+                "priority": 2,
+                "reason": null,
+                "status": "open",
+                "title": "Implement dont import linkml adapter"
+              },
+              {
+                "age_days": 210,
+                "blocked_by": [
+                  "dont-3ul"
+                ],
+                "confirmed_at": null,
+                "id": "dont-2nu",
+                "priority": 2,
+                "reason": null,
+                "status": "open",
+                "title": "Implement dont import ttl adapter"
+              }
+            ],
+            "needs_retriage": [],
+            "next": [
+              {
+                "age_days": 6,
+                "blocked_by": [],
+                "confirmed_at": null,
+                "id": "dont-gwx9",
+                "priority": 1,
+                "reason": null,
+                "status": "open",
+                "title": "Adopt kaya: research record as the single source of truth"
+              },
+              {
+                "age_days": 6,
+                "blocked_by": [],
+                "confirmed_at": null,
+                "id": "dont-gwx9.1",
+                "priority": 1,
+                "reason": null,
+                "status": "open",
+                "title": "Bootstrap kaya record: inventory, seed, capture recipe, kaya check green locally"
+              },
+              {
+                "age_days": 15,
+                "blocked_by": [],
+                "confirmed_at": null,
+                "id": "dont-mpr7",
+                "priority": 1,
+                "reason": null,
+                "status": "open",
+                "title": "docs: apply README front-door standard v0.4 (§5.1)"
+              },
+              {
+                "age_days": 207,
+                "blocked_by": [],
+                "confirmed_at": null,
+                "id": "dont-pnx",
+                "priority": 1,
+                "reason": null,
+                "status": "open",
+                "title": "Implement Core MCP Server Mode"
+              },
+              {
+                "age_days": 15,
+                "blocked_by": [],
+                "confirmed_at": null,
+                "id": "dont-prqg",
+                "priority": 1,
+                "reason": null,
+                "status": "open",
+                "title": "Research: Hegel property-based testing plan (antithesis-research)"
+              }
+            ],
+            "parked": [],
+            "purpose_lite": null,
+            "recent": [
+              {
+                "committed_at": "2026-11-27T22:27:21Z",
+                "outcome": null,
+                "sha": "3eb75f500d112b15e8408df58f7724cbbd66f91b",
+                "subject": "feat(release): attach wild contract bundle to releases (bd wild-0tk)"
+              },
+              {
+                "committed_at": "2026-11-27T15:21:20Z",
+                "outcome": null,
+                "sha": "5a08d77fbd3b296693aa8e5e18935a1a0b4c8749",
+                "subject": "refactor(envelope): delete envelope fork, use genesis::envelope 0.14 with caller-supplied versions (genesis-la4)"
+              },
+              {
+                "committed_at": "2026-11-25T18:12:56Z",
+                "outcome": null,
+                "sha": "1f8f24c0fd08d9393bbb83ef0ede3f362e5b09da",
+                "subject": "fix(lint): exclude generated brief files from typos"
+              },
+              {
+                "committed_at": "2026-11-25T17:15:42Z",
+                "outcome": null,
+                "sha": "ca2ccd7979437f6004e90b082e22048b16706766",
+                "subject": "beads: file kaya-adoption epic + 4-child chain (dont-gwx9)"
+              },
+              {
+                "committed_at": "2026-11-18T21:12:08Z",
+                "outcome": null,
+                "sha": "a71ce96a95ca2b3f76b7219a7f11b4b2e6a9390e",
+                "subject": "chore: dogfood podras — managed block, curation scaffold, committed brief"
+              }
+            ],
+            "schema_version": "brief.v1",
+            "source_hash": "c4fd22f7d02cb5902be6f7161a392bad65c3139715286eb165e9c319dc372550",
+            "sources": [
+              {
+                "detail": null,
+                "name": "beads",
+                "observed_at": "2026-11-27T13:48:10Z",
+                "staleness": "fresh",
+                "status": "present"
+              },
+              {
+                "detail": null,
+                "name": "git",
+                "observed_at": "2026-11-27T22:27:21Z",
+                "staleness": "fresh",
+                "status": "present"
+              },
+              {
+                "detail": null,
+                "name": "openspec",
+                "observed_at": "2026-11-18T14:53:50.129865609Z",
+                "staleness": "fresh",
+                "status": "present"
+              },
+              {
+                "detail": null,
+                "name": "whisper",
+                "observed_at": "2026-10-14T21:18:30Z",
+                "staleness": "stale",
+                "status": "present"
+              },
+              {
+                "detail": null,
+                "name": "curation",
+                "observed_at": "2026-11-18T21:12:08.647748858Z",
+                "staleness": "fresh",
+                "status": "present"
+              }
+            ],
+            "truncation": {
+              "applied": true,
+              "omitted_counts": {
+                "blocked": 11,
+                "in_flight": 64,
+                "next": 54,
+                "recent": 195
+              }
+            },
+            "warnings": []
+          },
+          "envelope_kind": "ok",
+          "envelope_version": "0.1",
+          "hints": [],
+          "meta": {
+            "duration_ms": 0,
+            "request_id": null,
+            "tx": null
+          },
+          "ok": true,
+          "warnings": []
+        }
+      },
+      {
+        "name": "bd",
+        "observed_at": "2026-12-01T21:58:08.978391979+00:00",
+        "staleness": "fresh",
+        "payload": [
+          {
+            "assignee": "Test",
+            "comment_count": 0,
+            "created_at": "2026-11-27T13:06:52Z",
+            "created_by": "Test",
+            "dependency_count": 0,
+            "dependent_count": 0,
+            "description": "## Finding (from Agent Value Alignment audit, epic genesis-ntg)\n\ndont has design principles but no **falsifiable value proposition** — the current purpose statement is an unfalsifiable aspiration (audit L1: PARTIAL).\n\n### Action\n\nRewrite the VP to fill every slot of the template:\n\n> **[TOOL]** will enable **[USER SEGMENT]** to **[OUTCOME VERB]** **[OUTCOME OBJECT]** by **[AMOUNT]** within **[TIMEFRAME]**, as measured by **[METRIC]**, compared to **[BASELINE]**.\n\n### Verbatim propagation\n\nOnce written, place it verbatim in:\n\n1. AGENTS.md — as the PRIMARY OBJECTIVE (Goal Sandwich top AND bottom)\n2. README.md — lead paragraph\n3. openspec/project.md — Purpose section (if present)\n4. Review agenda template — read aloud at opening\n\n### Acceptance criteria\n\n[ ] Falsifiable — every slot filled, can be proven false\n[ ] Verbose? Not important. Falsifiable? Non-negotiable.\n[ ] All 4 locations updated with the same verbatim text\n[ ] Kill criteria derived: metric threshold + date + named owner\n",
+            "estimated_minutes": 45,
+            "heartbeat_at": "2026-11-27T13:48:10Z",
+            "id": "dont-k55o",
+            "issue_type": "task",
+            "labels": [
+              "P1",
+              "afk",
+              "complexity:s"
+            ],
+            "lease_expires_at": "2026-11-27T13:53:10Z",
+            "metadata": {
+              "base_commit": "1f8f24c0fd08d9393bbb83ef0ede3f362e5b09da",
+              "files": "[\"README.md\",\"AGENTS.md\"]"
+            },
+            "notes": "Scope note (issue-review 2026-11-27): item 4 'Review agenda template — read aloud at opening' was copied from the wai-0qx0 template; no agenda template exists in this repo. If none is introduced, VP propagation is 3 locations (AGENTS.md, README.md, openspec/project.md).",
+            "owner": "test@test.com",
+            "priority": 1,
+            "started_at": "2026-11-27T13:48:10Z",
+            "status": "in_progress",
+            "title": "P1: Upgrade value proposition to falsifiable VP in README, AGENTS.md, openspec",
+            "updated_at": "2026-11-27T13:48:10Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-11-25T17:08:47Z",
+            "created_by": "Test",
+            "dependencies": [
+              {
+                "created_at": "2026-11-25T17:08:47Z",
+                "created_by": "Test",
+                "depends_on_id": "dont-gwx9",
+                "issue_id": "dont-gwx9.7",
+                "metadata": "{}",
+                "type": "parent-child"
+              },
+              {
+                "created_at": "2026-11-25T17:08:48Z",
+                "created_by": "Test",
+                "depends_on_id": "dont-gwx9.6",
+                "issue_id": "dont-gwx9.7",
+                "metadata": "{}",
+                "type": "blocks"
+              }
+            ],
+            "dependency_count": 1,
+            "dependent_count": 0,
+            "description": "Part of dont-gwx9 (adopt kaya), blocked-by the publication child. Outcome: kaya pinned per fleet convention; duplicate hand-maintained docs retired.\n\n## Steps\n\n1. Pin `kaya = \"0.4.1\"` in `versions.ddl.toml` (§4 convention: installs pinned, never `latest`).\n2. Take the bootstrap child's inventory: enumerate hand-maintained docs duplicating ledger projections; retire or replace each with generated output. Every inventory item gets an explicit disposition (retired / kept with reason).\n3. Point the repo README/docs at the record workflow.\n\n## Must gate\n\n`versions.ddl.toml` contains the pin; inventory list fully dispositioned (zero unexamined duplicates).\n\n## Meter\n\n- `ddl doctor` / repo conformance check passes with the pin\n- disposition list complete in this ticket\n\n## Anti-goals\n\n- No `latest` installs.\n- No retiring docs that carry non-record content without migrating it first.\n",
+            "estimated_minutes": 30,
+            "id": "dont-gwx9.7",
+            "issue_type": "task",
+            "labels": [
+              "afk",
+              "complexity:s"
+            ],
+            "metadata": {
+              "base_commit": "a71ce96a95ca2b3f76b7219a7f11b4b2e6a9390e",
+              "files": "[\"versions.ddl.toml\",\"docs/\",\"README.md\"]"
+            },
+            "owner": "test@test.com",
+            "parent": "dont-gwx9",
+            "priority": 1,
+            "status": "open",
+            "title": "kaya SSOT cutover: versions.ddl.toml pin + duplicate-doc retirement",
+            "updated_at": "2026-11-25T17:11:34Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-11-25T17:08:46Z",
+            "created_by": "Test",
+            "dependencies": [
+              {
+                "created_at": "2026-11-25T17:08:48Z",
+                "created_by": "Test",
+                "depends_on_id": "dont-gwx9.5",
+                "issue_id": "dont-gwx9.6",
+                "metadata": "{}",
+                "type": "blocks"
+              },
+              {
+                "created_at": "2026-11-25T17:08:46Z",
+                "created_by": "Test",
+                "depends_on_id": "dont-gwx9",
+                "issue_id": "dont-gwx9.6",
+                "metadata": "{}",
+                "type": "parent-child"
+              }
+            ],
+            "dependency_count": 1,
+            "dependent_count": 1,
+            "description": "Part of dont-gwx9 (adopt kaya), blocked-by the gates child. Outcome: generated research dossier in this repo's docs, built from the ledger.\n\n## Steps\n\n1. `kaya publish` output lands in docs/ under the document taxonomy (research map, brief, understanding, overview — pattern: charly-vibes/kaya docs/src @ v0.4.1).\n2. Link check walks the generated tree (pattern: charly-vibes/kaya scripts/check-links.py @ v0.4.1).\n3. The repo's existing docs build includes the generated pages.\n\n## Must gate\n\nDocs build succeeds with generated pages present; link check exits 0.\n\n## Meter\n\n- clean-tree `kaya build` twice → identical `.kaya/build-state.json` `content_hash` (digest-stable)\n- generated files are build outputs, not tracked hand-edits\n\n## Anti-goals\n\n- No hand-edits to generated files.\n- No per-repo renderer forks.\n",
+            "estimated_minutes": 60,
+            "id": "dont-gwx9.6",
+            "issue_type": "task",
+            "labels": [
+              "afk",
+              "complexity:m"
+            ],
+            "metadata": {
+              "base_commit": "a71ce96a95ca2b3f76b7219a7f11b4b2e6a9390e",
+              "files": "[\"docs/\",\".kaya/\"]"
+            },
+            "owner": "test@test.com",
+            "parent": "dont-gwx9",
+            "priority": 1,
+            "status": "open",
+            "title": "kaya publication: generated dossier in docs + link check",
+            "updated_at": "2026-11-25T17:11:34Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-11-25T17:08:45Z",
+            "created_by": "Test",
+            "dependencies": [
+              {
+                "created_at": "2026-11-25T17:08:47Z",
+                "created_by": "Test",
+                "depends_on_id": "dont-gwx9.1",
+                "issue_id": "dont-gwx9.5",
+                "metadata": "{}",
+                "type": "blocks"
+              },
+              {
+                "created_at": "2026-11-25T17:08:45Z",
+                "created_by": "Test",
+                "depends_on_id": "dont-gwx9",
+                "issue_id": "dont-gwx9.5",
+                "metadata": "{}",
+                "type": "parent-child"
+              }
+            ],
+            "dependency_count": 1,
+            "dependent_count": 1,
+            "description": "Part of dont-gwx9 (adopt kaya), blocked-by the bootstrap child. Outcome: the ledger stays in sync mechanically — `kaya check` green in CI.\n\n## Steps\n\n1. Record gates as pre-commit/pre-push hooks using this repo's existing hook manager (lefthook / ddl gates — follow repo convention, no new mechanism).\n2. CI: `kaya check` step + `record-lag` bound 60 commits (pattern: charly-vibes/kaya scripts/record-lag.py @ v0.4.1). Scheduled snapshot workflow must `git pull --rebase` then push in a retry loop — a bare cron `git push` raced interactive pushes in the kaya repo and forced two rebases during its v0.3.0.\n3. Regression suite: this repo's existing pipeline (its `just ci` / ci.yml) stays green with the gates added.\n\n## Must gate\n\nCI green with `kaya check` + `record-lag` active; corrupting the ledger (delete an event, rebuild stale) fails the gate.\n\n## Meter\n\n- two consecutive green CI runs on the gate PR\n- a deliberately stale ledger fails `record-lag` (negative test)\n\n## Anti-goals\n\n- No bypass env vars or path exclusions that silence the gate.\n- No scheduled push without the rebase-retry loop.\n",
+            "estimated_minutes": 60,
+            "id": "dont-gwx9.5",
+            "issue_type": "task",
+            "labels": [
+              "afk",
+              "complexity:m"
+            ],
+            "metadata": {
+              "base_commit": "a71ce96a95ca2b3f76b7219a7f11b4b2e6a9390e",
+              "files": "[\"justfile\",\".github/workflows/ci.yml\",\".github/workflows/record.yml\",\"lefthook.yml\"]"
+            },
+            "owner": "test@test.com",
+            "parent": "dont-gwx9",
+            "priority": 1,
+            "status": "open",
+            "title": "kaya record gates: hooks, CI parity, record-lag",
+            "updated_at": "2026-11-25T17:11:34Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-11-25T17:06:44Z",
+            "created_by": "Test",
+            "dependencies": [
+              {
+                "created_at": "2026-11-25T17:06:44Z",
+                "created_by": "Test",
+                "depends_on_id": "dont-gwx9",
+                "issue_id": "dont-gwx9.1",
+                "metadata": "{}",
+                "type": "parent-child"
+              }
+            ],
+            "dependency_count": 0,
+            "dependent_count": 1,
+            "description": "Part of dont-gwx9 (adopt kaya). Thin vertical slice: when this closes, the repo's research record exists as a kaya ledger and `kaya check` is green locally.\n\n## Steps\n\n1. Inventory the surfaces kaya will import — `openspec/changes/`, `.wai/projects/dont/`, `docs/`, plus anything repo-specific. Some may not exist; adapt the import set to what is present, never force.\n2. `kaya init`; seed the model from the inventory: Question -investigates-> Experiment, Hypothesis -predicts-> Experiment, Model -realizes-> Hypothesis; Sources pinned `path@commit` (pattern: charly-vibes/kaya `.kaya/seeds/*.jsonl` @ v0.4.1).\n3. Wire the capture recipe: `kaya import wai` + `kaya import git` (exclude `chore(record):` commits) + `kaya build`, serialized under `.kaya/capture.lock`, skipped on dirty tree (pattern: charly-vibes/kaya justfile:record-capture @ v0.4.1).\n4. Import, build, commit `.kaya/ledger.jsonl`.\n\n## Must gate\n\n`kaya check` exits 0 on the committed record.\n\n## Meter\n\n- `kaya check`\n- every step-1 inventoried surface path appears as a Source event in the ledger (grep ledger / `kaya status`)\n\n## Anti-goals\n\n- No seed-only ledger that skips importing a surface the inventory found.\n- No hand-edited projections (generated docs are build outputs).\n\n## Lane\n\nDesign/HITL: which Question/Hypothesis/Experiment define this repo is a judgment call — confirm the seed model with charly before committing the ledger.\n",
+            "estimated_minutes": 90,
+            "id": "dont-gwx9.1",
+            "issue_type": "task",
+            "labels": [
+              "complexity:l",
+              "design"
+            ],
+            "metadata": {
+              "base_commit": "a71ce96a95ca2b3f76b7219a7f11b4b2e6a9390e",
+              "files": "[\"justfile\",\".kaya/\"]"
+            },
+            "owner": "test@test.com",
+            "parent": "dont-gwx9",
+            "priority": 1,
+            "status": "open",
+            "title": "Bootstrap kaya record: inventory, seed, capture recipe, kaya check green locally",
+            "updated_at": "2026-11-25T17:11:33Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-11-25T16:54:05Z",
+            "created_by": "Test",
+            "dependency_count": 0,
+            "dependent_count": 0,
+            "description": "## Why\n\nkaya compiles the artifacts a repo already produces (openspec changes, wai designs, git history) into an append-only event ledger (`.kaya/ledger.jsonl`, schema `kaya.event/v0`) and generates human-owned docs as projections (research map, brief, understanding, overview, handoff). Adopting it makes this repo's research/design/decision record event-sourced and verifiable instead of hand-maintained. Reference implementation: charly-vibes/kaya, dogfooded on itself since v0.1.0; all recipe/pattern citations below are pinned to tag **v0.4.1**.\n\n## Children (execute in order; each child is a closed ticket + commit boundary)\n\n1. dont-gwx9.1 — Bootstrap: inventory, seed, capture recipe, `kaya check` green locally\n2. dont-gwx9.5 — Gates: hooks, CI parity, record-lag (blocked-by dont-gwx9.1)\n3. dont-gwx9.6 — Publication: generated dossier in docs + link check (blocked-by dont-gwx9.5)\n4. dont-gwx9.7 — SSOT cutover: `versions.ddl.toml` pin + duplicate-doc retirement (blocked-by dont-gwx9.6)\n\nThis epic is a decomposition container (complexity:xl): never claim it whole — claim a child.\n\n## Must gates (epic exit criteria)\n\n- `kaya check` green locally and in CI; `.kaya/ledger.jsonl` committed.\n- Idempotence meter: clean-tree `kaya build` twice → identical `.kaya/build-state.json` `content_hash`.\n- `record-lag` green at bound 60 commits (pattern: charly-vibes/kaya scripts/record-lag.py @ v0.4.1).\n- Coverage meter (the SSOT claim): every surface from the child-1 inventory (`openspec/changes/`, `.wai/projects/dont/` where present) appears as a Source event; the inventory is fully dispositioned in child 4.\n- Scheduled snapshot workflow yields to interactive pushes: `git pull --rebase` + retry (lesson from the kaya repo: a bare cron `git push` forced two rebases during its v0.3.0).\n",
+            "id": "dont-gwx9",
+            "issue_type": "epic",
+            "labels": [
+              "complexity:xl"
+            ],
+            "metadata": {
+              "base_commit": "a71ce96a95ca2b3f76b7219a7f11b4b2e6a9390e",
+              "files": "[\"versions.ddl.toml\",\"justfile\",\".github/workflows/ci.yml\"]"
+            },
+            "owner": "test@test.com",
+            "priority": 1,
+            "status": "open",
+            "title": "Adopt kaya: research record as the single source of truth",
+            "updated_at": "2026-11-25T17:08:53Z"
+          },
+          {
+            "acceptance_criteria": "Approved properties implemented as deterministic, isolated tests; cargo test passes; existing proptest suite and product behavior unchanged; .hegel/ ignored; build/runtime recorded in the ticket; any discovered bugs have separate bug tickets.",
+            "comment_count": 0,
+            "created_at": "2026-11-16T21:31:29Z",
+            "created_by": "Test",
+            "dependencies": [
+              {
+                "created_at": "2026-11-16T21:31:29Z",
+                "created_by": "Test",
+                "depends_on_id": "dont-prqg",
+                "issue_id": "dont-b95h",
+                "metadata": "{}",
+                "type": "blocks"
+              }
+            ],
+            "dependency_count": 1,
+            "dependent_count": 0,
+            "description": "Follow the research ticket. Add hegeltest = \"=0.52.7\" with features = [\"static-engine\"] as a dev-dependency and .hegel/ to .gitignore. Implement the approved Store/model stateful machine and the generated-corruption tests. Keep tests/model_laws.rs; port it only if the research explicitly recommends it, and only after the new suite is green. File separate bug tickets for the stale-retraction and tx.seq defects.",
+            "id": "dont-b95h",
+            "issue_type": "feature",
+            "owner": "test@test.com",
+            "priority": 1,
+            "status": "open",
+            "title": "Implement Hegel property tests",
+            "updated_at": "2026-11-16T21:31:29Z"
+          },
+          {
+            "acceptance_criteria": "Scratchbook artifacts exist with per-property evidence; each property has an invariant, check mode, seam/generator plan, and predicted red/green status; the recommendation states whether/how to use Hegel in this repo; no production code or test changes in this ticket.",
+            "comment_count": 0,
+            "created_at": "2026-11-16T21:31:29Z",
+            "created_by": "Test",
+            "dependency_count": 0,
+            "dependent_count": 1,
+            "description": "Run the Antithesis research skill (antithesis-research) on this repo. Scope: the Store datom layer and the pure src/model.rs status lattice, plus the tx.seq sidecar.\n\nBaseline candidates: (1) retraction matches the previous assertion (stale from_status), (2) status history is a legal path with a Store/model stateful machine, (3) tx.seq generated-corruption recovery. Existing property coverage is tests/model_laws.rs only; keep it as-is.\n\nDeliverable: antithesis/scratchbook artifacts in this repo; per property: invariant, check mode (in-process tempdir vs CLI subprocess), seam, generator sketch, predicted red/green. Explicitly decide Store-level vs CLI-level machine and whether the workspace MSRV/CI constraints matter.",
+            "id": "dont-prqg",
+            "issue_type": "spike",
+            "notes": "Method: run the antithesis-research skill from https://github.com/antithesishq/antithesis-skills (read the skill before starting). Engine under evaluation: https://hegel.dev/ (crate hegeltest 0.52.7). Suite evaluation and property baseline: reports/hegel-eval-2026-11-16/README.md and antithesis/scratchbook/property-catalog.md in the charly superproject.",
+            "owner": "test@test.com",
+            "priority": 1,
+            "status": "open",
+            "title": "Research: Hegel property-based testing plan (antithesis-research)",
+            "updated_at": "2026-11-16T21:33:15Z"
+          },
+          {
+            "acceptance_criteria": "README contains `## When to use` (named alternative or explicit \"no sibling\"), `## Quick start` with an expected result, and a FAQ/troubleshooting link. `docs/src/faq.md` or `docs/src/troubleshooting.md` exists and is linked. `rg -n \"^## (When to use|Quick start|FAQ)\" README.md` exits 0; the repo link check exits 0; every documented command exists in `--help`; `just ci` stays green.",
+            "comment_count": 0,
+            "created_at": "2026-11-16T00:19:10Z",
+            "created_by": "charly vibes",
+            "dependency_count": 0,
+            "dependent_count": 0,
+            "description": "Standard (authoritative, mandatory (ddl-managed)): https://github.com/charly-vibes/dulce-de-leche/blob/main/docs/standardization.md#51-readme-front-door-contract\n\nAudit (2026-11-15): 5/10. The claim lifecycle is not shown; quickstart is only `dont prime` plus repo dev commands.\n\nRepo-specific gaps:\n- `## Quick start` contains `dont prime` and `just test/lint/ci`; no `conclude → flag → check` example.\n- `dont/README.md:17` links `docs/src/index.md`, which does not exist (`introduction.md` is the landing page).\n- No FAQ for claim vs term, flag vs ground, or what `dont check` gates.\n\nRequired changes:\n- [ ] Add `## When to use` with use bullets, 'use <sibling> instead' bullets, and the assumption the tool makes.\n- [ ] Make `## Quick start` install → first meaningful command → expected output.\n- [ ] Ensure `docs/src/faq.md` or `docs/src/troubleshooting.md` exists and link it from the README first screen (an inline README-only FAQ does not satisfy §5.1).\n- [ ] Move repository-development recipes (`just …`, build-from-source) to `## Development`.\n- [ ] Fix broken relative README links (if any).\n- [ ] Fix the broken docs link.\n- [ ] Add a claim-lifecycle example with expected status transitions and the CI gate result.\n\n\n\nContext: fleet README audit 2026-11-15 (45 repos); umbrella epic `charly-o1j`.\n\n## Sibling alternatives\nNo direct sibling; if you only need a test gate, use the test suite itself. `dont` is for claims and evidence, not tasks or specs.\n\n## Scope notes\nFAQ requirement: §5.1 requires `docs/src/faq.md` or `docs/src/troubleshooting.md`; an inline README-only FAQ does not close it.\n\n## Acceptance (Meter)\nREADME contains `## When to use` (named alternative or explicit \"no sibling\"), `## Quick start` with an expected result, and a FAQ/troubleshooting link. `docs/src/faq.md` or `docs/src/troubleshooting.md` exists and is linked. `rg -n \"^## (When to use|Quick start|FAQ)\" README.md` exits 0; the repo link check exits 0; every documented command exists in `--help`; `just ci` stays green.\n\n## Anti-goals\nAnti-goals: do not change tool behavior; do not invent commands, flags, or features; do not delete or weaken existing docs or gates; do not rewrite unrelated sections; do not claim unavailable functionality. Do not replace the required docs FAQ/troubleshooting page with an inline README-only FAQ.",
+            "design": "Anti-goals: do not change tool behavior; do not invent commands, flags, or features; do not delete or weaken existing docs or gates; do not rewrite unrelated sections; do not claim unavailable functionality. Do not replace the required docs FAQ/troubleshooting page with an inline README-only FAQ.",
+            "id": "dont-mpr7",
+            "issue_type": "task",
+            "labels": [
+              "complexity:m",
+              "design",
+              "docs",
+              "readme",
+              "standard"
+            ],
+            "metadata": {
+              "base_commit": "217608271fd6870566107e1f955cde2162f67fe0",
+              "files": [
+                "README.md",
+                "docs/src/introduction.md",
+                "docs/src/faq.md"
+              ]
+            },
+            "owner": "charly.vibes@proton.me",
+            "priority": 1,
+            "status": "open",
+            "title": "docs: apply README front-door standard v0.4 (§5.1)",
+            "updated_at": "2026-11-16T11:52:50Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-05-08T18:38:50Z",
+            "created_by": "charly vibes",
+            "dependency_count": 0,
+            "dependent_count": 0,
+            "description": "Add 'dont mcp' server mode for a core 'Tracer Bullet' set of tools: Conclude, Define, Flag, Show, Prime. The server must run over stdio and return standard Envelopes by reusing 'src/envelope.rs'. This fulfills the HIGH priority gap identified in AIX QA. Avoid divergent JSON-RPC result schemas.",
+            "id": "dont-pnx",
+            "issue_type": "feature",
+            "labels": [
+              "afk",
+              "complexity:l"
+            ],
+            "owner": "charly.vibes@proton.me",
+            "priority": 1,
+            "status": "open",
+            "title": "Implement Core MCP Server Mode",
+            "updated_at": "2026-10-14T20:33:12Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-10-01T17:46:08Z",
+            "created_by": "Test",
+            "dependency_count": 0,
+            "dependent_count": 0,
+            "description": "genesis add-artifact-provenance shipped: BlockInjector::with_provenance writes an opt-in provenance footer (generator/version/source/sha) inside block markers; suite_linter::ManagedBlockDrift (genesis.managed_block_drift) flags drifted blocks via footer-hash fast path or full-text fallback. Wire this repo managed-block/file writes through with_provenance and register DriftTargets in the linter registry. See openspec/changes/add-artifact-provenance in genesis.",
+            "id": "dont-0x6t",
+            "issue_type": "task",
+            "labels": [
+              "complexity:l",
+              "design"
+            ],
+            "owner": "test@test.com",
+            "priority": 2,
+            "status": "open",
+            "title": "adoption: genesis provenance footer + ManagedBlockDrift drift lint",
+            "updated_at": "2026-10-01T17:46:08Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-10-01T02:20:05Z",
+            "created_by": "Test",
+            "dependency_count": 0,
+            "dependent_count": 0,
+            "description": "CI coverage job (tarpaulin) fails on tests/store.rs:81 (tx_ids_are_unique_across_concurrent_store_instances) on every run since ~2026-09-30; passes locally (cargo test). Tarpaulin instrumentation breaks the concurrency/timing assumptions. Discovered during DDL-1a0 CI dogfood pass — Test & Build job is green; only coverage is red. Note: CI runs were also being cancelled at timeout-minutes:10 before the timeout bump to 30.",
+            "id": "dont-ikmi",
+            "issue_type": "task",
+            "labels": [
+              "ci",
+              "complexity:l",
+              "design"
+            ],
+            "notes": "2026-10-14: coverage moved off tarpaulin to nightly cargo-llvm-cov (dont-a4lk.4), so this tarpaulin-specific deterministic failure no longer runs in CI. Underlying concurrency flakiness (tx_ids_are_unique_across_concurrent_store_instances) may still reproduce under llvm-cov — re-triage at next nightly coverage run.",
+            "owner": "test@test.com",
+            "priority": 2,
+            "status": "open",
+            "title": "coverage: tx_ids_are_unique_across_concurrent_store_instances fails deterministically under tarpaulin",
+            "updated_at": "2026-10-14T22:10:48Z"
+          },
+          {
+            "acceptance_criteria": "cargo build --locked succeeds; cargo publish dry-run passes with clean workdir; ci.yml green on main; v0.3.0 (or successor tag) release completes with tap formula + scoop manifest + crates.io updated",
+            "comment_count": 1,
+            "created_at": "2026-09-15T19:02:07Z",
+            "created_by": "Test",
+            "dependency_count": 0,
+            "dependent_count": 0,
+            "description": "dont's tag-triggered releases have failed 3x in a row (v0.2.1, v0.2.2, v0.3.0 — all failing at 'Build macOS'/'Build Windows'; latest run 30659994667). Root cause on v0.3.0: `cannot update the lock file because --locked was passed` (exit 101) — Cargo.lock is out of sync with Cargo.toml, so `cargo build --release --locked` aborts on darwin/windows. The tap/scoop/crates.io publish steps never ran, so v0.3.0 never shipped.\n\nPort the fixes proven in charly-vibes/whisper v0.3.0 (commits 51ded80, 76224b8, 1664c56):\n\n1. Regenerate/commit Cargo.lock so --locked builds pass on all targets\n2. Add `bins/` and `dist/` to .gitignore — release.yml's packaging steps create them before `cargo publish`, and untracked packaging artifacts trip publish's dirty-workdir check (exit 101)\n3. Add .github/workflows/ci.yml running the just-parity pattern (fmt-check + clippy -D warnings + test + `cargo build --locked`) so lockfile drift fails on main before a tag push\n4. Rerun the release: delete the leftover GH release (`gh release delete v0.3.0 --yes`) then retag/repush to trigger release.yml\n\nNote: darwin staging already maps artifact names to cargo target triples correctly here — that whisper bug does not apply.\n",
+            "id": "dont-piwl",
+            "issue_type": "task",
+            "labels": [
+              "complexity:l",
+              "design"
+            ],
+            "owner": "test@test.com",
+            "priority": 2,
+            "status": "open",
+            "title": "Port whisper release fixes: sync Cargo.lock, gitignore bins/dist, add locked-build CI",
+            "updated_at": "2026-09-15T19:02:07Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-07-28T19:57:36Z",
+            "created_by": "Test",
+            "dependency_count": 0,
+            "dependent_count": 0,
+            "id": "dont-wvxc",
+            "issue_type": "task",
+            "labels": [
+              "afk",
+              "complexity:m"
+            ],
+            "owner": "test@test.com",
+            "priority": 2,
+            "status": "open",
+            "title": "Run mine-claims on remaining repos (testaruda, miblioteca, pretender, etc.)",
+            "updated_at": "2026-07-28T19:57:36Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-07-10T13:51:18Z",
+            "created_by": "Test",
+            "dependency_count": 0,
+            "dependent_count": 0,
+            "description": "Part of change: add-log-sync\nSpec: openspec/changes/add-log-sync/specs/dont-log-sync/spec.md — all scenarios\nTasks: openspec/changes/add-log-sync/tasks.md §4 (Tests)\n\nScope (merged from a2sk + ec5d):\nCover all spec scenarios as integration tests following existing test patterns (tests/ directory):\n\nExport scenarios:\n- Export writes one line per stored event, in tx order → test_log_export_orders_by_tx\n- Export uses default .dont/events.jsonl path → test_log_export_default_path\n- Export accepts explicit path → test_log_export_explicit_path\n- Export does not mutate the store → test_log_export_readonly\n- Export of empty store produces empty file → test_log_export_empty_store\n- Export snapshots store at start (concurrent write during export not reflected) → test_log_export_snapshot_concurrent\n\nImport scenarios:\n- Import applies new events → test_log_import_new_events\n- Import is idempotent (second run is no-op) → test_log_import_idempotent\n- Import applies only new events from mixed file → test_log_import_mixed\n- Import preserves source tx numbers → test_log_import_preserves_tx\n- Malformed line rejected without partial writes → test_log_import_malformed_line\n- Import of empty file reports 0/0 → test_log_import_empty_file\n\nEdge cases:\n- EventLine serde round-trip → test_eventline_serde_roundtrip\n- EventLine with empty assertions is parseable → test_eventline_empty_assertions\n- Concurrent-access: import racing with a write verb → test_log_import_concurrent\n\nDoctor scenarios:\n- Doctor warns on tracked db.cozo → test_doctor_warns_tracked_dbcozo\n- Doctor passes on gitignored db.cozo → test_doctor_skips_gitignored\n- Doctor skip check outside git repo → test_doctor_skips_no_git\n\nVerification:\n- cargo test passes all new tests\n- Each test corresponds to one spec scenario",
+            "id": "dont-a2sk",
+            "issue_type": "task",
+            "labels": [
+              "afk",
+              "complexity:m"
+            ],
+            "owner": "test@test.com",
+            "priority": 2,
+            "status": "open",
+            "title": "Add integration tests for export/import",
+            "updated_at": "2026-07-10T17:16:43Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-07-10T13:51:17Z",
+            "created_by": "Test",
+            "dependencies": [
+              {
+                "created_at": "2026-07-10T13:48:33Z",
+                "created_by": "Test",
+                "depends_on_id": "dont-r1sp",
+                "issue_id": "dont-6vv9",
+                "metadata": "{}",
+                "type": "blocks"
+              },
+              {
+                "created_at": "2026-07-10T13:48:31Z",
+                "created_by": "Test",
+                "depends_on_id": "dont-b9d7",
+                "issue_id": "dont-6vv9",
+                "metadata": "{}",
+                "type": "blocks"
+              }
+            ],
+            "dependency_count": 2,
+            "dependent_count": 3,
+            "description": "Part of change: add-log-sync\nSpec: openspec/changes/add-log-sync/specs/dont-log-sync/spec.md — Requirements: Event log export, Event log import, Event line JSON schema for interop\nTasks: openspec/changes/add-log-sync/tasks.md §1 (Store layer), §2 (CLI surface)\n\nScope (tracer-bullet — merged from b9d7 + r1sp + 31kg):\n- Define EventLine serde struct matching the field-level JSON schema table in the spec\n- Implement Store::export_events() reading all events ordered by tx (prefer iterator for >10K events if Vec causes >50MB)\n- Implement Store::import_events() with pre-scan well-formedness validation (all-or-nothing rejection)\n- Implement dont log export [path] CLI (default .dont/events.jsonl), taking a consistent store snapshot at start\n- Implement dont log import <path> CLI, printing applied/skipped summary envelope\n- Add both to dont completions and dont help per dont-cli-surface conventions\n- The dont log parent command group (like dont import) is introduced here\n\nVerification:\n- cargo test --test log_sync\n- Manual: dont log export && head -5 .dont/events.jsonl\n- Manual: dont log import .dont/events.jsonl shows \"X applied, Y skipped\"\n- Round-trip: export → import into empty store produces identical list-claims output",
+            "id": "dont-6vv9",
+            "issue_type": "task",
+            "labels": [
+              "afk",
+              "complexity:m"
+            ],
+            "owner": "test@test.com",
+            "priority": 2,
+            "status": "open",
+            "title": "Add dont log export and dont log import CLI subcommands",
+            "updated_at": "2026-09-29T10:28:02Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-07-10T13:51:17Z",
+            "created_by": "Test",
+            "dependency_count": 0,
+            "dependent_count": 0,
+            "description": "Part of change: add-log-sync\nSpec: openspec/changes/add-log-sync/specs/dont-log-sync/spec.md — Requirement: Doctor warns about git-tracked store file\n      openspec/changes/add-log-sync/specs/dont-init-modes/spec.md — Scenarios: doctor --fix adds git scaffolding, doctor --fix is idempotent\nTasks: openspec/changes/add-log-sync/tasks.md §3 (Project scaffolding)\n\nScope (merged from 72gk + ia8s):\n- Add dont doctor check that warns (not fails) if .dont/db.cozo or .dont/db.cozo* is tracked by git\n  → Warning includes remediation: \"add .dont/db.cozo* to .gitignore and run git rm --cached .dont/db.cozo*\"\n  → Skip check when not in a git repo\n- Add dont doctor --fix support: if .dont/db.cozo* is missing from .gitignore, append it\n- If .dont/events.jsonl merge=union is missing from .gitattributes, append it\n- Scaffolding MUST be additive: never overwrite existing entries, only append if absent\n- Consistent with the invariant: init MUST produce byte-identical files to doctor --fix\n\nVerification:\n- cargo test --test doctor_git_scaffolding\n- Manual: init a project, git add .dont/db.cozo, run dont doctor → warning printed\n- Manual: run dont doctor --fix → .gitignore and .gitattributes entries added\n- Manual: run dont doctor --fix again → no changes made (idempotent)",
+            "id": "dont-72gk",
+            "issue_type": "task",
+            "labels": [
+              "afk",
+              "complexity:m"
+            ],
+            "owner": "test@test.com",
+            "priority": 2,
+            "started_at": "2026-07-27T16:20:31Z",
+            "status": "open",
+            "title": "Add dont doctor check for git-tracked db.cozo",
+            "updated_at": "2026-07-27T16:24:29Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-07-10T13:51:17Z",
+            "created_by": "Test",
+            "dependencies": [
+              {
+                "created_at": "2026-07-10T13:48:33Z",
+                "created_by": "Test",
+                "depends_on_id": "dont-cfep",
+                "issue_id": "dont-atn1",
+                "metadata": "{}",
+                "type": "blocks"
+              },
+              {
+                "created_at": "2026-07-10T13:48:31Z",
+                "created_by": "Test",
+                "depends_on_id": "dont-6vv9",
+                "issue_id": "dont-atn1",
+                "metadata": "{}",
+                "type": "blocks"
+              }
+            ],
+            "dependency_count": 2,
+            "dependent_count": 0,
+            "description": "Part of change: add-log-sync\nTasks: openspec/changes/add-log-sync/tasks.md §5 (Docs)\nSpec: openspec/changes/add-log-sync/design.md — all design decisions and caveats\n\nScope:\n- Document the export/import workflow in .dont/AGENTS.md managed block\n- Document in docs/specs.md (or appropriate docs/ file):\n  → The \"commit events.jsonl, gitignore db.cozo\" pattern\n  → dont log export [path] and dont log import <path> usage\n- Document the tx-preservation / time-travel caveat (from design.md Risks)\n- Add the dont doctor git-tracked-db.cozo check to any existing doctor doc listing\n\nVerification:\n- grep for \"log export\" in .dont/AGENTS.md\n- grep for \"log import\" in docs/\n- grep for \"time-travel\" or \"tx\" caveat in docs/\n- The documentation is consistent with the spec scenarios",
+            "id": "dont-atn1",
+            "issue_type": "task",
+            "labels": [
+              "afk",
+              "complexity:m"
+            ],
+            "owner": "test@test.com",
+            "priority": 2,
+            "status": "open",
+            "title": "Document export/import workflow in AGENTS.md and docs/",
+            "updated_at": "2026-09-29T10:28:02Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-07-10T13:51:17Z",
+            "created_by": "Test",
+            "dependency_count": 0,
+            "dependent_count": 2,
+            "description": "Part of change: add-log-sync\nSpec: openspec/changes/add-log-sync/specs/dont-init-modes/spec.md — Scenarios: init scaffolds git interchange hints, init skips git scaffolding outside git repo\n      openspec/changes/add-log-sync/specs/dont-project-layout/spec.md — Core layout entries and roles (events.jsonl as layout entry, db.cozo* as gitignored cache)\nTasks: openspec/changes/add-log-sync/tasks.md §3 (Project scaffolding)\n\nScope:\n- Update dont init to write .dont/db.cozo* into .gitignore when a git repo is detected\n- Update dont init to write .dont/events.jsonl merge=union into .gitattributes when a git repo is detected\n- Scaffolding MUST be additive: append if absent, never overwrite existing entries\n- Outside a git repo, skip scaffolding entirely\n- Consistent with: init MUST produce byte-identical files to doctor --fix (so doctor --fix must also add these)\n\nVerification:\n- Manual: mkdir testproject && cd testproject && git init && dont init → .gitignore contains db.cozo*, .gitattributes contains merge=union\n- Manual: dont init in a non-git dir → no .gitignore/.gitattributes created\n- Manual: add custom entries to .gitignore, re-run init → custom entries preserved, db.cozo* appended\n- cargo test --test init_git_scaffolding",
+            "id": "dont-cfep",
+            "issue_type": "task",
+            "labels": [
+              "afk",
+              "complexity:m"
+            ],
+            "owner": "test@test.com",
+            "priority": 2,
+            "started_at": "2026-07-27T16:20:30Z",
+            "status": "open",
+            "title": "Add git scaffolding to dont init (gitignore/gitattributes)",
+            "updated_at": "2026-09-29T10:28:02Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-05-18T18:29:25Z",
+            "created_by": "charly vibes",
+            "dependency_count": 0,
+            "dependent_count": 0,
+            "id": "dont-8psd",
+            "issue_type": "bug",
+            "labels": [
+              "afk",
+              "complexity:m"
+            ],
+            "owner": "charly.vibes@proton.me",
+            "priority": 2,
+            "status": "open",
+            "title": "import: HTTP rate limiting and SSRF/URL safety checks not implemented",
+            "updated_at": "2026-10-14T20:33:12Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-05-12T19:16:52Z",
+            "created_by": "charly vibes",
+            "defer_until": "2026-10-08T00:00:00Z",
+            "dependency_count": 0,
+            "dependent_count": 0,
+            "description": "When dont flags an ungrounded claim, the rejection pattern (topic area, evidence type attempted, grounding failure mode) is lost after the session ends. This ticket explores how to capture and aggregate these signals so they can inform future research phases.\n\n## Deliverable\n\nA design document at `dont/docs/feedback-loop-design.md` answering the questions below, reviewed and approved. Followed by an implementation ticket.\n\n## Starting points\n\n- `src/rules/ungrounded.rs:10-28` — ungrounded claim rule firing logic\n- `src/main.rs:2331-2358` — strict mode rejection (unresolved term refs)\n- `src/envelope.rs:72-105` — ErrorResult struct encapsulating rejections\n- `src/main.rs:441-471` — error emission functions (JSON envelope output)\n- `src/rules/mod.rs:71-100` — rule severity definitions (strict vs warn)\n\n## Questions to answer\n\n- What structured format should rejected-claim logs use?\n- Where should aggregated patterns be stored? (local db, git-tracked file, external)\n- How should wai consume this signal — push (dont notifies) or pull (wai queries)?\n- What's the minimal viable feedback: just a counter per category, or full claim traces?\n\n## Integration points\n\n- wai research phase: auto-suggest gaps based on historically rejected claim patterns\n- openspec constraints: recurring rejection categories could become spec-level validation rules\n- espectacular drift: downstream consumer of rejection signals (see espectacular tracer-bullet ticket)\n\n## Sequencing\n\nThis is a generalization ticket. Start after the espectacular tracer-bullet proves the end-to-end feedback loop with one concrete signal.\n",
+            "id": "dont-nwck",
+            "issue_type": "task",
+            "labels": [
+              "deferred"
+            ],
+            "owner": "charly.vibes@proton.me",
+            "priority": 2,
+            "status": "open",
+            "title": "Explore feedback loop: log rejected-claim patterns to inform future research",
+            "updated_at": "2026-07-08T15:20:12Z"
+          },
+          {
+            "assignee": "Test",
+            "comment_count": 0,
+            "created_at": "2026-05-11T22:57:14Z",
+            "created_by": "charly vibes",
+            "dependency_count": 0,
+            "dependent_count": 0,
+            "description": "**Audit Area**: cli-consistency\n**Epic**: dont-4k5\n**What to verify**: Shell completions generated for all supported shells (bash, zsh, fish, elvish, powershell) accurately reflect the current command surface — all subcommands, all flags, and all subcommand-specific flags\n**Affected commands**: completions (and the entire CLI surface it must describe)\n**Consistency rule**: Completions must include every top-level command and every subcommand of atom, hypothesis, and rules; flag completions must list the correct flags per command; completions must be regenerated and re-audited whenever a command or flag is added or removed; stale completions are a consistency failure",
+            "id": "dont-p0ow",
+            "issue_type": "task",
+            "labels": [
+              "afk",
+              "complexity:m"
+            ],
+            "owner": "charly.vibes@proton.me",
+            "priority": 2,
+            "started_at": "2026-05-20T18:50:53Z",
+            "status": "in_progress",
+            "title": "[CLI-CONSISTENCY] Completions accuracy — output matches actual CLI surface",
+            "updated_at": "2026-05-20T18:50:53Z"
+          },
+          {
+            "assignee": "Test",
+            "comment_count": 0,
+            "created_at": "2026-05-11T22:56:56Z",
+            "created_by": "charly vibes",
+            "dependency_count": 0,
+            "dependent_count": 0,
+            "description": "**Audit Area**: cli-consistency\n**Epic**: dont-4k5\n**What to verify**: All commands follow consistent conventions for marking required vs optional arguments in usage strings, help text, and error messages\n**Affected commands**: define, ground, flag, trust, undoubt, ignore, reopen, forget, show, why, trace, atom, hypothesis, rules, explain, import\n**Consistency rule**: Required positional args appear without brackets in usage (e.g. <claim-id>); optional args use square brackets (e.g. [output]); required flags are clearly marked in help; missing required args produce a usage error with a hint, not a panic or opaque failure",
+            "id": "dont-wf5",
+            "issue_type": "task",
+            "labels": [
+              "afk",
+              "complexity:m"
+            ],
+            "owner": "charly.vibes@proton.me",
+            "priority": 2,
+            "started_at": "2026-05-20T18:50:54Z",
+            "status": "in_progress",
+            "title": "[CLI-CONSISTENCY] Required vs optional argument conventions across commands",
+            "updated_at": "2026-05-20T18:50:54Z"
+          },
+          {
+            "assignee": "Test",
+            "comment_count": 0,
+            "created_at": "2026-05-11T22:56:50Z",
+            "created_by": "charly vibes",
+            "dependency_count": 0,
+            "dependent_count": 0,
+            "description": "**Audit Area**: cli-consistency\n**Epic**: dont-4k5\n**What to verify**: All flags follow consistent naming conventions: long flags use kebab-case, short flags are single characters, and equivalent flags across commands use the same names\n**Affected commands**: init, conclude, define, ground, flag, trust, undoubt, ignore, reopen, forget, show, why, list, trace, prime, atom, hypothesis, rules, explain, import, completions, version\n**Consistency rule**: Long flags: --kebab-case (no underscores, no camelCase); short flags: single ASCII letter; common flags like --json/-j, --quiet/-q, --verbose/-v must use the same short form everywhere they appear; no flag name should be reused with a different meaning across commands",
+            "id": "dont-rxs",
+            "issue_type": "task",
+            "labels": [
+              "afk",
+              "complexity:m"
+            ],
+            "owner": "charly.vibes@proton.me",
+            "priority": 2,
+            "started_at": "2026-05-20T18:50:54Z",
+            "status": "in_progress",
+            "title": "[CLI-CONSISTENCY] Flag naming conventions — long and short flags consistent",
+            "updated_at": "2026-05-20T18:50:54Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-05-11T22:56:25Z",
+            "created_by": "charly vibes",
+            "defer_until": "2026-10-08T00:00:00Z",
+            "dependency_count": 0,
+            "dependent_count": 0,
+            "description": "**Audit Area**: test-coverage\n**Epic**: dont-4k5\n**Gap**: No test file exists for `dont import`. The import adapter path (reading external formats and ingesting claims) is entirely untested at the integration level.\n**Test strategy**: Create tests/import.rs: test round-trip import of a minimal valid artifact, assert claims appear in store after import, test unsupported format produces a clear error, and validate --json envelope wraps both success and error responses.\n**Risk if missing**: Import adapter regressions (malformed input, schema mismatches, silent data loss) go undetected until production use.",
+            "id": "dont-6k1",
+            "issue_type": "task",
+            "labels": [
+              "deferred"
+            ],
+            "owner": "charly.vibes@proton.me",
+            "priority": 2,
+            "status": "open",
+            "title": "[TEST-COVERAGE] dont import — adapter integration test",
+            "updated_at": "2026-07-08T15:20:12Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-05-11T17:10:03Z",
+            "created_by": "charly vibes",
+            "defer_until": "2026-10-08T00:00:00Z",
+            "dependencies": [
+              {
+                "created_at": "2026-05-11T14:30:29Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "dont-lpk",
+                "issue_id": "dont-w36",
+                "metadata": "{}",
+                "type": "blocks"
+              }
+            ],
+            "dependency_count": 1,
+            "dependent_count": 0,
+            "description": "## Why\n\nDebug and investigation sessions produce evidence that is useful in the moment but should not persist to .dont/ or trigger git commits. An ephemeral session wrapper provides isolated transient storage that is discarded on session end.\n\n## What\n\n'dont session start --ephemeral' / 'dont session end' commands create an isolated session with relaxed --file rules. Propagation via env var. No writes to .dont/; no git operations.\n\n## Session Lifecycle\n\n1. 'dont session start --ephemeral'\n   - Creates session dir at '$XDG_RUNTIME_DIR/dont/sessions/<session-id>/'\n   - Prints: 'export DONT_EPHEMERAL_SESSION_ID=<session-id>' (user must eval or run manually)\n   - All subsequent 'dont'/'dt' commands check DONT_EPHEMERAL_SESSION_ID\n\n2. Inside session:\n   - All reads/writes go to session dir (not .dont/)\n   - No git commits\n   - --file: clean files → 'git:<sha>'; dirty files → 'content:<sha256>'; untracked → always reject\n   - Provenance: 'session_id: \"ephemeral:<session-id>\"' (prefix disambiguates from spawn session_id)\n\n3. 'dont session end'\n   - Discards session dir\n   - Prints: 'unset DONT_EPHEMERAL_SESSION_ID'\n\n4. 'dont session end --export <path>'\n   - Serializes all ephemeral claims to portable snapshot at <path>\n   - Then discards session dir\n\n## Storage Separation\n\n- Ephemeral sessions: '$XDG_RUNTIME_DIR/dont/sessions/<session-id>/' (OS-managed, lost on reboot)\n- Spawn requests (existing): '.dont/sessions/' — NOT affected; different path, different purpose\n\n## Propagation\n\nEnv var 'DONT_EPHEMERAL_SESSION_ID':\n- Set by: 'dont session start --ephemeral' (printed for user to eval)\n- Checked by: all dont/dt commands before determining storage target\n- Cleared by: 'dont session end' (printed for user to run 'unset')\n\n## --file Behavior Summary\n\n| Context | File state | Result |\n|---------|-----------|--------|\n| Persistent | clean | git:<sha> ✓ |\n| Persistent | dirty/staged/untracked | reject |\n| Ephemeral | clean | git:<sha> ✓ |\n| Ephemeral | dirty | content:<sha256> ✓ |\n| Ephemeral | staged | content:<sha256> ✓ |\n| Ephemeral | untracked | reject |\n\n## Acceptance\n\n- 'dont session start --ephemeral' prints eval-able env var\n- 'dont flag <id> --file dirty.md' inside session → locator has content:<sha256>\n- 'dont flag <id> --file clean.md' inside session → locator has git:<sha>\n- 'dont flag <id> --file untracked.md' inside session → rejected\n- 'dont session end' discards session; subsequent commands use .dont/\n- 'dont session end --export /tmp/findings.json' saves snapshot then discards\n- Spawn 'session_id' in .dont/sessions/ unaffected",
+            "id": "dont-w36",
+            "issue_type": "feature",
+            "labels": [
+              "deferred"
+            ],
+            "notes": "CLRT-003: --export format = JSON, same claim schema as .dont/claims/*.json, with ephemeral:true flag on each claim. EXEC-001 (HITL): user must eval the printed env var — document as 'eval $(dont session start --ephemeral)'. ALIGN-001: Spec ref → dont-cli-core/spec.md (session commands).",
+            "owner": "charly.vibes@proton.me",
+            "priority": 2,
+            "status": "open",
+            "title": "Add ephemeral session wrapper for transient investigation work",
+            "updated_at": "2026-07-08T15:20:12Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-05-05T18:52:29Z",
+            "created_by": "charly vibes",
+            "defer_until": "2026-10-08T00:00:00Z",
+            "dependencies": [
+              {
+                "created_at": "2026-05-05T15:52:37Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "dont-sap",
+                "issue_id": "dont-d3r",
+                "metadata": "{}",
+                "type": "blocks"
+              }
+            ],
+            "dependency_count": 1,
+            "dependent_count": 0,
+            "description": "Implement 'dont examples' as specified in dont-derived-queries. Returns canonical worked examples as ExamplesList payload. Examples are stored as assertions in the CozoDB graph and retrieved by a Datalog query.\n\nDone when: `cargo test examples::list` passes; 'dont examples' emits a non-empty ExamplesList payload when examples have been asserted.",
+            "id": "dont-d3r",
+            "issue_type": "feature",
+            "labels": [
+              "deferred"
+            ],
+            "owner": "charly.vibes@proton.me",
+            "priority": 2,
+            "status": "open",
+            "title": "Implement dont examples command",
+            "updated_at": "2026-07-08T15:20:12Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-05-05T18:52:25Z",
+            "created_by": "charly vibes",
+            "defer_until": "2026-10-08T00:00:00Z",
+            "dependencies": [
+              {
+                "created_at": "2026-05-05T15:52:36Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "dont-sap",
+                "issue_id": "dont-rws",
+                "metadata": "{}",
+                "type": "blocks"
+              },
+              {
+                "created_at": "2026-05-05T15:52:37Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "dont-lei",
+                "issue_id": "dont-rws",
+                "metadata": "{}",
+                "type": "blocks"
+              }
+            ],
+            "dependency_count": 2,
+            "dependent_count": 0,
+            "description": "Implement 'dont spawns' with --pending, --timed-out, and --all flags as specified in dont-spawn-protocol. Returns a SpawnsList payload filtered by lifecycle state. This is a read-only query over the spawn state machine; it shares no implementation with expiry sweep logic.\n\nDone when: `cargo test spawns::list` passes; 'dont spawns --pending' lists only pending entities; 'dont spawns --timed-out' lists only expired spawns.",
+            "id": "dont-rws",
+            "issue_type": "feature",
+            "labels": [
+              "deferred"
+            ],
+            "owner": "charly.vibes@proton.me",
+            "priority": 2,
+            "status": "open",
+            "title": "Implement dont spawns inspection command",
+            "updated_at": "2026-09-29T10:28:02Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-05-05T18:52:20Z",
+            "created_by": "charly vibes",
+            "defer_until": "2026-10-08T00:00:00Z",
+            "dependencies": [
+              {
+                "created_at": "2026-05-05T15:52:35Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "dont-sap",
+                "issue_id": "dont-e7b",
+                "metadata": "{}",
+                "type": "blocks"
+              },
+              {
+                "created_at": "2026-05-05T15:52:36Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "dont-zoc",
+                "issue_id": "dont-e7b",
+                "metadata": "{}",
+                "type": "blocks"
+              }
+            ],
+            "dependency_count": 2,
+            "dependent_count": 0,
+            "description": "Write the canonical tutorial and how-to guide content surfaced by 'dont help --tutorial' and 'dont help --howto <topic>' as specified in dont-agent-help. Tutorial follows Diataxis learning-oriented structure; how-to guides are task-oriented. This is a HITL authoring task, not AFK code generation.\n\nDone when: 'dont help --tutorial' renders a complete onboarding tutorial; 'dont help --howto <topic>' returns accurate task-oriented guides for at least three topics.",
+            "id": "dont-e7b",
+            "issue_type": "task",
+            "labels": [
+              "deferred"
+            ],
+            "owner": "charly.vibes@proton.me",
+            "priority": 2,
+            "status": "open",
+            "title": "Author Diataxis tutorial and how-to guide content for dont help",
+            "updated_at": "2026-09-29T10:28:02Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-05-05T18:41:44Z",
+            "created_by": "charly vibes",
+            "defer_until": "2026-10-08T00:00:00Z",
+            "dependencies": [
+              {
+                "created_at": "2026-05-05T15:41:46Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "dont-sap",
+                "issue_id": "dont-867",
+                "metadata": "{}",
+                "type": "blocks"
+              }
+            ],
+            "dependency_count": 1,
+            "dependent_count": 0,
+            "description": "Implement 'dont schema <name>' as specified in dont-derived-queries. Returns JSON Schema documents as SchemaDoc payload for the named vocabulary entity. Schema is derived from the CozoDB assertion graph.\n\nDone when: `cargo test schema::resolve` passes; 'dont schema <name>' emits a valid SchemaDoc JSON payload for a known term.",
+            "id": "dont-867",
+            "issue_type": "feature",
+            "labels": [
+              "deferred"
+            ],
+            "owner": "charly.vibes@proton.me",
+            "priority": 2,
+            "status": "open",
+            "title": "Implement dont schema and dont examples commands",
+            "updated_at": "2026-07-08T15:20:13Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-05-05T18:41:38Z",
+            "created_by": "charly vibes",
+            "defer_until": "2026-10-08T00:00:00Z",
+            "dependencies": [
+              {
+                "created_at": "2026-05-05T15:41:40Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "dont-sap",
+                "issue_id": "dont-w75",
+                "metadata": "{}",
+                "type": "blocks"
+              }
+            ],
+            "dependency_count": 1,
+            "dependent_count": 0,
+            "description": "Implement 'dont vocab' as specified in dont-derived-queries. Returns terms with same filter semantics as 'dont list': --status, --derived-assessment, --as-of. Returns term_list envelope.\n\nDone when: `cargo test derived::vocab` passes; 'dont vocab' emits a term_list with all defined terms; 'dont vocab --status=verified' returns only verified terms; 'dont vocab --as-of=<date>' returns the state at that timestamp.",
+            "id": "dont-w75",
+            "issue_type": "feature",
+            "labels": [
+              "deferred"
+            ],
+            "owner": "charly.vibes@proton.me",
+            "priority": 2,
+            "status": "open",
+            "title": "Implement dont vocab term listing",
+            "updated_at": "2026-07-08T15:20:13Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-05-05T18:41:32Z",
+            "created_by": "charly vibes",
+            "defer_until": "2026-10-08T00:00:00Z",
+            "dependencies": [
+              {
+                "created_at": "2026-05-05T15:51:37Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "dont-8cs",
+                "issue_id": "dont-xou",
+                "metadata": "{}",
+                "type": "blocks"
+              },
+              {
+                "created_at": "2026-05-05T15:41:34Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "dont-sap",
+                "issue_id": "dont-xou",
+                "metadata": "{}",
+                "type": "blocks"
+              }
+            ],
+            "dependency_count": 2,
+            "dependent_count": 0,
+            "description": "Implement 'dont doctor' as specified in dont-derived-queries. Reports DoctorReport: CLI version, substrate health checks, rule compilation status, auxiliary tool availability. --strict exits 1 on warnings or failures.\n\nDone when: `cargo test derived::doctor` passes; 'dont doctor' emits a DoctorReport JSON envelope; a corrupt .dont/store emits a substrate health failure; 'dont doctor --strict' exits 1 when any check is non-green; all checks pass on a clean init.",
+            "id": "dont-xou",
+            "issue_type": "feature",
+            "labels": [
+              "deferred"
+            ],
+            "owner": "charly.vibes@proton.me",
+            "priority": 2,
+            "status": "open",
+            "title": "Implement dont doctor substrate health check",
+            "updated_at": "2026-07-08T15:20:13Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-05-05T18:41:24Z",
+            "created_by": "charly vibes",
+            "defer_until": "2026-10-08T00:00:00Z",
+            "dependencies": [
+              {
+                "created_at": "2026-05-05T15:41:26Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "dont-c4a",
+                "issue_id": "dont-1hc",
+                "metadata": "{}",
+                "type": "blocks"
+              },
+              {
+                "created_at": "2026-05-05T15:51:53Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "dont-3ul",
+                "issue_id": "dont-1hc",
+                "metadata": "{}",
+                "type": "blocks"
+              }
+            ],
+            "dependency_count": 2,
+            "dependent_count": 0,
+            "description": "Implement 'dont import linkml' as specified in dont-linkml-import. Subprocess-backed adapter over LinkML CLI. Lossy-by-design (grounding not round-tripping). Flattened features: is_a → kind_of chain, mixins flattened, slot_usage expanded. Warning-tier: permissible_values, string patterns. Refusal-tier: SPARQL expressions, reified slots. No partial import on refusal. Raises config-missing error if LinkML CLI is absent.\n\nDone when: `cargo test import::linkml` passes (fixture schema); a valid LinkML schema imports with is_a flattened to kind_of chain; a schema with SPARQL expressions emits a structured refusal and imports nothing; missing LinkML CLI emits a config-missing error with install guidance.",
+            "id": "dont-1hc",
+            "issue_type": "feature",
+            "labels": [
+              "deferred"
+            ],
+            "owner": "charly.vibes@proton.me",
+            "priority": 2,
+            "status": "open",
+            "title": "Implement dont import linkml adapter",
+            "updated_at": "2026-09-29T10:28:02Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-05-05T18:41:22Z",
+            "created_by": "charly vibes",
+            "defer_until": "2026-10-08T00:00:00Z",
+            "dependencies": [
+              {
+                "created_at": "2026-05-05T15:41:23Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "dont-sap",
+                "issue_id": "dont-0u0",
+                "metadata": "{}",
+                "type": "blocks"
+              }
+            ],
+            "dependency_count": 1,
+            "dependent_count": 0,
+            "description": "Implement 'dont prime' as specified in dont-derived-queries. Returns PrimeView: project mode, rule activation, status counts, assessment counts, blocking items, pending spawns, harness mode, and invariants. Designed for agent session-start orientation.\n\nDone when: `cargo test derived::prime` passes; 'dont prime' emits a valid PrimeView JSON envelope; the view reflects current project state (status counts match actual entities); harness mode field reflects detection result from dont-a84.",
+            "id": "dont-0u0",
+            "issue_type": "feature",
+            "labels": [
+              "deferred"
+            ],
+            "notes": "Note: dont prime is partially implemented — harness_mode, status_counts, and blocking[] already return data (verified via QA session 2026-05-06). The fields gated on dont-sap are those related to harness-mode detection specifics and spawn-surface fields. Consider splitting: close the unblocked subset now, or annotate which prime fields are gated on dont-sap vs already working.",
+            "owner": "charly.vibes@proton.me",
+            "priority": 2,
+            "status": "open",
+            "title": "Implement dont prime session-start orientation",
+            "updated_at": "2026-07-08T15:20:13Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-05-05T18:41:16Z",
+            "created_by": "charly vibes",
+            "defer_until": "2026-10-08T00:00:00Z",
+            "dependencies": [
+              {
+                "created_at": "2026-05-05T15:41:18Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "dont-c4a",
+                "issue_id": "dont-2nu",
+                "metadata": "{}",
+                "type": "blocks"
+              },
+              {
+                "created_at": "2026-05-05T15:51:51Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "dont-3ul",
+                "issue_id": "dont-2nu",
+                "metadata": "{}",
+                "type": "blocks"
+              }
+            ],
+            "dependency_count": 2,
+            "dependent_count": 0,
+            "description": "Implement 'dont import ttl' (Turtle/RDF) adapter as specified in dont-import-adapters. Normalise Turtle input to dont import relations via shared import infrastructure (dont-3ul). Source-specific normalisation: parse prefixes from @prefix declarations; resolve IRIs to CURIEs using prefix registry; map rdfs:label / skos:prefLabel to term label; map rdfs:comment / skos:definition to definition; skip blank-node subjects (warning-tier, not refusal — blank nodes are idiomatic in Turtle); reject unparseable triples (refusal-tier).\n\nDone when: `cargo test import::ttl` passes; a Turtle file with prefixed IRIs imports cleanly; blank-node subjects produce warnings only.",
+            "id": "dont-2nu",
+            "issue_type": "feature",
+            "labels": [
+              "deferred"
+            ],
+            "owner": "charly.vibes@proton.me",
+            "priority": 2,
+            "status": "open",
+            "title": "Implement dont import ttl adapter",
+            "updated_at": "2026-09-29T10:28:02Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-05-05T18:41:13Z",
+            "created_by": "charly vibes",
+            "defer_until": "2026-10-08T00:00:00Z",
+            "dependencies": [
+              {
+                "created_at": "2026-05-05T15:41:15Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "dont-sap",
+                "issue_id": "dont-kq0",
+                "metadata": "{}",
+                "type": "blocks"
+              },
+              {
+                "created_at": "2026-05-05T15:51:37Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "dont-8cs",
+                "issue_id": "dont-kq0",
+                "metadata": "{}",
+                "type": "blocks"
+              }
+            ],
+            "dependency_count": 2,
+            "dependent_count": 0,
+            "description": "Implement 'dont why <entity-id>' as specified in dont-derived-queries. Returns entity plus explanatory context: applicable rules, remediation suggestions, and event history. Returns WhyView payload envelope.\n\nDone when: `cargo test derived::why` passes; 'dont why <id>' emits a WhyView with applicable rules listed; remediation suggestions reference concrete actions; a non-existent entity-id emits a structured not-found error.",
+            "id": "dont-kq0",
+            "issue_type": "feature",
+            "labels": [
+              "deferred"
+            ],
+            "owner": "charly.vibes@proton.me",
+            "priority": 2,
+            "status": "open",
+            "title": "Implement dont why explanatory query",
+            "updated_at": "2026-07-08T15:20:14Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-05-05T18:41:11Z",
+            "created_by": "charly vibes",
+            "defer_until": "2026-10-08T00:00:00Z",
+            "dependencies": [
+              {
+                "created_at": "2026-05-05T15:41:12Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "dont-c4a",
+                "issue_id": "dont-g1t",
+                "metadata": "{}",
+                "type": "blocks"
+              },
+              {
+                "created_at": "2026-05-05T15:51:50Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "dont-3ul",
+                "issue_id": "dont-g1t",
+                "metadata": "{}",
+                "type": "blocks"
+              }
+            ],
+            "dependency_count": 2,
+            "dependent_count": 0,
+            "description": "Implement 'dont import jsonld' adapter as specified in dont-import-adapters. Normalise JSON-LD input to dont import relations via shared import infrastructure (dont-3ul). Source-specific normalisation: expand @context before processing; map @id to CURIE using prefix registry; map rdfs:label / skos:prefLabel to term label; map rdfs:comment / skos:definition to definition; reject blank-node subjects (refusal-tier). Unknown predicates: warning-tier, not refusal.\n\nDone when: `cargo test import::jsonld` passes; a well-formed JSON-LD file imports without error; a blank-node-subject file emits a structured refusal.",
+            "id": "dont-g1t",
+            "issue_type": "feature",
+            "labels": [
+              "deferred"
+            ],
+            "owner": "charly.vibes@proton.me",
+            "priority": 2,
+            "status": "open",
+            "title": "Implement dont import jsonld adapter",
+            "updated_at": "2026-09-29T10:28:02Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-05-05T18:41:07Z",
+            "created_by": "charly vibes",
+            "defer_until": "2026-10-08T00:00:00Z",
+            "dependencies": [
+              {
+                "created_at": "2026-05-05T15:41:09Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "dont-sap",
+                "issue_id": "dont-a84",
+                "metadata": "{}",
+                "type": "blocks"
+              }
+            ],
+            "dependency_count": 1,
+            "dependent_count": 0,
+            "description": "Implement harness-mode detection as specified in dont-spawn-protocol. Priority order: --direct > DONT_HARNESS env var > MCP > piped stdout > interactive shell. Deterministic timeout-vs-callback race resolution: the first event (callback or timeout) wins; the second is discarded idempotently.\n\nDone when: `cargo test harness::detection` passes for all five mode paths; DONT_HARNESS env var overrides piped-stdout detection; --direct overrides DONT_HARNESS; race resolution test verifies that a late timeout after a callback produces no duplicate state change.",
+            "id": "dont-a84",
+            "issue_type": "feature",
+            "labels": [
+              "deferred"
+            ],
+            "owner": "charly.vibes@proton.me",
+            "priority": 2,
+            "status": "open",
+            "title": "Implement harness-mode detection",
+            "updated_at": "2026-07-08T15:20:14Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-05-05T18:41:05Z",
+            "created_by": "charly vibes",
+            "defer_until": "2026-10-08T00:00:00Z",
+            "dependencies": [
+              {
+                "created_at": "2026-05-05T15:41:07Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "dont-c4a",
+                "issue_id": "dont-c0y",
+                "metadata": "{}",
+                "type": "blocks"
+              },
+              {
+                "created_at": "2026-05-05T15:51:52Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "dont-3ul",
+                "issue_id": "dont-c0y",
+                "metadata": "{}",
+                "type": "blocks"
+              }
+            ],
+            "dependency_count": 2,
+            "dependent_count": 0,
+            "description": "Implement 'dont import bioregistry' adapter as specified in dont-import-adapters. Normalise Bioregistry API responses to dont import relations via shared import infrastructure (dont-3ul). Source-specific normalisation: fetch prefix record from Bioregistry API; map 'name' to term label; map 'description' to definition; map 'prefix' to CURIE prefix; map 'synonyms' to alternate labels; records missing 'name' or 'prefix': refusal-tier; records missing 'description': warning-tier, import with empty definition.\n\nDone when: `cargo test import::bioregistry` passes (using fixture data, not live API); a complete record imports cleanly; a record missing 'prefix' emits a structured refusal.",
+            "id": "dont-c0y",
+            "issue_type": "feature",
+            "labels": [
+              "deferred"
+            ],
+            "owner": "charly.vibes@proton.me",
+            "priority": 2,
+            "status": "open",
+            "title": "Implement dont import bioregistry adapter",
+            "updated_at": "2026-09-29T10:28:02Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-05-05T18:41:01Z",
+            "created_by": "charly vibes",
+            "defer_until": "2026-10-08T00:00:00Z",
+            "dependencies": [
+              {
+                "created_at": "2026-05-05T15:41:03Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "dont-sap",
+                "issue_id": "dont-lei",
+                "metadata": "{}",
+                "type": "blocks"
+              }
+            ],
+            "dependency_count": 1,
+            "dependent_count": 1,
+            "description": "Implement spawn lifecycle management as specified in dont-spawn-protocol: spawn expiry with configured timeout window, expiry sweep that emits spawn_timeout event and restores pre-spawn status, and late callback handling that still applies with warning.\n\nAFK path: harness-mode — emit spawn_timeout envelope on expiry. HITL path: direct mode — defer until harness path is verified.\n\nDone when: `cargo test spawn::expiry` and `cargo test spawn::late_callback` pass; a spawned entity times out deterministically and its status reverts.",
+            "id": "dont-lei",
+            "issue_type": "feature",
+            "labels": [
+              "deferred"
+            ],
+            "owner": "charly.vibes@proton.me",
+            "priority": 2,
+            "status": "open",
+            "title": "Implement spawn lifecycle: expiry, callbacks, and dont spawns command",
+            "updated_at": "2026-09-29T10:28:02Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-05-05T18:41:00Z",
+            "created_by": "charly vibes",
+            "defer_until": "2026-10-08T00:00:00Z",
+            "dependencies": [
+              {
+                "created_at": "2026-05-05T15:41:02Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "dont-c4a",
+                "issue_id": "dont-zum",
+                "metadata": "{}",
+                "type": "blocks"
+              },
+              {
+                "created_at": "2026-05-05T15:51:53Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "dont-3ul",
+                "issue_id": "dont-zum",
+                "metadata": "{}",
+                "type": "blocks"
+              }
+            ],
+            "dependency_count": 2,
+            "dependent_count": 0,
+            "description": "Implement 'dont import openalex' as specified in dont-import-surface. OpenAlex API adapter with source-specific normalisation and rate limit config. Maps OpenAlex concepts to dont imported_term relations.\n\nSource-specific normalisation: map concept 'id' (OpenAlex URL) to CURIE via openalex: prefix; map 'display_name' to term label; map 'description' to definition when present (warning-tier if absent); map 'ancestors' to dont reference assertions; concepts missing 'id' or 'display_name': refusal-tier.\n\nDone when: `cargo test import::openalex` passes (API fixture); a complete concept imports cleanly; a concept with no description imports with a warning; ancestors are imported as reference assertions.",
+            "id": "dont-zum",
+            "issue_type": "feature",
+            "labels": [
+              "deferred"
+            ],
+            "owner": "charly.vibes@proton.me",
+            "priority": 2,
+            "status": "open",
+            "title": "Implement dont import openalex adapter",
+            "updated_at": "2026-09-29T10:28:02Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-05-05T18:40:55Z",
+            "created_by": "charly vibes",
+            "defer_until": "2026-10-08T00:00:00Z",
+            "dependencies": [
+              {
+                "created_at": "2026-05-05T15:51:52Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "dont-3ul",
+                "issue_id": "dont-50h",
+                "metadata": "{}",
+                "type": "blocks"
+              },
+              {
+                "created_at": "2026-05-05T15:40:56Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "dont-c4a",
+                "issue_id": "dont-50h",
+                "metadata": "{}",
+                "type": "blocks"
+              }
+            ],
+            "dependency_count": 2,
+            "dependent_count": 0,
+            "description": "Implement 'dont import wikidata' as specified in dont-import-surface. Wikidata SPARQL endpoint adapter with source-specific normalisation. Supports importer-specific rate limit configuration in config.toml.\n\nSource-specific normalisation: query Wikidata SPARQL for item labels and descriptions in English; map item QID to CURIE (wikidata:Q<id>); map rdfs:label to term label; map schema:description to definition; items missing English label: warning-tier; items missing QID: refusal-tier.\n\nDone when: `cargo test import::wikidata` passes (SPARQL fixture); a complete Wikidata item imports cleanly; an item missing English label imports with a warning; rate limit config in config.toml is respected.",
+            "id": "dont-50h",
+            "issue_type": "feature",
+            "labels": [
+              "deferred"
+            ],
+            "owner": "charly.vibes@proton.me",
+            "priority": 2,
+            "status": "open",
+            "title": "Implement dont import wikidata adapter",
+            "updated_at": "2026-09-29T10:28:02Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-05-05T18:40:54Z",
+            "created_by": "charly vibes",
+            "defer_until": "2026-10-08T00:00:00Z",
+            "dependencies": [
+              {
+                "created_at": "2026-05-05T15:40:56Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "dont-sap",
+                "issue_id": "dont-5p1",
+                "metadata": "{}",
+                "type": "blocks"
+              },
+              {
+                "created_at": "2026-05-05T15:51:53Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "dont-2tl",
+                "issue_id": "dont-5p1",
+                "metadata": "{}",
+                "type": "blocks"
+              }
+            ],
+            "dependency_count": 2,
+            "dependent_count": 0,
+            "description": "Implement 'dont overlook' spawn verb as specified in dont-spawn-protocol. Emits a spawn_request envelope in harness mode; calls the configured LLM provider in direct mode.\n\nAFK path (harness mode): emit spawn_request envelope with overlook intent — implement and verify this path first.\nHITL path (direct mode): call configured LLM provider from config.toml — defer until harness path is verified and LLM provider config (dont-2tl) is in place.\n\nDone when: `cargo test spawn::overlook_harness` passes; harness-mode emits correct envelope; direct-mode path is gated behind --direct flag.",
+            "id": "dont-5p1",
+            "issue_type": "feature",
+            "labels": [
+              "deferred"
+            ],
+            "owner": "charly.vibes@proton.me",
+            "priority": 2,
+            "status": "open",
+            "title": "Implement dont overlook spawn verb",
+            "updated_at": "2026-07-08T15:20:15Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-05-05T18:40:49Z",
+            "created_by": "charly vibes",
+            "defer_until": "2026-10-08T00:00:00Z",
+            "dependencies": [
+              {
+                "created_at": "2026-05-05T15:51:54Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "dont-2tl",
+                "issue_id": "dont-v8n",
+                "metadata": "{}",
+                "type": "blocks"
+              },
+              {
+                "created_at": "2026-05-05T15:40:50Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "dont-sap",
+                "issue_id": "dont-v8n",
+                "metadata": "{}",
+                "type": "blocks"
+              }
+            ],
+            "dependency_count": 2,
+            "dependent_count": 0,
+            "description": "Implement 'dont assume' spawn verb as specified in dont-spawn-protocol. Emits a spawn_request envelope in harness mode; calls the configured LLM provider in direct mode.\n\nAFK path (harness mode): emit spawn_request envelope with assume intent — implement and verify this path first.\nHITL path (direct mode): call configured LLM provider from config.toml — defer until harness path is verified and LLM provider config (dont-2tl) is in place.\n\nDone when: `cargo test spawn::assume_harness` passes; harness-mode emits correct envelope; direct-mode path is gated behind --direct flag.",
+            "id": "dont-v8n",
+            "issue_type": "feature",
+            "labels": [
+              "deferred"
+            ],
+            "owner": "charly.vibes@proton.me",
+            "priority": 2,
+            "status": "open",
+            "title": "Implement dont assume spawn verb",
+            "updated_at": "2026-07-08T15:20:15Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-05-05T18:40:48Z",
+            "created_by": "charly vibes",
+            "defer_until": "2026-10-08T00:00:00Z",
+            "dependencies": [
+              {
+                "created_at": "2026-05-05T15:51:52Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "dont-3ul",
+                "issue_id": "dont-4j1",
+                "metadata": "{}",
+                "type": "blocks"
+              },
+              {
+                "created_at": "2026-05-05T15:40:51Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "dont-c4a",
+                "issue_id": "dont-4j1",
+                "metadata": "{}",
+                "type": "blocks"
+              }
+            ],
+            "dependency_count": 2,
+            "dependent_count": 0,
+            "description": "Implement 'dont import ols' (OLS — Ontology Lookup Service) adapter as specified in dont-import-surface. HTTP-backed adapter with OLS-specific rate limit config support. Applies source-specific normalisation and shared URL safety checks.\n\nSource-specific normalisation: map OLS term 'iri' to CURIE via prefix registry; map 'label' to term label; map 'description[0]' to definition; map 'synonyms' to alternate labels; map 'is_obsolete: true' to a warning-tier flag; terms missing 'iri' or 'label': refusal-tier.\n\nDone when: `cargo test import::ols` passes (fixture data); a complete OLS term record imports cleanly; a record with is_obsolete: true imports with a warning; a term missing 'iri' emits a structured refusal.",
+            "id": "dont-4j1",
+            "issue_type": "feature",
+            "labels": [
+              "deferred"
+            ],
+            "owner": "charly.vibes@proton.me",
+            "priority": 2,
+            "status": "open",
+            "title": "Implement dont import ols adapter",
+            "updated_at": "2026-09-29T10:28:02Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-05-05T18:40:42Z",
+            "created_by": "charly vibes",
+            "defer_until": "2026-10-08T00:00:00Z",
+            "dependencies": [
+              {
+                "created_at": "2026-05-05T15:51:51Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "dont-3ul",
+                "issue_id": "dont-137",
+                "metadata": "{}",
+                "type": "blocks"
+              },
+              {
+                "created_at": "2026-05-05T15:40:43Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "dont-c4a",
+                "issue_id": "dont-137",
+                "metadata": "{}",
+                "type": "blocks"
+              }
+            ],
+            "dependency_count": 2,
+            "dependent_count": 0,
+            "description": "Implement 'dont import obo' adapter as specified in dont-import-adapters. Normalise OBO-format input to dont import relations via shared import infrastructure (dont-3ul). Source-specific normalisation: parse OBO stanza headers (id:, name:, def:, synonym:, is_a:, relationship:); map id: to CURIE; map name: to term label; map def: to definition (strip dbxref block); map is_a: and relationship: to dont assertions; reject malformed stanza ids (refusal-tier); unknown tags: warning-tier.\n\nDone when: `cargo test import::obo` passes; a minimal OBO file with id/name/def imports cleanly; a malformed stanza-id file emits a structured refusal.",
+            "id": "dont-137",
+            "issue_type": "feature",
+            "labels": [
+              "deferred"
+            ],
+            "owner": "charly.vibes@proton.me",
+            "priority": 2,
+            "status": "open",
+            "title": "Implement dont import obo adapter",
+            "updated_at": "2026-09-29T10:28:02Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-05-05T18:40:42Z",
+            "created_by": "charly vibes",
+            "defer_until": "2026-10-08T00:00:00Z",
+            "dependencies": [
+              {
+                "created_at": "2026-05-05T15:51:54Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "dont-2tl",
+                "issue_id": "dont-8ap",
+                "metadata": "{}",
+                "type": "blocks"
+              },
+              {
+                "created_at": "2026-05-05T15:40:44Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "dont-sap",
+                "issue_id": "dont-8ap",
+                "metadata": "{}",
+                "type": "blocks"
+              }
+            ],
+            "dependency_count": 2,
+            "dependent_count": 0,
+            "description": "Implement 'dont guess' spawn verb as specified in dont-spawn-protocol. Emits a spawn_request envelope in harness mode; calls the configured LLM provider in direct mode.\n\nAFK path (harness mode): emit spawn_request envelope with guess intent — implement and verify this path first.\nHITL path (direct mode): call configured LLM provider from config.toml — defer until harness path is verified and LLM provider config (dont-2tl) is in place.\n\nDone when: `cargo test spawn::guess_harness` passes; harness-mode emits correct envelope; direct-mode path is gated behind --direct flag.",
+            "id": "dont-8ap",
+            "issue_type": "feature",
+            "labels": [
+              "deferred"
+            ],
+            "owner": "charly.vibes@proton.me",
+            "priority": 2,
+            "status": "open",
+            "title": "Implement dont guess spawn verb",
+            "updated_at": "2026-07-08T15:20:15Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-05-05T18:40:34Z",
+            "created_by": "charly vibes",
+            "defer_until": "2026-10-08T00:00:00Z",
+            "dependencies": [
+              {
+                "created_at": "2026-05-05T15:40:37Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "dont-sap",
+                "issue_id": "dont-5hg",
+                "metadata": "{}",
+                "type": "blocks"
+              }
+            ],
+            "dependency_count": 1,
+            "dependent_count": 0,
+            "description": "Implement 'dont mcp' as specified in dont-mcp-interface. Runs dont as an MCP server over stdio, exposing the same command surface as MCP tools. Envelope-preserving: MCP tool results use the same JSON envelope schema as CLI output. MCP is optional and non-privileged.\n\nDone when: `cargo test mcp::` passes; echo '{\"jsonrpc\":\"2.0\",\"method\":\"tools/call\",\"params\":{\"name\":\"dont_show\",\"arguments\":{\"id\":\"<id>\"}},\"id\":1}' | dont mcp emits a valid JSON-RPC result with the dont envelope; an unknown tool name returns a JSON-RPC error, not a crash.",
+            "id": "dont-5hg",
+            "issue_type": "feature",
+            "labels": [
+              "deferred"
+            ],
+            "owner": "charly.vibes@proton.me",
+            "priority": 2,
+            "status": "open",
+            "title": "Implement dont mcp server mode over stdio",
+            "updated_at": "2026-07-08T15:20:16Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-05-05T18:40:33Z",
+            "created_by": "charly vibes",
+            "defer_until": "2026-10-08T00:00:00Z",
+            "dependencies": [
+              {
+                "created_at": "2026-05-05T15:40:36Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "dont-c4a",
+                "issue_id": "dont-3ul",
+                "metadata": "{}",
+                "type": "blocks"
+              }
+            ],
+            "dependency_count": 1,
+            "dependent_count": 8,
+            "description": "Implement the shared foundation for all import adapters as specified in dont-import-surface: idempotence via deterministic canonical_source_id, shared HTTP rate limiting (4 concurrent, 2 req/s per host, burst of 4), URL scheme safety checks (http/https only, no loopback/private), mixed DNS resolution refusal. Import writes only to import-related relations: imported_term, reference, prefix.\n\nDone when: `cargo test import::shared` passes; importing the same source URL twice inserts no duplicate rows; a private IP URL (192.168.x.x) emits a structured safety refusal; a fifth concurrent request blocks until a slot is free; import writes touch only imported_term, reference, and prefix relations.",
+            "id": "dont-3ul",
+            "issue_type": "feature",
+            "labels": [
+              "deferred"
+            ],
+            "notes": "Note (SCOPE-003): This is a horizontal prep ticket with no standalone demo value. If the shared infrastructure is small enough, consider folding it into dont-137 (OBO adapter, the first adapter). If kept separate, add an integration test that exercises a minimal import path end-to-end so the issue has a concrete done condition.",
+            "owner": "charly.vibes@proton.me",
+            "priority": 2,
+            "status": "open",
+            "title": "Implement shared import infrastructure",
+            "updated_at": "2026-09-29T10:28:02Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-05-05T18:40:27Z",
+            "created_by": "charly vibes",
+            "defer_until": "2026-10-08T00:00:00Z",
+            "dependencies": [
+              {
+                "created_at": "2026-05-05T15:40:30Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "dont-sap",
+                "issue_id": "dont-maw",
+                "metadata": "{}",
+                "type": "blocks"
+              }
+            ],
+            "dependency_count": 1,
+            "dependent_count": 0,
+            "description": "Implement 'dont sync-docs' as specified in dont-agent-help. Rewrites the managed block in .dont/AGENTS.md and any root-level docs that reference it. Must not edit content outside the managed block markers.\n\nDone when: `cargo test sync_docs::` passes; 'dont sync-docs' updates the managed block in .dont/AGENTS.md; content outside the managed block markers is byte-for-byte identical after the command; a missing managed block emits a structured error rather than creating a partial file.",
+            "id": "dont-maw",
+            "issue_type": "feature",
+            "labels": [
+              "deferred"
+            ],
+            "owner": "charly.vibes@proton.me",
+            "priority": 2,
+            "status": "open",
+            "title": "Implement dont sync-docs managed block rewriting",
+            "updated_at": "2026-07-08T15:20:16Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-05-05T18:40:19Z",
+            "created_by": "charly vibes",
+            "defer_until": "2026-10-08T00:00:00Z",
+            "dependencies": [
+              {
+                "created_at": "2026-05-05T15:40:23Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "dont-sap",
+                "issue_id": "dont-zoc",
+                "metadata": "{}",
+                "type": "blocks"
+              }
+            ],
+            "dependency_count": 1,
+            "dependent_count": 1,
+            "description": "Implement dont help command plumbing as specified in dont-agent-help: route 'dont help', 'dont help <cmd>', '<cmd> --help', and 'dont help --topics' to the correct output. Each flag gets its own red→green→refactor cycle.\n\nDone when: `cargo test help::` passes; `dont help` prints topic list; `dont conclude --help` emits command-specific help; `dont help --topics` lists all available topics.",
+            "id": "dont-zoc",
+            "issue_type": "feature",
+            "labels": [
+              "deferred"
+            ],
+            "owner": "charly.vibes@proton.me",
+            "priority": 2,
+            "status": "open",
+            "title": "Implement dont help command with Diataxis structure and topics",
+            "updated_at": "2026-09-29T10:28:02Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-11-18T16:22:16Z",
+            "created_by": "Test",
+            "dependency_count": 0,
+            "dependent_count": 0,
+            "description": "Observed committing the CI pin change: lefthook's end-of-file-fixer hook aborted with '/usr/bin/git: Argument list too long', so 'git commit' failed with a stack that looks like a content error. The hook pipes 'git diff --cached --name-only -z' into xargs -0 -I{} placing all paths on one sh -c command line; xargs -I implies one invocation per line normally, but the surrounding recipe still amplifies argv. Fix the hook to process files in bounded batches (drop -I, use a shell loop reading -d ''), so large commits do not fail spuriously. Workaround used: commit --no-verify.",
+            "id": "dont-fslk",
+            "issue_type": "bug",
+            "owner": "test@test.com",
+            "priority": 3,
+            "status": "open",
+            "title": "pre-commit end-of-file-fixer trips ARG_MAX on large staged sets",
+            "updated_at": "2026-11-18T16:22:16Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-10-16T14:36:48Z",
+            "created_by": "Test",
+            "dependency_count": 0,
+            "dependent_count": 0,
+            "description": "Sweep (2026-10-16): `openspec validate --all --strict` with @fission-ai/openspec@1.14.2 (latest) fails where the globally-installed 0.19.0 passes — the org-wide upgrade to openspec 1.x is blocked on this repo's corpus.\n\n**Status:** Totals: 1 passed, 33 failed (34 items) (0.19 passes)\n**Failing items:** change/add-eval-readiness,[ERROR] dont-cli-surface/spec.md: MODIFIED \"Universal flags on every subcommand\" omits scenario(s) the current spec still has: \"author flag overrides identity\", \"json flag emits structured envelope\", \"human mode is default\", \"plain flag suppresses formatting\", \"direct flag bypasses harness\". The modified block has 2 scenarios; the current spec has 5 scenarios. It adds 2 scenarios not in the current spec: \"no-persist flag is accepted on all subcommands without error\", \"no-persist appears in help and completions\". Copy the omitted scenarios into the MODIFIED block (a MODIFIED requirement replaces the whole block, so archive refuses to drop them).,[ERROR] dont-envelope/spec.md: MODIFIED \"Typed payload discriminator\" omits scenario(s) the current spec still has: \"envelope_kind matches the data payload type\", \"canonical envelope_kind values are enumerated\". The modified block has 2 scenarios; the current spec has 2 scenarios. It adds 2 scenarios not in the current spec: \"stats command returns stats envelope_kind\", \"eval export command returns eval_export envelope_kind\". Copy the omitted scenarios into the MODIFIED block (a MODIFIED requirement replaces the whole block, so archive refuses to drop them).,change/add-log-sync,[ERROR] dont-project-layout/spec.md: MODIFIED \"Core layout entries and roles\" omits scenario(s) the current spec still has: \"canonical agent docs live under .dont\", \"rule files live under rules directory\", \"schema docs live under schemas directory\". The modified block has 2 scenarios; the current spec has 3 scenarios. It adds 2 scenarios not in the current spec: \"events.jsonl is a recognised layout entry\", \"db.cozo and associated files are gitignored\". Copy the omitted scenarios into the MODIFIED block (a MODIFIED requirement replaces the whole block, so archive refuses to drop them).,change/add-managed-agent-skills,change/add-mdbook-docs-site,change/add-wasm-claims-query,spec/cli-core,spec/config,spec/dont-agent-help,spec/dont-build,spec/dont-cli-core,spec/dont-cli-surface,spec/dont-core,spec/dont-data-model,spec/dont-derived-queries,spec/dont-envelope,spec/dont-errors,spec/dont-evidence-locators,spec/dont-glossary,spec/dont-ground-command,spec/dont-harness-cli,spec/dont-import-surface,spec/dont-init-modes,spec/dont-lifecycle-verbs,spec/dont-mcp-interface,spec/dont-payload-types,spec/dont-project-config,spec/dont-project-layout,spec/dont-rule-claim-schema,spec/dont-rule-cli,spec/dont-rule-engine,spec/dont-spawn-protocol,spec/dont-status-lifecycle,spec/dont-trace-query\n**Failure classes:** placeholder-Purpose delta-omits-scenarios long-requirement-text uncarried-sections\n\nContext: global install is `npm -g @fission-ai/openspec` under linuxbrew (shared by every repo). Full 35-repo sweep + failure-class taxonomy in `~/.whisper/repos/cv:charly-vibes/env.md` (openspec section). 1.14.2 also still has the TTY spinner flood (Fission-AI/OpenSpec#2106) — run validate piped or with `--no-interactive`.\n\n**Acceptance:**\n- [ ] Corpus passes `openspec validate --all --strict` under 1.14.2 with the same item set as 0.19.0\n- [ ] 0.19.0 keeps passing meanwhile (global install is still 0.19.0)\n- [ ] Any gate invoking openspec carries --no-interactive (TTY spinner flood)\n",
+            "id": "dont-5s9x",
+            "issue_type": "task",
+            "labels": [
+              "openspec-upgrade"
+            ],
+            "owner": "test@test.com",
+            "priority": 3,
+            "status": "open",
+            "title": "openspec 1.x upgrade blocked: 33 validation failures under @fission-ai/openspec@1.14.2",
+            "updated_at": "2026-10-16T14:36:48Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-09-15T23:43:43Z",
+            "created_by": "Test",
+            "dependency_count": 0,
+            "dependent_count": 0,
+            "description": "Found during dont-bpuo evaluation: in a repo with an initialized but empty claims store, 'dont check' prints 'all claims grounded' and exits 0 — indistinguishable from a real grounded pass. A gate over no claims enforces nothing (enforcement theater). Add a notice like '0 claims registered — gate is vacuous' (warning or distinct exit path) so adopters can tell the difference. Related: dont-bpuo ADR adoption ladder step 2 depends on knowing whether a repo actually has claim activity.",
+            "id": "dont-d8jf",
+            "issue_type": "feature",
+            "labels": [
+              "afk",
+              "complexity:m"
+            ],
+            "owner": "test@test.com",
+            "priority": 3,
+            "status": "open",
+            "title": "[DX] dont check should distinguish vacuous pass (no claims) from grounded pass",
+            "updated_at": "2026-09-15T23:43:43Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-07-31T21:25:23Z",
+            "created_by": "Test",
+            "dependency_count": 0,
+            "dependent_count": 0,
+            "description": "**File:** `src/store.rs:1657-1671`\n\nFor correctness in tests and harnesses that open multiple `Store` instances in\nthe same process, document this limitation or add a static `Mutex`.\n",
+            "id": "dont-7oif",
+            "issue_type": "bug",
+            "labels": [
+              "complexity:l",
+              "concurrency",
+              "design",
+              "severity:low",
+              "store"
+            ],
+            "metadata": {
+              "files": [
+                "src/store.rs"
+              ]
+            },
+            "owner": "test@test.com",
+            "priority": 3,
+            "status": "open",
+            "title": "`flock()`-based lock silently non-exclusive within single process",
+            "updated_at": "2026-07-31T21:39:47Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-07-31T21:25:23Z",
+            "created_by": "Test",
+            "dependency_count": 0,
+            "dependent_count": 0,
+            "description": "**Files:** `src/main.rs` (prime output), `AGENTS.md`\n\n`dont prime` tip says \"run `/dont-grill`\" but this is an external LLM skill, not\na binary command.\n\n**Fix:** Add a note: \"requires external skill installation; see AGENTS.md\".\n",
+            "id": "dont-k4rr",
+            "issue_type": "chore",
+            "labels": [
+              "afk",
+              "complexity:m",
+              "docs",
+              "severity:low"
+            ],
+            "metadata": {
+              "files": [
+                "src/main.rs",
+                "AGENTS.md"
+              ]
+            },
+            "notes": "Co-modifies src/main.rs with 8 other eval tickets (dont-12cp, dont-dbmi, dont-tdx4, dont-rzh0, dont-mt4j, dont-z8sr, dont-toy4, dont-k4rr, dont-5doz). Rebase/coordinate if picking up in parallel.",
+            "owner": "test@test.com",
+            "priority": 3,
+            "status": "open",
+            "title": "`dont-grill` skill pack referenced in `dont prime` output without install instructions",
+            "updated_at": "2026-07-31T21:41:04Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-07-31T21:25:22Z",
+            "created_by": "Test",
+            "dependency_count": 0,
+            "dependent_count": 0,
+            "description": "**File:** `docs/status.md`\n\n`dont import linkml <schema.yaml>` is implemented and working. Remove from \"not\nyet built\" section.\n",
+            "id": "dont-3png",
+            "issue_type": "chore",
+            "labels": [
+              "afk",
+              "complexity:m",
+              "docs",
+              "severity:low"
+            ],
+            "metadata": {
+              "files": [
+                "docs/status.md"
+              ]
+            },
+            "owner": "test@test.com",
+            "priority": 3,
+            "status": "open",
+            "title": "Docs: `docs/status.md` incorrectly lists `dont import linkml` as not built",
+            "updated_at": "2026-07-31T21:39:48Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-07-31T21:25:22Z",
+            "created_by": "Test",
+            "dependency_count": 0,
+            "dependent_count": 0,
+            "description": "**File:** `src/main.rs:1150-1160`\n\nThe `--session` flag is visible in `--help` but always errors.\n\n**Fix:** Hide with `#[arg(long, hide = true)]` until implemented.\n",
+            "id": "dont-5doz",
+            "issue_type": "bug",
+            "labels": [
+              "afk",
+              "cli",
+              "complexity:m",
+              "severity:low"
+            ],
+            "metadata": {
+              "files": [
+                "src/main.rs"
+              ]
+            },
+            "notes": "Co-modifies src/main.rs with 8 other eval tickets (dont-12cp, dont-dbmi, dont-tdx4, dont-rzh0, dont-mt4j, dont-z8sr, dont-toy4, dont-k4rr, dont-5doz). Rebase/coordinate if picking up in parallel.",
+            "owner": "test@test.com",
+            "priority": 3,
+            "status": "open",
+            "title": "`dont stats --session <id>` always returns \"not yet implemented\"",
+            "updated_at": "2026-07-31T21:41:05Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-07-31T21:25:21Z",
+            "created_by": "Test",
+            "dependency_count": 0,
+            "dependent_count": 0,
+            "description": "**File:** `Cargo.toml`\n\nCreates a Cargo warning and compiles the crate twice.\n\n**Fix:** Create `src/bin/dt.rs` with `fn main() { dont::main() }` (or a thin\nshim), or use a symlink.\n",
+            "id": "dont-x7d9",
+            "issue_type": "bug",
+            "labels": [
+              "afk",
+              "build",
+              "complexity:m",
+              "severity:low"
+            ],
+            "metadata": {
+              "files": [
+                "Cargo.toml"
+              ]
+            },
+            "owner": "test@test.com",
+            "priority": 3,
+            "status": "open",
+            "title": "Two `[[bin]]` entries pointing to same `src/main.rs` — double compilation warning",
+            "updated_at": "2026-07-31T21:39:48Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-07-10T16:48:07Z",
+            "created_by": "Test",
+            "dependencies": [
+              {
+                "created_at": "2026-07-10T13:48:31Z",
+                "created_by": "Test",
+                "depends_on_id": "dont-6vv9",
+                "issue_id": "dont-gihc",
+                "metadata": "{}",
+                "type": "blocks"
+              },
+              {
+                "created_at": "2026-07-10T13:48:32Z",
+                "created_by": "Test",
+                "depends_on_id": "dont-b9d7",
+                "issue_id": "dont-gihc",
+                "metadata": "{}",
+                "type": "blocks"
+              }
+            ],
+            "dependency_count": 2,
+            "dependent_count": 0,
+            "description": "Part of change: add-log-sync\nSpec: openspec/changes/add-log-sync/specs/dont-log-sync/spec.md — Requirement: Event log import supports --dry-run\nTasks: openspec/changes/add-log-sync/tasks.md §2.2a\n\nScope:\n- Add --dry-run flag to dont log import <path>\n- Dry-run: read and validate the file for well-formedness, compute which events would be applied and which skipped\n- Print the same summary as a real import (\"X applied, Y skipped\")\n- MUST NOT write any events to the store\n- MUST NOT change idempotence or validation semantics\n- Priority: P3 — deferrable if the base import (6vv9) is stable\n\nVerification:\n- cargo test --test log_import_dry_run\n- Manual: dont log import --dry-run teammate.jsonl prints summary, store unchanged (compare tx count before/after)\n- Manual: dont log import --dry-run malformed.jsonl exits non-zero with remediation, store unchanged",
+            "id": "dont-gihc",
+            "issue_type": "task",
+            "labels": [
+              "afk",
+              "complexity:m"
+            ],
+            "owner": "test@test.com",
+            "priority": 3,
+            "status": "open",
+            "title": "Add --dry-run support to dont log import",
+            "updated_at": "2026-09-29T10:28:02Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-05-12T19:11:55Z",
+            "created_by": "charly vibes",
+            "defer_until": "2026-10-08T00:00:00Z",
+            "dependencies": [
+              {
+                "created_at": "2026-05-12T16:11:58Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "dont-4k5.13",
+                "issue_id": "dont-ugp5",
+                "metadata": "{}",
+                "type": "blocks"
+              }
+            ],
+            "dependency_count": 1,
+            "dependent_count": 0,
+            "description": "**Why this matters**: The current dangling_definition rule only detects references to missing terms ('term:uuid' dep that resolves to None). It has no reverse-index scan to find terms that are defined but never referenced by any claim. The dont-4k5.13 audit confirmed this gap — a term with zero incoming references produces no violation.\\n\\n**What to do**: Add a second check in check() that iterates all terms, builds a set of referenced term IDs from all claim depends_on arrays, then fires a RuleMatch for any term whose ID is not in the set.\\n\\n**Acceptance criteria**:\\n- New test: term with zero references fires a violation\\n- Existing tests still pass\\n- Rule explanation (dangling_definition.md) updated to describe both detection directions\\n- No false positives on referenced terms",
+            "id": "dont-ugp5",
+            "issue_type": "task",
+            "labels": [
+              "deferred"
+            ],
+            "owner": "charly.vibes@proton.me",
+            "priority": 3,
+            "status": "open",
+            "title": "[CODE-QUALITY] dangling_definition rule: add reverse-index scan for unused term definitions",
+            "updated_at": "2026-07-08T15:20:16Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-05-12T18:58:05Z",
+            "created_by": "charly vibes",
+            "defer_until": "2026-10-08T00:00:00Z",
+            "dependency_count": 0,
+            "dependent_count": 0,
+            "description": "Why: seed_verified_claim_with_evidence and seed_assessed_hypotheses are duplicated in tests/lock.rs and tests/reopen.rs. This duplication was introduced when reopen_locked_claim_is_rejected needed to lock a claim as setup. What to do: create tests/common.rs (or tests/helpers.rs) with a shared module, update both files to use it. Accept criteria: helpers defined once, both test files use the shared module, all tests pass.",
+            "id": "dont-419p",
+            "issue_type": "task",
+            "labels": [
+              "deferred"
+            ],
+            "owner": "charly.vibes@proton.me",
+            "priority": 3,
+            "status": "open",
+            "title": "[REFACTOR] Extract shared test helpers to tests/common.rs",
+            "updated_at": "2026-07-08T15:20:16Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-05-11T23:28:05Z",
+            "created_by": "charly vibes",
+            "defer_until": "2026-10-08T00:00:00Z",
+            "dependency_count": 0,
+            "dependent_count": 0,
+            "description": "**Audit Area**: PERFORMANCE / **Epic**: dont-4k5 / **What to audit**: Run `cargo bloat` and check if binary size is reasonable. Flag any dependency that adds >500KB without clear justification. / **Risk**: Bloated binary size increases distribution overhead, slow cold starts, and signals unnecessary dependencies that also expand the attack surface. / **How to audit**: Run `cargo bloat --release --crates` and `cargo bloat --release -n 30`; identify the largest contributors; cross-reference with `Cargo.toml` to check if large deps can be replaced, feature-flagged, or removed.",
+            "id": "dont-hbry",
+            "issue_type": "task",
+            "labels": [
+              "deferred"
+            ],
+            "owner": "charly.vibes@proton.me",
+            "priority": 3,
+            "status": "open",
+            "title": "[PERFORMANCE] Binary size regression",
+            "updated_at": "2026-07-08T15:20:16Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-05-11T23:27:58Z",
+            "created_by": "charly vibes",
+            "defer_until": "2026-10-08T00:00:00Z",
+            "dependency_count": 0,
+            "dependent_count": 0,
+            "description": "**Audit Area**: PERFORMANCE / **Epic**: dont-4k5 / **What to audit**: The event log grows unboundedly. Audit whether reading the full store into memory is bounded or could OOM on very active projects. / **Risk**: On a project with thousands of claims and events, loading the entire store at startup could exhaust available memory, causing the process to be killed or the system to thrash. / **How to audit**: Profile memory usage with a synthetic large store (e.g. 10k events); check if the store is loaded eagerly or lazily; identify whether streaming or pagination is feasible for read-heavy commands.",
+            "id": "dont-z9c4",
+            "issue_type": "task",
+            "labels": [
+              "deferred"
+            ],
+            "owner": "charly.vibes@proton.me",
+            "priority": 3,
+            "status": "open",
+            "title": "[PERFORMANCE] Memory ceiling for large event logs",
+            "updated_at": "2026-07-08T15:20:17Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-05-11T23:27:50Z",
+            "created_by": "charly vibes",
+            "defer_until": "2026-10-08T00:00:00Z",
+            "dependency_count": 0,
+            "dependent_count": 0,
+            "description": "**Audit Area**: PORTABILITY / **Epic**: dont-4k5 / **What to audit**: Audit for Linux-specific file path separators, hardcoded `/` paths, or Linux-only system calls that would break on macOS or Windows. / **Risk**: Users on macOS or Windows would encounter runtime panics or wrong behavior due to platform-specific assumptions baked into the code. / **How to audit**: Search for hardcoded `/` path separators instead of `std::path::Path` joins; check for Linux-only crate features or `#[cfg(target_os = \"linux\")]` guards around code that should be cross-platform; run `cargo check --target x86_64-pc-windows-gnu` if feasible.",
+            "id": "dont-0mxq",
+            "issue_type": "task",
+            "labels": [
+              "deferred"
+            ],
+            "owner": "charly.vibes@proton.me",
+            "priority": 3,
+            "status": "open",
+            "title": "[PORTABILITY] Cross-platform assumptions",
+            "updated_at": "2026-07-08T15:20:17Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-05-11T22:58:50Z",
+            "created_by": "charly vibes",
+            "defer_until": "2026-10-08T00:00:00Z",
+            "dependency_count": 0,
+            "dependent_count": 0,
+            "description": "**Audit Area**: missing-specs\n**Epic**: dont-4k5\n**Feature**: Ability to pipe batches of claims or commands to dont via stdin for bulk processing\n**Why spec is needed**: Without a spec, batch consumers cannot predict delimiter handling, partial-failure semantics, ordering guarantees, or whether processing is atomic or record-by-record\n**Spec scope**: Input format (delimiter, encoding, max record size), error handling per record vs abort-all, output ordering, exit code semantics for partial success, and interaction with store transactions",
+            "id": "dont-ocoy",
+            "issue_type": "task",
+            "labels": [
+              "deferred"
+            ],
+            "owner": "charly.vibes@proton.me",
+            "priority": 3,
+            "status": "open",
+            "title": "[MISSING-SPEC] stdin batch processing: stdin pipe behavior not specced",
+            "updated_at": "2026-07-08T15:20:17Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-05-11T22:58:43Z",
+            "created_by": "charly vibes",
+            "defer_until": "2026-10-08T00:00:00Z",
+            "dependency_count": 0,
+            "dependent_count": 0,
+            "description": "**Audit Area**: missing-specs\n**Epic**: dont-4k5\n**Feature**: The SK11 format used for term labels within dont\n**Why spec is needed**: With the format defined only in code, any refactor can silently change label generation; external tools generating or parsing SK11 labels have no stable contract\n**Spec scope**: Formal grammar for SK11 labels, character set, length constraints, uniqueness domain, generation algorithm, collision handling, and parsing/validation rules",
+            "id": "dont-72yi",
+            "issue_type": "task",
+            "labels": [
+              "deferred"
+            ],
+            "owner": "charly.vibes@proton.me",
+            "priority": 3,
+            "status": "open",
+            "title": "[MISSING-SPEC] term label SK11 format: format definition lives in code, not spec",
+            "updated_at": "2026-07-08T15:20:17Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-05-11T22:58:35Z",
+            "created_by": "charly vibes",
+            "defer_until": "2026-10-08T00:00:00Z",
+            "dependency_count": 0,
+            "dependent_count": 0,
+            "description": "**Audit Area**: missing-specs\n**Epic**: dont-4k5\n**Feature**: Validation rules applied to claim structure (required fields, field formats, inter-field constraints)\n**Why spec is needed**: Validation logic embedded in code cannot be reviewed, tested, or extended independently; rule authors and integrators have no authoritative reference for what makes a claim structurally valid\n**Spec scope**: Complete list of structural constraints, error codes and messages for each violation, validation ordering, whether validation is strict or lenient by default, and the extension point for custom rules",
+            "id": "dont-jrbs",
+            "issue_type": "task",
+            "labels": [
+              "deferred"
+            ],
+            "owner": "charly.vibes@proton.me",
+            "priority": 3,
+            "status": "open",
+            "title": "[MISSING-SPEC] claim structure validation: structural rules not specced separately",
+            "updated_at": "2026-07-08T15:20:17Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-05-11T22:58:25Z",
+            "created_by": "charly vibes",
+            "defer_until": "2026-10-08T00:00:00Z",
+            "dependency_count": 0,
+            "dependent_count": 0,
+            "description": "**Audit Area**: missing-specs\n**Epic**: dont-4k5\n**Feature**: Detection of evidence drift — when evidence that supported a claim has changed or become stale\n**Why spec is needed**: Without a formal definition of drift, the detector may flag false positives or miss real drift; consumers cannot build reliable workflows on an undefined signal\n**Spec scope**: Formal definition of drift (content change, locator invalidation, temporal staleness), detection algorithm, severity levels, user-facing output format, and how drift events are recorded in the store",
+            "id": "dont-2unl",
+            "issue_type": "task",
+            "labels": [
+              "deferred"
+            ],
+            "owner": "charly.vibes@proton.me",
+            "priority": 3,
+            "status": "open",
+            "title": "[MISSING-SPEC] evidence drift detection: drift definition and detection algorithm not specced",
+            "updated_at": "2026-07-08T15:20:17Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-05-11T22:58:13Z",
+            "created_by": "charly vibes",
+            "defer_until": "2026-10-08T00:00:00Z",
+            "dependency_count": 0,
+            "dependent_count": 0,
+            "description": "**Audit Area**: missing-specs\n**Epic**: dont-4k5\n**Feature**: Mechanism by which dont detects that it is running inside an agent harness and adjusts its behavior accordingly\n**Why spec is needed**: Without a spec, harness detection logic is implementation-specific; external harnesses cannot reliably trigger or suppress harness mode, and tests cannot verify it deterministically\n**Spec scope**: Detection signals (env vars, file presence, flags), precedence among signals, observable behavior differences in harness vs normal mode, and how mode is exposed to consumers",
+            "id": "dont-a0un",
+            "issue_type": "task",
+            "labels": [
+              "deferred"
+            ],
+            "owner": "charly.vibes@proton.me",
+            "priority": 3,
+            "status": "open",
+            "title": "[MISSING-SPEC] harness mode detection: detection mechanism not specced",
+            "updated_at": "2026-07-08T15:20:18Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-05-11T22:58:03Z",
+            "created_by": "charly vibes",
+            "defer_until": "2026-10-08T00:00:00Z",
+            "dependency_count": 0,
+            "dependent_count": 0,
+            "description": "**Audit Area**: missing-specs\n**Epic**: dont-4k5\n**Feature**: The hypothesis assessment workflow including criteria used to evaluate and update hypothesis status\n**Why spec is needed**: Without defined criteria, assessments are subjective and non-reproducible; agents and users may reach different verdicts on identical evidence sets\n**Spec scope**: Assessment input requirements, scoring/criteria schema, verdict vocabulary, workflow steps (who assesses, when, how conflicts resolve), and how assessments are stored and surfaced",
+            "id": "dont-nqj4",
+            "issue_type": "task",
+            "labels": [
+              "deferred"
+            ],
+            "owner": "charly.vibes@proton.me",
+            "priority": 3,
+            "status": "open",
+            "title": "[MISSING-SPEC] hypothesis assessment: assessment criteria and workflow not specced",
+            "updated_at": "2026-07-08T15:20:18Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-05-11T22:57:49Z",
+            "created_by": "charly vibes",
+            "defer_until": "2026-10-08T00:00:00Z",
+            "dependency_count": 0,
+            "dependent_count": 0,
+            "description": "**Audit Area**: missing-specs\n**Epic**: dont-4k5\n**Feature**: Atom define and atom dismiss commands and the status states an atom can occupy\n**Why spec is needed**: Without a lifecycle spec, it is undefined whether a dismissed atom can be redefined, what happens to claims referencing a dismissed atom, and what terminal vs recoverable states exist\n**Spec scope**: Valid states (e.g. active, dismissed, archived), allowed transitions, guard conditions, effect on dependent claims and hypotheses, and event log representation of each transition",
+            "id": "dont-8m5y",
+            "issue_type": "task",
+            "labels": [
+              "deferred"
+            ],
+            "owner": "charly.vibes@proton.me",
+            "priority": 3,
+            "status": "open",
+            "title": "[MISSING-SPEC] atom lifecycle: create/dismiss/status transitions not specced",
+            "updated_at": "2026-07-08T15:20:18Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-05-11T22:57:36Z",
+            "created_by": "charly vibes",
+            "defer_until": "2026-10-08T00:00:00Z",
+            "dependency_count": 0,
+            "dependent_count": 0,
+            "description": "**Audit Area**: missing-specs\n**Epic**: dont-4k5\n**Feature**: Anchor syntax used in evidence locators to reference specific positions within source documents\n**Why spec is needed**: Ambiguous anchor formats lead to non-reproducible locators; without a spec, two tools may produce different anchors for the same position\n**Spec scope**: Anchor grammar (BNF or similar), supported document types, uniqueness and stability guarantees, resolution algorithm, and behavior when the anchor target is missing or moved",
+            "id": "dont-i0a4",
+            "issue_type": "task",
+            "labels": [
+              "deferred"
+            ],
+            "owner": "charly.vibes@proton.me",
+            "priority": 3,
+            "status": "open",
+            "title": "[MISSING-SPEC] evidence locator anchor syntax: anchor format not fully specced",
+            "updated_at": "2026-07-08T15:20:18Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-05-11T22:57:24Z",
+            "created_by": "charly vibes",
+            "defer_until": "2026-10-08T00:00:00Z",
+            "dependency_count": 0,
+            "dependent_count": 0,
+            "description": "**Audit Area**: missing-specs\n**Epic**: dont-4k5\n**Feature**: The rules test command that validates rule definitions against example claims\n**Why spec is needed**: Test authors have no contract for what inputs are valid, what output format is produced, or what exit codes signal pass/fail; CI integration is fragile without this\n**Spec scope**: Input format (rule file + fixture format), output schema, exit code semantics, reporting of individual assertion failures, and integration with the broader rule definition format",
+            "id": "dont-a3uh",
+            "issue_type": "task",
+            "labels": [
+              "deferred"
+            ],
+            "owner": "charly.vibes@proton.me",
+            "priority": 3,
+            "status": "open",
+            "title": "[MISSING-SPEC] rule test framework: rules test command spec missing",
+            "updated_at": "2026-07-08T15:20:18Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-05-11T22:57:18Z",
+            "created_by": "charly vibes",
+            "defer_until": "2026-10-08T00:00:00Z",
+            "dependency_count": 0,
+            "dependent_count": 0,
+            "description": "**Audit Area**: missing-specs\n**Epic**: dont-4k5\n**Feature**: [project], [output], and [storage] config blocks and how they inherit from or override each other\n**Why spec is needed**: Without precedence rules, users cannot predict which value wins when the same key appears in multiple blocks or in both a config file and environment variables\n**Spec scope**: Block resolution order, key-level vs block-level override semantics, environment variable interaction, defaults, and error behavior for conflicting definitions",
+            "id": "dont-6077",
+            "issue_type": "task",
+            "labels": [
+              "deferred"
+            ],
+            "owner": "charly.vibes@proton.me",
+            "priority": 3,
+            "status": "open",
+            "title": "[MISSING-SPEC] config block inheritance: override precedence rules not specced",
+            "updated_at": "2026-07-08T15:20:18Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-05-11T22:57:10Z",
+            "created_by": "charly vibes",
+            "defer_until": "2026-10-08T00:00:00Z",
+            "dependency_count": 0,
+            "dependent_count": 0,
+            "description": "**Audit Area**: missing-specs\n**Epic**: dont-4k5\n**Feature**: The on-disk event log file that persists all dont state\n**Why spec is needed**: Tooling, migrations, and disaster recovery all depend on knowing the exact file format; undocumented format means any refactor can silently corrupt existing stores\n**Spec scope**: File encoding, line/record delimiter, event envelope structure, field ordering, schema versioning, forward/backward compatibility rules, and canonical file location",
+            "id": "dont-7wp4",
+            "issue_type": "task",
+            "labels": [
+              "deferred"
+            ],
+            "owner": "charly.vibes@proton.me",
+            "priority": 3,
+            "status": "open",
+            "title": "[MISSING-SPEC] store file format: event log on-disk format not specced",
+            "updated_at": "2026-07-08T15:20:18Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-05-11T22:57:02Z",
+            "created_by": "charly vibes",
+            "defer_until": "2026-10-08T00:00:00Z",
+            "dependency_count": 0,
+            "dependent_count": 0,
+            "description": "**Audit Area**: missing-specs\n**Epic**: dont-4k5\n**Feature**: Recording of mode changes (e.g. harness vs normal) as events in the store\n**Why spec is needed**: Without a spec, it is unclear which transitions must be recorded, what fields a mode-change event must carry, and how consumers should reconstruct the current mode from the event log\n**Spec scope**: Mode change event schema, valid mode values and transitions, ordering guarantees relative to other events, and query/replay semantics",
+            "id": "dont-hp6o",
+            "issue_type": "task",
+            "labels": [
+              "deferred"
+            ],
+            "owner": "charly.vibes@proton.me",
+            "priority": 3,
+            "status": "open",
+            "title": "[MISSING-SPEC] mode tracking: mode change recording spec missing",
+            "updated_at": "2026-07-08T15:20:19Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-05-11T22:56:54Z",
+            "created_by": "charly vibes",
+            "defer_until": "2026-10-08T00:00:00Z",
+            "dependency_count": 0,
+            "dependent_count": 0,
+            "description": "**Audit Area**: missing-specs\n**Epic**: dont-4k5\n**Feature**: completions --json flag that wraps shell completion output in a JSON envelope\n**Why spec is needed**: Consumers integrating the JSON envelope have no contract for field names, schema version, or error representation; any code change could silently break integrations\n**Spec scope**: JSON schema (fields, types, required vs optional), versioning strategy, error/empty-result representation, and interaction with each supported shell type",
+            "id": "dont-36t",
+            "issue_type": "task",
+            "labels": [
+              "deferred"
+            ],
+            "owner": "charly.vibes@proton.me",
+            "priority": 3,
+            "status": "open",
+            "title": "[MISSING-SPEC] completions --json: envelope format for completions not specced",
+            "updated_at": "2026-07-08T15:20:19Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-05-11T22:56:44Z",
+            "created_by": "charly vibes",
+            "defer_until": "2026-10-08T00:00:00Z",
+            "dependency_count": 0,
+            "dependent_count": 0,
+            "description": "**Audit Area**: missing-specs\n**Epic**: dont-4k5\n**Feature**: dont prime command that outputs orientation/onboarding context for the project\n**Why spec is needed**: Without a spec, it is unclear what content prime must include, what order sections appear in, and what constitutes a complete orientation output\n**Spec scope**: Required sections, ordering, format (plain vs structured), machine-readable option, and relationship to CLAUDE.md / wai status output",
+            "id": "dont-9xt",
+            "issue_type": "task",
+            "labels": [
+              "deferred"
+            ],
+            "owner": "charly.vibes@proton.me",
+            "priority": 3,
+            "status": "open",
+            "title": "[MISSING-SPEC] dont prime: orientation command lacks spec document",
+            "updated_at": "2026-07-08T15:20:19Z"
+          }
+        ]
+      },
+      {
+        "name": "git",
+        "observed_at": "2026-12-01T21:58:08.992191685+00:00",
+        "staleness": "fresh",
+        "payload": {
+          "ahead": 0,
+          "behind": 0,
+          "branch": "main",
+          "dirty_files": 18,
+          "upstream_detail": null
+        }
+      },
+      {
+        "name": "openspec",
+        "observed_at": "2026-12-01T21:58:09.173596908+00:00",
+        "staleness": "fresh",
+        "payload": {
+          "active_changes": 5,
+          "changes": [
+            {
+              "completedTasks": 0,
+              "lastModified": "2026-11-18T14:53:50.130Z",
+              "name": "add-wasm-claims-query",
+              "status": "in-progress",
+              "totalTasks": 33
+            },
+            {
+              "completedTasks": 10,
+              "lastModified": "2026-11-18T14:53:50.114Z",
+              "name": "add-mdbook-docs-site",
+              "status": "complete",
+              "totalTasks": 10
+            },
+            {
+              "completedTasks": 0,
+              "lastModified": "2026-11-18T14:53:50.104Z",
+              "name": "add-managed-agent-skills",
+              "status": "in-progress",
+              "totalTasks": 15
+            },
+            {
+              "completedTasks": 0,
+              "lastModified": "2026-11-18T14:53:50.091Z",
+              "name": "add-log-sync",
+              "status": "in-progress",
+              "totalTasks": 21
+            },
+            {
+              "completedTasks": 15,
+              "lastModified": "2026-11-18T14:53:50.085Z",
+              "name": "add-eval-readiness",
+              "status": "complete",
+              "totalTasks": 15
+            }
+          ]
+        }
+      }
+    ]
+  }
+}
