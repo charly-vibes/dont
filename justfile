@@ -94,7 +94,7 @@ fmt-check:
 lint:
   cargo fmt --all --check
   cargo clippy --all-targets --all-features -- -D warnings
-  typos
+  typos --exclude '.beads'  # dont-67jk: generated beads export, machine IDs not prose
   vale README.md AGENTS.md CLAUDE.md llm.txt
 
 docs-build:
