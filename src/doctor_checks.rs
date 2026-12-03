@@ -346,6 +346,7 @@ pub fn doctor_payload_from_report(report: &genesis::doctor::DoctorReport) -> ser
                     genesis::doctor::CheckStatus::Pass => "pass",
                     genesis::doctor::CheckStatus::Warn => "warn",
                     genesis::doctor::CheckStatus::Fail => "fail",
+                    genesis::doctor::CheckStatus::NotApplicable => "not-applicable",
                 },
                 "detail": c.message,
             })
