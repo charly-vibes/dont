@@ -6551,6 +6551,7 @@ fn main() {
                 title: title.clone(),
                 body: body.clone(),
                 labels: vec![kind.clone()],
+                host: None,
                 dry_run: false,
             }) {
                 Ok(result) => {
