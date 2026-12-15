@@ -1,32 +1,32 @@
 {
   "ok": true,
   "envelope_version": "0.1",
-  "cli_version": "0.3.1",
+  "cli_version": "0.5.0",
   "envelope_kind": "ok",
   "data": {
     "schema_version": "brief.v1",
-    "as_of": "2026-12-01",
-    "generated_at": "2026-12-01T21:58:09.176290061Z",
+    "as_of": "2026-12-15",
+    "generated_at": "2026-12-15T17:05:19.996998331Z",
     "sources": [
       {
         "name": "beads",
         "status": "present",
-        "observed_at": "2026-11-27T13:48:10Z",
+        "observed_at": "2026-12-15T17:04:06Z",
         "staleness": "fresh",
         "detail": null
       },
       {
         "name": "git",
         "status": "present",
-        "observed_at": "2026-11-27T22:27:21Z",
+        "observed_at": "2026-12-15T15:23:39Z",
         "staleness": "fresh",
         "detail": null
       },
       {
         "name": "openspec",
         "status": "present",
-        "observed_at": "2026-11-18T14:53:50.129865609Z",
-        "staleness": "fresh",
+        "observed_at": "2026-11-18T15:04:33Z",
+        "staleness": "stale",
         "detail": null
       },
       {
@@ -40,7 +40,7 @@
         "name": "curation",
         "status": "present",
         "observed_at": "2026-11-18T21:12:08.647748858Z",
-        "staleness": "fresh",
+        "staleness": "stale",
         "detail": null
       }
     ],
@@ -59,7 +59,7 @@
         "blocked_by": [
           "dont-prqg"
         ],
-        "age_days": 15,
+        "age_days": 29,
         "reason": null,
         "confirmed_at": null
       },
@@ -69,7 +69,7 @@
         "status": "open",
         "priority": 1,
         "blocked_by": [],
-        "age_days": 6,
+        "age_days": 20,
         "reason": null,
         "confirmed_at": null
       },
@@ -79,7 +79,7 @@
         "status": "open",
         "priority": 1,
         "blocked_by": [],
-        "age_days": 6,
+        "age_days": 20,
         "reason": null,
         "confirmed_at": null
       },
@@ -91,7 +91,7 @@
         "blocked_by": [
           "dont-gwx9.1"
         ],
-        "age_days": 6,
+        "age_days": 20,
         "reason": null,
         "confirmed_at": null
       },
@@ -103,7 +103,7 @@
         "blocked_by": [
           "dont-gwx9.5"
         ],
-        "age_days": 6,
+        "age_days": 20,
         "reason": null,
         "confirmed_at": null
       },
@@ -115,7 +115,7 @@
         "blocked_by": [
           "dont-gwx9.6"
         ],
-        "age_days": 6,
+        "age_days": 20,
         "reason": null,
         "confirmed_at": null
       },
@@ -125,7 +125,7 @@
         "status": "in_progress",
         "priority": 1,
         "blocked_by": [],
-        "age_days": 4,
+        "age_days": 18,
         "reason": null,
         "confirmed_at": null
       },
@@ -135,7 +135,7 @@
         "status": "open",
         "priority": 1,
         "blocked_by": [],
-        "age_days": 15,
+        "age_days": 29,
         "reason": null,
         "confirmed_at": null
       },
@@ -145,7 +145,7 @@
         "status": "open",
         "priority": 1,
         "blocked_by": [],
-        "age_days": 207,
+        "age_days": 221,
         "reason": null,
         "confirmed_at": null
       },
@@ -155,7 +155,7 @@
         "status": "open",
         "priority": 1,
         "blocked_by": [],
-        "age_days": 15,
+        "age_days": 29,
         "reason": null,
         "confirmed_at": null
       },
@@ -165,7 +165,7 @@
         "status": "open",
         "priority": 2,
         "blocked_by": [],
-        "age_days": 210,
+        "age_days": 224,
         "reason": null,
         "confirmed_at": null
       },
@@ -175,7 +175,7 @@
         "status": "open",
         "priority": 2,
         "blocked_by": [],
-        "age_days": 61,
+        "age_days": 75,
         "reason": null,
         "confirmed_at": null
       },
@@ -187,7 +187,7 @@
         "blocked_by": [
           "dont-3ul"
         ],
-        "age_days": 210,
+        "age_days": 224,
         "reason": null,
         "confirmed_at": null
       },
@@ -199,7 +199,7 @@
         "blocked_by": [
           "dont-3ul"
         ],
-        "age_days": 210,
+        "age_days": 224,
         "reason": null,
         "confirmed_at": null
       },
@@ -211,7 +211,7 @@
         "blocked_by": [
           "dont-3ul"
         ],
-        "age_days": 210,
+        "age_days": 224,
         "reason": null,
         "confirmed_at": null
       }
@@ -225,7 +225,7 @@
         "blocked_by": [
           "dont-prqg"
         ],
-        "age_days": 15,
+        "age_days": 29,
         "reason": null,
         "confirmed_at": null
       },
@@ -237,7 +237,7 @@
         "blocked_by": [
           "dont-gwx9.1"
         ],
-        "age_days": 6,
+        "age_days": 20,
         "reason": null,
         "confirmed_at": null
       },
@@ -249,7 +249,7 @@
         "blocked_by": [
           "dont-gwx9.5"
         ],
-        "age_days": 6,
+        "age_days": 20,
         "reason": null,
         "confirmed_at": null
       },
@@ -261,7 +261,7 @@
         "blocked_by": [
           "dont-gwx9.6"
         ],
-        "age_days": 6,
+        "age_days": 20,
         "reason": null,
         "confirmed_at": null
       },
@@ -273,7 +273,7 @@
         "blocked_by": [
           "dont-3ul"
         ],
-        "age_days": 210,
+        "age_days": 224,
         "reason": null,
         "confirmed_at": null
       }
@@ -285,7 +285,7 @@
         "status": "open",
         "priority": 1,
         "blocked_by": [],
-        "age_days": 6,
+        "age_days": 20,
         "reason": null,
         "confirmed_at": null
       },
@@ -295,7 +295,7 @@
         "status": "open",
         "priority": 1,
         "blocked_by": [],
-        "age_days": 6,
+        "age_days": 20,
         "reason": null,
         "confirmed_at": null
       },
@@ -305,7 +305,7 @@
         "status": "open",
         "priority": 1,
         "blocked_by": [],
-        "age_days": 15,
+        "age_days": 29,
         "reason": null,
         "confirmed_at": null
       },
@@ -315,7 +315,7 @@
         "status": "open",
         "priority": 1,
         "blocked_by": [],
-        "age_days": 207,
+        "age_days": 221,
         "reason": null,
         "confirmed_at": null
       },
@@ -325,7 +325,7 @@
         "status": "open",
         "priority": 1,
         "blocked_by": [],
-        "age_days": 15,
+        "age_days": 29,
         "reason": null,
         "confirmed_at": null
       }
@@ -334,33 +334,33 @@
     "needs_retriage": [],
     "recent": [
       {
-        "sha": "3eb75f500d112b15e8408df58f7724cbbd66f91b",
-        "committed_at": "2026-11-27T22:27:21Z",
-        "subject": "feat(release): attach wild contract bundle to releases (bd wild-0tk)",
+        "sha": "9282af884f596a705aaec68178669c2a93a1e185",
+        "committed_at": "2026-12-15T15:23:39Z",
+        "subject": "deps: relock ddl 0.14.3 - npm bin wrapper exec-stub fix (DULCE-DE-LECHE v0.14.3)",
         "outcome": null
       },
       {
-        "sha": "5a08d77fbd3b296693aa8e5e18935a1a0b4c8749",
-        "committed_at": "2026-11-27T15:21:20Z",
-        "subject": "refactor(envelope): delete envelope fork, use genesis::envelope 0.14 with caller-supplied versions (genesis-la4)",
+        "sha": "0cd27401bf526235e2d6e9d9f2a93c8e718d8f87",
+        "committed_at": "2026-12-15T14:38:37Z",
+        "subject": "ci: drop stale rust-cache ddl that shadows the bootstrapped 0.14.2 (DDL-5f0m)",
         "outcome": null
       },
       {
-        "sha": "1f8f24c0fd08d9393bbb83ef0ede3f362e5b09da",
-        "committed_at": "2026-11-25T18:12:56Z",
-        "subject": "fix(lint): exclude generated brief files from typos",
+        "sha": "5f46c137208b264f5d7f1786434cad3d922c1c98",
+        "committed_at": "2026-12-15T14:34:20Z",
+        "subject": "chore: declare the tool environment and convert CI to the lock (DDL-5f0m)",
         "outcome": null
       },
       {
-        "sha": "ca2ccd7979437f6004e90b082e22048b16706766",
-        "committed_at": "2026-11-25T17:15:42Z",
-        "subject": "beads: file kaya-adoption epic + 4-child chain (dont-gwx9)",
+        "sha": "d8b1ae5f3c9c9b220c836a67fd811d6356806447",
+        "committed_at": "2026-12-03T21:56:01Z",
+        "subject": "lint: exclude .beads generated export from typos (dont-67jk) — machine IDs ('dont-39ot') are not prose and block every dep bump",
         "outcome": null
       },
       {
-        "sha": "a71ce96a95ca2b3f76b7219a7f11b4b2e6a9390e",
-        "committed_at": "2026-11-18T21:12:08Z",
-        "subject": "chore: dogfood podras — managed block, curation scaffold, committed brief",
+        "sha": "7d435d04710fc77299092fbe1572b154734f491f",
+        "committed_at": "2026-12-03T21:43:41Z",
+        "subject": "deps: genesis-vibes 0.17 — NotApplicable arm in doctor dashboard bridge (lint hook false-positives on .beads/issues.jsonl machine IDs — filed dont-lint-exclude follow-up)",
         "outcome": null
       }
     ],
@@ -370,27 +370,23 @@
       "signals": [
         {
           "kind": "orphan_commits",
-          "reason": "12 commits in the 14-day window link no tracker id or open work-item path: 1f8f24c0fd08d9393bbb83ef0ede3f362e5b09da (fix(lint): exclude generated brief files from typos); 3eb75f500d112b15e8408df58f7724cbbd66f91b (feat(release): attach wild contract bundle to releases (bd wild-0tk)); 4a7ef7f1c6b49225c9e9a14cfb7815465ed604eb (ci: install the pinned testaruda that 'just test' runs); 5a08d77fbd3b296693aa8e5e18935a1a0b4c8749 (refactor(envelope): delete envelope fork, use genesis::envelope 0.14 with caller-supplied versions (genesis-la4)); 6450ac0fe39d45ce68a2e279eefe4e38e4cc3c59 (test: always init the testaruda store before exec); 68618ed1b3c3b9bf932994141cff25d566ddb4df (chore(openspec): make change deltas plain; migrate project.md; pin 2.1.0); 83f4156b0e7cc5f2b60b531724d8215a8508591c (beads: file the end-of-file-fixer ARG_MAX defect); a177892bcddefd2c8c1d2c0f79d489cc65583cdd (chore(gates): record the gate commands in .ddl/config.toml); a71ce96a95ca2b3f76b7219a7f11b4b2e6a9390e (chore: dogfood podras — managed block, curation scaffold, committed brief); a769d642826d4d230edc1ff87c27c89052a7104e (chore(openspec): adopt the 2.1 artifact layout); ac4a0a0c0e4295e6e8c18411309e8b6508263142 (chore(gates): render the managed gate blocks from .ddl/config.toml); df1ce2cb5a026350354e648503c6db295d2679b2 (test(testaruda): stop routing .py at a pytest adapter with no suite)"
-        },
-        {
-          "kind": "spec_change_without_bead",
-          "reason": "openspec changes link no tracker id: `add-eval-readiness` changed 13 days ago, `add-log-sync` changed 13 days ago, `add-managed-agent-skills` changed 13 days ago, `add-mdbook-docs-site` changed 13 days ago, `add-wasm-claims-query` changed 13 days ago"
+          "reason": "4 commits in the 14-day window link no tracker id or open work-item path: 0cd27401bf526235e2d6e9d9f2a93c8e718d8f87 (ci: drop stale rust-cache ddl that shadows the bootstrapped 0.14.2 (DDL-5f0m)); 5f46c137208b264f5d7f1786434cad3d922c1c98 (chore: declare the tool environment and convert CI to the lock (DDL-5f0m)); 90f892ce3cf92e60d9ad260a393e3dc171fef39c (adoption: ddl 0.12.0 init --gates — armed pre-commit gates, canonical beads-semantics block, ticket-schema validation, status record + brief renders (DDL-44k)); 9282af884f596a705aaec68178669c2a93a1e185 (deps: relock ddl 0.14.3 - npm bin wrapper exec-stub fix (DULCE-DE-LECHE v0.14.3))"
         }
       ],
       "owner": null,
-      "reason": "orphan_commits: 12 commits in the 14-day window link no tracker id or open work-item path: 1f8f24c0fd08d9393bbb83ef0ede3f362e5b09da (fix(lint): exclude generated brief files from typos); 3eb75f500d112b15e8408df58f7724cbbd66f91b (feat(release): attach wild contract bundle to releases (bd wild-0tk)); 4a7ef7f1c6b49225c9e9a14cfb7815465ed604eb (ci: install the pinned testaruda that 'just test' runs); 5a08d77fbd3b296693aa8e5e18935a1a0b4c8749 (refactor(envelope): delete envelope fork, use genesis::envelope 0.14 with caller-supplied versions (genesis-la4)); 6450ac0fe39d45ce68a2e279eefe4e38e4cc3c59 (test: always init the testaruda store before exec); 68618ed1b3c3b9bf932994141cff25d566ddb4df (chore(openspec): make change deltas plain; migrate project.md; pin 2.1.0); 83f4156b0e7cc5f2b60b531724d8215a8508591c (beads: file the end-of-file-fixer ARG_MAX defect); a177892bcddefd2c8c1d2c0f79d489cc65583cdd (chore(gates): record the gate commands in .ddl/config.toml); a71ce96a95ca2b3f76b7219a7f11b4b2e6a9390e (chore: dogfood podras — managed block, curation scaffold, committed brief); a769d642826d4d230edc1ff87c27c89052a7104e (chore(openspec): adopt the 2.1 artifact layout); ac4a0a0c0e4295e6e8c18411309e8b6508263142 (chore(gates): render the managed gate blocks from .ddl/config.toml); df1ce2cb5a026350354e648503c6db295d2679b2 (test(testaruda): stop routing .py at a pytest adapter with no suite); spec_change_without_bead: openspec changes link no tracker id: `add-eval-readiness` changed 13 days ago, `add-log-sync` changed 13 days ago, `add-managed-agent-skills` changed 13 days ago, `add-mdbook-docs-site` changed 13 days ago, `add-wasm-claims-query` changed 13 days ago"
+      "reason": "orphan_commits: 4 commits in the 14-day window link no tracker id or open work-item path: 0cd27401bf526235e2d6e9d9f2a93c8e718d8f87 (ci: drop stale rust-cache ddl that shadows the bootstrapped 0.14.2 (DDL-5f0m)); 5f46c137208b264f5d7f1786434cad3d922c1c98 (chore: declare the tool environment and convert CI to the lock (DDL-5f0m)); 90f892ce3cf92e60d9ad260a393e3dc171fef39c (adoption: ddl 0.12.0 init --gates — armed pre-commit gates, canonical beads-semantics block, ticket-schema validation, status record + brief renders (DDL-44k)); 9282af884f596a705aaec68178669c2a93a1e185 (deps: relock ddl 0.14.3 - npm bin wrapper exec-stub fix (DULCE-DE-LECHE v0.14.3))"
     },
     "truncation": {
       "applied": true,
       "omitted_counts": {
         "blocked": 11,
-        "in_flight": 64,
-        "next": 54,
+        "in_flight": 65,
+        "next": 55,
         "recent": 195
       }
     },
-    "head_sha": "3eb75f500d112b15e8408df58f7724cbbd66f91b",
-    "source_hash": "c4fd22f7d02cb5902be6f7161a392bad65c3139715286eb165e9c319dc372550",
+    "head_sha": "9282af884f596a705aaec68178669c2a93a1e185",
+    "source_hash": "be8551eeff748c385c43b17060de10b49b46280ed3de424a807f2d9d9e68a21d",
     "warnings": []
   },
   "warnings": [],

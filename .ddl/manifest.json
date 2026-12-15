@@ -8,32 +8,8 @@
       "status": "installed",
       "compatible": ">=0.0.0"
     },
-    "wai": {
-      "installed": "2026.10.10",
-      "source": "pre-existing install (reconciled by ddl init)",
-      "status": "installed",
-      "compatible": ">=0.0.0"
-    },
     "podras": {
       "installed": "0.3.1",
-      "source": "pre-existing install (reconciled by ddl init)",
-      "status": "installed",
-      "compatible": ">=0.0.0"
-    },
-    "sad": {
-      "installed": "0.2.0",
-      "source": "pre-existing install (reconciled by ddl init)",
-      "status": "installed",
-      "compatible": ">=0.0.0"
-    },
-    "turu": {
-      "installed": "0.10.0",
-      "source": "pre-existing install (reconciled by ddl init)",
-      "status": "installed",
-      "compatible": ">=0.0.0"
-    },
-    "dont": {
-      "installed": "0.2.2",
       "source": "pre-existing install (reconciled by ddl init)",
       "status": "installed",
       "compatible": ">=0.0.0"
@@ -44,26 +20,20 @@
       "status": "installed",
       "compatible": ">=0.0.0"
     },
-    "incitaciones": {
-      "installed": "0.10.4",
+    "wai": {
+      "installed": "2026.10.10",
       "source": "pre-existing install (reconciled by ddl init)",
       "status": "installed",
       "compatible": ">=0.0.0"
     },
-    "kaya": {
-      "installed": "0.4.1",
+    "pretender": {
+      "installed": "0.7.0",
       "source": "pre-existing install (reconciled by ddl init)",
       "status": "installed",
       "compatible": ">=0.0.0"
     },
-    "openspec": {
-      "installed": "0.19.0",
-      "source": "pre-existing install (reconciled by ddl init)",
-      "status": "installed",
-      "compatible": ">=0.0.0"
-    },
-    "bajan": {
-      "installed": "0.4.0",
+    "heaven": {
+      "installed": "0.1.0",
       "source": "pre-existing install (reconciled by ddl init)",
       "status": "installed",
       "compatible": ">=0.0.0"
@@ -74,8 +44,8 @@
       "status": "installed",
       "compatible": ">=0.0.0"
     },
-    "funkalization": {
-      "installed": "0.1.0",
+    "dont": {
+      "installed": "0.2.2",
       "source": "pre-existing install (reconciled by ddl init)",
       "status": "installed",
       "compatible": ">=0.0.0"
@@ -92,14 +62,50 @@
       "status": "installed",
       "compatible": ">=0.0.0"
     },
-    "pretender": {
-      "installed": "0.7.0",
+    "incitaciones": {
+      "installed": "0.10.4",
+      "source": "pre-existing install (reconciled by ddl init)",
+      "status": "installed",
+      "compatible": ">=0.0.0"
+    },
+    "funkalization": {
+      "installed": "0.1.0",
       "source": "pre-existing install (reconciled by ddl init)",
       "status": "installed",
       "compatible": ">=0.0.0"
     },
     "testaruda": {
       "installed": "0.5.3",
+      "source": "pre-existing install (reconciled by ddl init)",
+      "status": "installed",
+      "compatible": ">=0.0.0"
+    },
+    "bajan": {
+      "installed": "0.4.0",
+      "source": "pre-existing install (reconciled by ddl init)",
+      "status": "installed",
+      "compatible": ">=0.0.0"
+    },
+    "openspec": {
+      "installed": "0.19.0",
+      "source": "pre-existing install (reconciled by ddl init)",
+      "status": "installed",
+      "compatible": ">=0.0.0"
+    },
+    "turu": {
+      "installed": "0.10.0",
+      "source": "pre-existing install (reconciled by ddl init)",
+      "status": "installed",
+      "compatible": ">=0.0.0"
+    },
+    "sad": {
+      "installed": "0.2.0",
+      "source": "pre-existing install (reconciled by ddl init)",
+      "status": "installed",
+      "compatible": ">=0.0.0"
+    },
+    "kaya": {
+      "installed": "0.4.1",
       "source": "pre-existing install (reconciled by ddl init)",
       "status": "installed",
       "compatible": ">=0.0.0"
