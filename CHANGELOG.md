@@ -1,5 +1,20 @@
 # Changelog
 
+## [0.5.0] — 2026-12-29
+
+### Added
+- **`dont agents-doc`**: prints the static version-locked agent guide
+  (trigger line + always-on rules + command orientation) per the fleet's
+  agents-doc contract (genesis-ucv8) — `ddl agents sync` captures it into
+  `.ddl/agents/dont.md` and re-homes the DONT root block onto its `always`
+  section.
+
+### Fixed
+- Pre-commit gates run sequentially: `ddl-brief-drift` snapshots the
+  working tree before and after its render, so a concurrent gate writing
+  the tree (genesis-ga01 race class) tripped its guard spuriously.
+  `ddl-close-evidence` now runs after `ddl-brief-drift`.
+
 ## [0.4.2] — 2026-11-16
 
 ### Fixed
