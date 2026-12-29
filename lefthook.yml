@@ -1,5 +1,7 @@
+# Sequential (genesis-ga01): brief-drift snapshots the working tree before
+# and after its render; a concurrent gate writing the tree trips its guard.
 pre-commit:
-  parallel: true
+  parallel: false
   commands:
 # sad:managed:start
     sad-check:
@@ -12,22 +14,6 @@ pre-commit:
       run: scripts/pretender-gate
     ddl-spk-lint:
       run: spk lint openspec
-    ddl-close-evidence:
-      run: |
-        set -eu
-        # The scan must see the POST-export index (DDL-c0a9.12): lefthook gives no
-        # ordering guarantee under `parallel: true` (`priority` only orders when
-        # `parallel: false` or `piped: true`), so the gate re-exports itself.
-        if git ls-files --error-unmatch -- .beads/issues.jsonl >/dev/null 2>&1; then
-          if command -v bd >/dev/null 2>&1; then
-            if bd export -o .beads/issues.jsonl 2>/dev/null; then
-              git add -f .beads/issues.jsonl 2>/dev/null || echo "close-evidence: could not stage the refreshed export — gating the index as-is" >&2
-            else
-              echo "close-evidence: bd export failed — gating the staged export as-is" >&2
-            fi
-          fi
-        fi
-        ddl gates close-evidence --staged
     ddl-brief-drift:
       run: |
         set -eu
@@ -111,6 +97,23 @@ pre-commit:
           exit 1
         fi
         echo "brief-drift: $md and $json match a fresh render at $as_of"
+    # Runs AFTER ddl-brief-drift: the re-export here writes the working tree,
+    # and brief-drift's tree guard would otherwise trip on it (genesis-ga01,
+    # sequential form). The scan must still see the POST-export index
+    # (DDL-c0a9.12), hence its self-export.
+    ddl-close-evidence:
+      run: |
+        set -eu
+        if git ls-files --error-unmatch -- .beads/issues.jsonl >/dev/null 2>&1; then
+          if command -v bd >/dev/null 2>&1; then
+            if bd export -o .beads/issues.jsonl 2>/dev/null; then
+              git add -f .beads/issues.jsonl 2>/dev/null || echo "close-evidence: could not stage the refreshed export — gating the index as-is" >&2
+            else
+              echo "close-evidence: bd export failed — gating the staged export as-is" >&2
+            fi
+          fi
+        fi
+        ddl gates close-evidence --staged
     # ddl:managed:end (pre-commit)
 # ah:managed:start
     ah-check:

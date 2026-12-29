@@ -52,6 +52,13 @@ pub mod config;
 /// fields so callers can handle success and error uniformly.
 pub mod envelope;
 
+/// Static agent guide served by `dont agents-doc`.
+///
+/// The guide is version-matched: `ddl agents sync` captures it per dont
+/// version and copies the `<!-- always -->` section verbatim into the root
+/// agent block.
+pub mod agents_doc;
+
 /// Low-level filesystem helpers.
 ///
 /// Currently exposes [`write_restricted`](fs_util::write_restricted), which

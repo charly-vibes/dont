@@ -421,6 +421,9 @@ checks are not yet implemented. File and git locators are fully checked.")]
   dont prime")]
     Prime,
 
+    /// Print the dont agent guide for ddl's progressive agent docs.
+    AgentsDoc,
+
     /// Report project diagnostics and optionally repair managed docs.
     #[command(after_help = "Examples:
   dont doctor
@@ -3613,6 +3616,7 @@ const DONT_COMMANDS: &[&str] = &[
     "why",
     "verify-evidence",
     "prime",
+    "agents-doc",
     "doctor",
     "list",
     "vocab",
@@ -4837,6 +4841,10 @@ fn main() {
                 }],
             );
             emit_json(&env);
+        }
+
+        Command::AgentsDoc => {
+            print!("{}", dont::agents_doc::GUIDE);
         }
 
         Command::Prime => {

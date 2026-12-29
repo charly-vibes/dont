@@ -10,40 +10,15 @@ none
 
 ## In flight
 
-- dont-b95h — Implement Hegel property tests (status: open; priority: 1; age: 29d; blocked by: dont-prqg)
-- dont-gwx9 — Adopt kaya: research record as the single source of truth (status: open; priority: 1; age: 20d)
-- dont-gwx9.1 — Bootstrap kaya record: inventory, seed, capture recipe, kaya check green locally (status: open; priority: 1; age: 20d)
-- dont-gwx9.5 — kaya record gates: hooks, CI parity, record-lag (status: open; priority: 1; age: 20d; blocked by: dont-gwx9.1)
-- dont-gwx9.6 — kaya publication: generated dossier in docs + link check (status: open; priority: 1; age: 20d; blocked by: dont-gwx9.5)
-- dont-gwx9.7 — kaya SSOT cutover: versions.ddl.toml pin + duplicate-doc retirement (status: open; priority: 1; age: 20d; blocked by: dont-gwx9.6)
-- dont-k55o — P1: Upgrade value proposition to falsifiable VP in README, AGENTS.md, openspec (status: in_progress; priority: 1; age: 18d)
-- dont-mpr7 — docs: apply README front-door standard v0.4 (§5.1) (status: open; priority: 1; age: 29d)
-- dont-pnx — Implement Core MCP Server Mode (status: open; priority: 1; age: 221d)
-- dont-prqg — Research: Hegel property-based testing plan (antithesis-research) (status: open; priority: 1; age: 29d)
-- dont-0u0 — Implement dont prime session-start orientation (status: open; priority: 2; age: 224d)
-- dont-0x6t — adoption: genesis provenance footer + ManagedBlockDrift drift lint (status: open; priority: 2; age: 75d)
-- dont-137 — Implement dont import obo adapter (status: open; priority: 2; age: 224d; blocked by: dont-3ul)
-- dont-1hc — Implement dont import linkml adapter (status: open; priority: 2; age: 224d; blocked by: dont-3ul)
-- dont-2nu — Implement dont import ttl adapter (status: open; priority: 2; age: 224d; blocked by: dont-3ul)
-(65 more omitted)
+none
 
 ## Blocked / waiting
 
-- dont-b95h — Implement Hegel property tests (status: open; priority: 1; age: 29d; blocked by: dont-prqg)
-- dont-gwx9.5 — kaya record gates: hooks, CI parity, record-lag (status: open; priority: 1; age: 20d; blocked by: dont-gwx9.1)
-- dont-gwx9.6 — kaya publication: generated dossier in docs + link check (status: open; priority: 1; age: 20d; blocked by: dont-gwx9.5)
-- dont-gwx9.7 — kaya SSOT cutover: versions.ddl.toml pin + duplicate-doc retirement (status: open; priority: 1; age: 20d; blocked by: dont-gwx9.6)
-- dont-137 — Implement dont import obo adapter (status: open; priority: 2; age: 224d; blocked by: dont-3ul)
-(11 more omitted)
+none
 
 ## Next / ready
 
-- dont-gwx9 — Adopt kaya: research record as the single source of truth (status: open; priority: 1; age: 20d)
-- dont-gwx9.1 — Bootstrap kaya record: inventory, seed, capture recipe, kaya check green locally (status: open; priority: 1; age: 20d)
-- dont-mpr7 — docs: apply README front-door standard v0.4 (§5.1) (status: open; priority: 1; age: 29d)
-- dont-pnx — Implement Core MCP Server Mode (status: open; priority: 1; age: 221d)
-- dont-prqg — Research: Hegel property-based testing plan (antithesis-research) (status: open; priority: 1; age: 29d)
-(55 more omitted)
+none
 
 ## Parked
 
@@ -55,28 +30,28 @@ none
 
 ## Recent
 
-- 9282af884f596a705aaec68178669c2a93a1e185 deps: relock ddl 0.14.3 - npm bin wrapper exec-stub fix (DULCE-DE-LECHE v0.14.3) (2026-12-15T15:23:39Z)
-- 0cd27401bf526235e2d6e9d9f2a93c8e718d8f87 ci: drop stale rust-cache ddl that shadows the bootstrapped 0.14.2 (DDL-5f0m) (2026-12-15T14:38:37Z)
-- 5f46c137208b264f5d7f1786434cad3d922c1c98 chore: declare the tool environment and convert CI to the lock (DDL-5f0m) (2026-12-15T14:34:20Z)
-- d8b1ae5f3c9c9b220c836a67fd811d6356806447 lint: exclude .beads generated export from typos (dont-67jk) — machine IDs ('dont-39ot') are not prose and block every dep bump (2026-12-03T21:56:01Z)
-- 7d435d04710fc77299092fbe1572b154734f491f deps: genesis-vibes 0.17 — NotApplicable arm in doctor dashboard bridge (lint hook false-positives on .beads/issues.jsonl machine IDs — filed dont-lint-exclude follow-up) (2026-12-03T21:43:41Z)
+- b6046505c7d07b4602e93588d1ff931d4d04c270 chore: micro-pass - bajan 0.4.2 (provenance), ddl 0.15.1, bootstrap bump (2026-12-15T20:04:43Z)
+- 47ff31f8e3391874a0debc6a9d580115b731db93 wip: fleet pass edits (2026-12-15T18:48:28Z)
+- d53dd6fde670325e8ee9409005c59f8d471d3fa7 Merge pull request #45 from charly-vibes/feat/ddl-yo1a-arming (2026-12-15T17:22:13Z)
+- e2d0fc2a96105f4bb979a800dc4eb8d31a2b5238 chore: arm ddl gates (DDL-yo1a) (2026-12-15T17:08:59Z)
+- e08e1c2cdf4ca1a1a6527617cfe5e0c250697272 fix: pre-existing chain failures blocking arming (DDL-yo1a) (2026-12-15T17:08:43Z)
 (195 more omitted)
 
 ## Health + confidence
 
-Health: **amber** — basis: signals — owner: none — reason: orphan_commits: 4 commits in the 14-day window link no tracker id or open work-item path: 0cd27401bf526235e2d6e9d9f2a93c8e718d8f87 (ci: drop stale rust-cache ddl that shadows the bootstrapped 0.14.2 (DDL-5f0m)); 5f46c137208b264f5d7f1786434cad3d922c1c98 (chore: declare the tool environment and convert CI to the lock (DDL-5f0m)); 90f892ce3cf92e60d9ad260a393e3dc171fef39c (adoption: ddl 0.12.0 init --gates — armed pre-commit gates, canonical beads-semantics block, ticket-schema validation, status record + brief renders (DDL-44k)); 9282af884f596a705aaec68178669c2a93a1e185 (deps: relock ddl 0.14.3 - npm bin wrapper exec-stub fix (DULCE-DE-LECHE v0.14.3))
-- signal: orphan commits — 4 commits in the 14-day window link no tracker id or open work-item path: 0cd27401bf526235e2d6e9d9f2a93c8e718d8f87 (ci: drop stale rust-cache ddl that shadows the bootstrapped 0.14.2 (DDL-5f0m)); 5f46c137208b264f5d7f1786434cad3d922c1c98 (chore: declare the tool environment and convert CI to the lock (DDL-5f0m)); 90f892ce3cf92e60d9ad260a393e3dc171fef39c (adoption: ddl 0.12.0 init --gates — armed pre-commit gates, canonical beads-semantics block, ticket-schema validation, status record + brief renders (DDL-44k)); 9282af884f596a705aaec68178669c2a93a1e185 (deps: relock ddl 0.14.3 - npm bin wrapper exec-stub fix (DULCE-DE-LECHE v0.14.3))
+Health: **amber** — basis: signals — owner: none — reason: orphan_commits: 9 commits in the 14-day window link no tracker id or open work-item path: 0cd27401bf526235e2d6e9d9f2a93c8e718d8f87 (ci: drop stale rust-cache ddl that shadows the bootstrapped 0.14.2 (DDL-5f0m)); 47ff31f8e3391874a0debc6a9d580115b731db93 (wip: fleet pass edits); 573bb052a27f624f6f7d88f85d05a1ab4a3e2681 (Merge pull request #44 from charly-vibes/feat/ddl-5f0m-env-rollout); 5f46c137208b264f5d7f1786434cad3d922c1c98 (chore: declare the tool environment and convert CI to the lock (DDL-5f0m)); 9282af884f596a705aaec68178669c2a93a1e185 (deps: relock ddl 0.14.3 - npm bin wrapper exec-stub fix (DULCE-DE-LECHE v0.14.3)); b6046505c7d07b4602e93588d1ff931d4d04c270 (chore: micro-pass - bajan 0.4.2 (provenance), ddl 0.15.1, bootstrap bump); d53dd6fde670325e8ee9409005c59f8d471d3fa7 (Merge pull request #45 from charly-vibes/feat/ddl-yo1a-arming); e08e1c2cdf4ca1a1a6527617cfe5e0c250697272 (fix: pre-existing chain failures blocking arming (DDL-yo1a)); e2d0fc2a96105f4bb979a800dc4eb8d31a2b5238 (chore: arm ddl gates (DDL-yo1a))
+- signal: orphan commits — 9 commits in the 14-day window link no tracker id or open work-item path: 0cd27401bf526235e2d6e9d9f2a93c8e718d8f87 (ci: drop stale rust-cache ddl that shadows the bootstrapped 0.14.2 (DDL-5f0m)); 47ff31f8e3391874a0debc6a9d580115b731db93 (wip: fleet pass edits); 573bb052a27f624f6f7d88f85d05a1ab4a3e2681 (Merge pull request #44 from charly-vibes/feat/ddl-5f0m-env-rollout); 5f46c137208b264f5d7f1786434cad3d922c1c98 (chore: declare the tool environment and convert CI to the lock (DDL-5f0m)); 9282af884f596a705aaec68178669c2a93a1e185 (deps: relock ddl 0.14.3 - npm bin wrapper exec-stub fix (DULCE-DE-LECHE v0.14.3)); b6046505c7d07b4602e93588d1ff931d4d04c270 (chore: micro-pass - bajan 0.4.2 (provenance), ddl 0.15.1, bootstrap bump); d53dd6fde670325e8ee9409005c59f8d471d3fa7 (Merge pull request #45 from charly-vibes/feat/ddl-yo1a-arming); e08e1c2cdf4ca1a1a6527617cfe5e0c250697272 (fix: pre-existing chain failures blocking arming (DDL-yo1a)); e2d0fc2a96105f4bb979a800dc4eb8d31a2b5238 (chore: arm ddl gates (DDL-yo1a))
 
 ## Sources & freshness
 
 | source | status | observed_at | staleness | detail |
 | --- | --- | --- | --- | --- |
-| beads | present | 2026-12-15T17:04:06Z | fresh | none |
-| git | present | 2026-12-15T15:23:39Z | fresh | none |
+| beads | present | 2026-12-29T20:57:13Z | fresh | none |
+| git | present | 2026-12-15T20:04:43Z | stale | none |
 | openspec | present | 2026-11-18T15:04:33Z | stale | none |
 | whisper | present | 2026-10-14T21:18:30Z | stale | none |
 | curation | present | 2026-11-18T21:12:08Z | stale | none |
 
 Curation: updated_at 2026-11-18T21:12:08Z; confirmed_at none.
 
-Freshness: generated_at 2026-12-15T17:05:19Z; per-source observed_at and staleness are listed above.
+Freshness: generated_at 2026-12-29T20:57:13Z; per-source observed_at and staleness are listed above.

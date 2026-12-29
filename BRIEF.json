@@ -5,21 +5,21 @@
   "envelope_kind": "ok",
   "data": {
     "schema_version": "brief.v1",
-    "as_of": "2026-12-15",
-    "generated_at": "2026-12-15T17:05:19.996998331Z",
+    "as_of": "2026-12-29",
+    "generated_at": "2026-12-29T20:57:13.477402798Z",
     "sources": [
       {
         "name": "beads",
         "status": "present",
-        "observed_at": "2026-12-15T17:04:06Z",
+        "observed_at": "2026-12-29T20:57:13.320118614Z",
         "staleness": "fresh",
         "detail": null
       },
       {
         "name": "git",
         "status": "present",
-        "observed_at": "2026-12-15T15:23:39Z",
-        "staleness": "fresh",
+        "observed_at": "2026-12-15T20:04:43Z",
+        "staleness": "stale",
         "detail": null
       },
       {
@@ -50,317 +50,40 @@
     },
     "purpose_lite": null,
     "focus": [],
-    "in_flight": [
-      {
-        "id": "dont-b95h",
-        "title": "Implement Hegel property tests",
-        "status": "open",
-        "priority": 1,
-        "blocked_by": [
-          "dont-prqg"
-        ],
-        "age_days": 29,
-        "reason": null,
-        "confirmed_at": null
-      },
-      {
-        "id": "dont-gwx9",
-        "title": "Adopt kaya: research record as the single source of truth",
-        "status": "open",
-        "priority": 1,
-        "blocked_by": [],
-        "age_days": 20,
-        "reason": null,
-        "confirmed_at": null
-      },
-      {
-        "id": "dont-gwx9.1",
-        "title": "Bootstrap kaya record: inventory, seed, capture recipe, kaya check green locally",
-        "status": "open",
-        "priority": 1,
-        "blocked_by": [],
-        "age_days": 20,
-        "reason": null,
-        "confirmed_at": null
-      },
-      {
-        "id": "dont-gwx9.5",
-        "title": "kaya record gates: hooks, CI parity, record-lag",
-        "status": "open",
-        "priority": 1,
-        "blocked_by": [
-          "dont-gwx9.1"
-        ],
-        "age_days": 20,
-        "reason": null,
-        "confirmed_at": null
-      },
-      {
-        "id": "dont-gwx9.6",
-        "title": "kaya publication: generated dossier in docs + link check",
-        "status": "open",
-        "priority": 1,
-        "blocked_by": [
-          "dont-gwx9.5"
-        ],
-        "age_days": 20,
-        "reason": null,
-        "confirmed_at": null
-      },
-      {
-        "id": "dont-gwx9.7",
-        "title": "kaya SSOT cutover: versions.ddl.toml pin + duplicate-doc retirement",
-        "status": "open",
-        "priority": 1,
-        "blocked_by": [
-          "dont-gwx9.6"
-        ],
-        "age_days": 20,
-        "reason": null,
-        "confirmed_at": null
-      },
-      {
-        "id": "dont-k55o",
-        "title": "P1: Upgrade value proposition to falsifiable VP in README, AGENTS.md, openspec",
-        "status": "in_progress",
-        "priority": 1,
-        "blocked_by": [],
-        "age_days": 18,
-        "reason": null,
-        "confirmed_at": null
-      },
-      {
-        "id": "dont-mpr7",
-        "title": "docs: apply README front-door standard v0.4 (§5.1)",
-        "status": "open",
-        "priority": 1,
-        "blocked_by": [],
-        "age_days": 29,
-        "reason": null,
-        "confirmed_at": null
-      },
-      {
-        "id": "dont-pnx",
-        "title": "Implement Core MCP Server Mode",
-        "status": "open",
-        "priority": 1,
-        "blocked_by": [],
-        "age_days": 221,
-        "reason": null,
-        "confirmed_at": null
-      },
-      {
-        "id": "dont-prqg",
-        "title": "Research: Hegel property-based testing plan (antithesis-research)",
-        "status": "open",
-        "priority": 1,
-        "blocked_by": [],
-        "age_days": 29,
-        "reason": null,
-        "confirmed_at": null
-      },
-      {
-        "id": "dont-0u0",
-        "title": "Implement dont prime session-start orientation",
-        "status": "open",
-        "priority": 2,
-        "blocked_by": [],
-        "age_days": 224,
-        "reason": null,
-        "confirmed_at": null
-      },
-      {
-        "id": "dont-0x6t",
-        "title": "adoption: genesis provenance footer + ManagedBlockDrift drift lint",
-        "status": "open",
-        "priority": 2,
-        "blocked_by": [],
-        "age_days": 75,
-        "reason": null,
-        "confirmed_at": null
-      },
-      {
-        "id": "dont-137",
-        "title": "Implement dont import obo adapter",
-        "status": "open",
-        "priority": 2,
-        "blocked_by": [
-          "dont-3ul"
-        ],
-        "age_days": 224,
-        "reason": null,
-        "confirmed_at": null
-      },
-      {
-        "id": "dont-1hc",
-        "title": "Implement dont import linkml adapter",
-        "status": "open",
-        "priority": 2,
-        "blocked_by": [
-          "dont-3ul"
-        ],
-        "age_days": 224,
-        "reason": null,
-        "confirmed_at": null
-      },
-      {
-        "id": "dont-2nu",
-        "title": "Implement dont import ttl adapter",
-        "status": "open",
-        "priority": 2,
-        "blocked_by": [
-          "dont-3ul"
-        ],
-        "age_days": 224,
-        "reason": null,
-        "confirmed_at": null
-      }
-    ],
-    "blocked": [
-      {
-        "id": "dont-b95h",
-        "title": "Implement Hegel property tests",
-        "status": "open",
-        "priority": 1,
-        "blocked_by": [
-          "dont-prqg"
-        ],
-        "age_days": 29,
-        "reason": null,
-        "confirmed_at": null
-      },
-      {
-        "id": "dont-gwx9.5",
-        "title": "kaya record gates: hooks, CI parity, record-lag",
-        "status": "open",
-        "priority": 1,
-        "blocked_by": [
-          "dont-gwx9.1"
-        ],
-        "age_days": 20,
-        "reason": null,
-        "confirmed_at": null
-      },
-      {
-        "id": "dont-gwx9.6",
-        "title": "kaya publication: generated dossier in docs + link check",
-        "status": "open",
-        "priority": 1,
-        "blocked_by": [
-          "dont-gwx9.5"
-        ],
-        "age_days": 20,
-        "reason": null,
-        "confirmed_at": null
-      },
-      {
-        "id": "dont-gwx9.7",
-        "title": "kaya SSOT cutover: versions.ddl.toml pin + duplicate-doc retirement",
-        "status": "open",
-        "priority": 1,
-        "blocked_by": [
-          "dont-gwx9.6"
-        ],
-        "age_days": 20,
-        "reason": null,
-        "confirmed_at": null
-      },
-      {
-        "id": "dont-137",
-        "title": "Implement dont import obo adapter",
-        "status": "open",
-        "priority": 2,
-        "blocked_by": [
-          "dont-3ul"
-        ],
-        "age_days": 224,
-        "reason": null,
-        "confirmed_at": null
-      }
-    ],
-    "next": [
-      {
-        "id": "dont-gwx9",
-        "title": "Adopt kaya: research record as the single source of truth",
-        "status": "open",
-        "priority": 1,
-        "blocked_by": [],
-        "age_days": 20,
-        "reason": null,
-        "confirmed_at": null
-      },
-      {
-        "id": "dont-gwx9.1",
-        "title": "Bootstrap kaya record: inventory, seed, capture recipe, kaya check green locally",
-        "status": "open",
-        "priority": 1,
-        "blocked_by": [],
-        "age_days": 20,
-        "reason": null,
-        "confirmed_at": null
-      },
-      {
-        "id": "dont-mpr7",
-        "title": "docs: apply README front-door standard v0.4 (§5.1)",
-        "status": "open",
-        "priority": 1,
-        "blocked_by": [],
-        "age_days": 29,
-        "reason": null,
-        "confirmed_at": null
-      },
-      {
-        "id": "dont-pnx",
-        "title": "Implement Core MCP Server Mode",
-        "status": "open",
-        "priority": 1,
-        "blocked_by": [],
-        "age_days": 221,
-        "reason": null,
-        "confirmed_at": null
-      },
-      {
-        "id": "dont-prqg",
-        "title": "Research: Hegel property-based testing plan (antithesis-research)",
-        "status": "open",
-        "priority": 1,
-        "blocked_by": [],
-        "age_days": 29,
-        "reason": null,
-        "confirmed_at": null
-      }
-    ],
+    "in_flight": [],
+    "blocked": [],
+    "next": [],
     "parked": [],
     "needs_retriage": [],
     "recent": [
       {
-        "sha": "9282af884f596a705aaec68178669c2a93a1e185",
-        "committed_at": "2026-12-15T15:23:39Z",
-        "subject": "deps: relock ddl 0.14.3 - npm bin wrapper exec-stub fix (DULCE-DE-LECHE v0.14.3)",
+        "sha": "b6046505c7d07b4602e93588d1ff931d4d04c270",
+        "committed_at": "2026-12-15T20:04:43Z",
+        "subject": "chore: micro-pass - bajan 0.4.2 (provenance), ddl 0.15.1, bootstrap bump",
         "outcome": null
       },
       {
-        "sha": "0cd27401bf526235e2d6e9d9f2a93c8e718d8f87",
-        "committed_at": "2026-12-15T14:38:37Z",
-        "subject": "ci: drop stale rust-cache ddl that shadows the bootstrapped 0.14.2 (DDL-5f0m)",
+        "sha": "47ff31f8e3391874a0debc6a9d580115b731db93",
+        "committed_at": "2026-12-15T18:48:28Z",
+        "subject": "wip: fleet pass edits",
         "outcome": null
       },
       {
-        "sha": "5f46c137208b264f5d7f1786434cad3d922c1c98",
-        "committed_at": "2026-12-15T14:34:20Z",
-        "subject": "chore: declare the tool environment and convert CI to the lock (DDL-5f0m)",
+        "sha": "d53dd6fde670325e8ee9409005c59f8d471d3fa7",
+        "committed_at": "2026-12-15T17:22:13Z",
+        "subject": "Merge pull request #45 from charly-vibes/feat/ddl-yo1a-arming",
         "outcome": null
       },
       {
-        "sha": "d8b1ae5f3c9c9b220c836a67fd811d6356806447",
-        "committed_at": "2026-12-03T21:56:01Z",
-        "subject": "lint: exclude .beads generated export from typos (dont-67jk) — machine IDs ('dont-39ot') are not prose and block every dep bump",
+        "sha": "e2d0fc2a96105f4bb979a800dc4eb8d31a2b5238",
+        "committed_at": "2026-12-15T17:08:59Z",
+        "subject": "chore: arm ddl gates (DDL-yo1a)",
         "outcome": null
       },
       {
-        "sha": "7d435d04710fc77299092fbe1572b154734f491f",
-        "committed_at": "2026-12-03T21:43:41Z",
-        "subject": "deps: genesis-vibes 0.17 — NotApplicable arm in doctor dashboard bridge (lint hook false-positives on .beads/issues.jsonl machine IDs — filed dont-lint-exclude follow-up)",
+        "sha": "e08e1c2cdf4ca1a1a6527617cfe5e0c250697272",
+        "committed_at": "2026-12-15T17:08:43Z",
+        "subject": "fix: pre-existing chain failures blocking arming (DDL-yo1a)",
         "outcome": null
       }
     ],
@@ -370,23 +93,20 @@
       "signals": [
         {
           "kind": "orphan_commits",
-          "reason": "4 commits in the 14-day window link no tracker id or open work-item path: 0cd27401bf526235e2d6e9d9f2a93c8e718d8f87 (ci: drop stale rust-cache ddl that shadows the bootstrapped 0.14.2 (DDL-5f0m)); 5f46c137208b264f5d7f1786434cad3d922c1c98 (chore: declare the tool environment and convert CI to the lock (DDL-5f0m)); 90f892ce3cf92e60d9ad260a393e3dc171fef39c (adoption: ddl 0.12.0 init --gates — armed pre-commit gates, canonical beads-semantics block, ticket-schema validation, status record + brief renders (DDL-44k)); 9282af884f596a705aaec68178669c2a93a1e185 (deps: relock ddl 0.14.3 - npm bin wrapper exec-stub fix (DULCE-DE-LECHE v0.14.3))"
+          "reason": "9 commits in the 14-day window link no tracker id or open work-item path: 0cd27401bf526235e2d6e9d9f2a93c8e718d8f87 (ci: drop stale rust-cache ddl that shadows the bootstrapped 0.14.2 (DDL-5f0m)); 47ff31f8e3391874a0debc6a9d580115b731db93 (wip: fleet pass edits); 573bb052a27f624f6f7d88f85d05a1ab4a3e2681 (Merge pull request #44 from charly-vibes/feat/ddl-5f0m-env-rollout); 5f46c137208b264f5d7f1786434cad3d922c1c98 (chore: declare the tool environment and convert CI to the lock (DDL-5f0m)); 9282af884f596a705aaec68178669c2a93a1e185 (deps: relock ddl 0.14.3 - npm bin wrapper exec-stub fix (DULCE-DE-LECHE v0.14.3)); b6046505c7d07b4602e93588d1ff931d4d04c270 (chore: micro-pass - bajan 0.4.2 (provenance), ddl 0.15.1, bootstrap bump); d53dd6fde670325e8ee9409005c59f8d471d3fa7 (Merge pull request #45 from charly-vibes/feat/ddl-yo1a-arming); e08e1c2cdf4ca1a1a6527617cfe5e0c250697272 (fix: pre-existing chain failures blocking arming (DDL-yo1a)); e2d0fc2a96105f4bb979a800dc4eb8d31a2b5238 (chore: arm ddl gates (DDL-yo1a))"
         }
       ],
       "owner": null,
-      "reason": "orphan_commits: 4 commits in the 14-day window link no tracker id or open work-item path: 0cd27401bf526235e2d6e9d9f2a93c8e718d8f87 (ci: drop stale rust-cache ddl that shadows the bootstrapped 0.14.2 (DDL-5f0m)); 5f46c137208b264f5d7f1786434cad3d922c1c98 (chore: declare the tool environment and convert CI to the lock (DDL-5f0m)); 90f892ce3cf92e60d9ad260a393e3dc171fef39c (adoption: ddl 0.12.0 init --gates — armed pre-commit gates, canonical beads-semantics block, ticket-schema validation, status record + brief renders (DDL-44k)); 9282af884f596a705aaec68178669c2a93a1e185 (deps: relock ddl 0.14.3 - npm bin wrapper exec-stub fix (DULCE-DE-LECHE v0.14.3))"
+      "reason": "orphan_commits: 9 commits in the 14-day window link no tracker id or open work-item path: 0cd27401bf526235e2d6e9d9f2a93c8e718d8f87 (ci: drop stale rust-cache ddl that shadows the bootstrapped 0.14.2 (DDL-5f0m)); 47ff31f8e3391874a0debc6a9d580115b731db93 (wip: fleet pass edits); 573bb052a27f624f6f7d88f85d05a1ab4a3e2681 (Merge pull request #44 from charly-vibes/feat/ddl-5f0m-env-rollout); 5f46c137208b264f5d7f1786434cad3d922c1c98 (chore: declare the tool environment and convert CI to the lock (DDL-5f0m)); 9282af884f596a705aaec68178669c2a93a1e185 (deps: relock ddl 0.14.3 - npm bin wrapper exec-stub fix (DULCE-DE-LECHE v0.14.3)); b6046505c7d07b4602e93588d1ff931d4d04c270 (chore: micro-pass - bajan 0.4.2 (provenance), ddl 0.15.1, bootstrap bump); d53dd6fde670325e8ee9409005c59f8d471d3fa7 (Merge pull request #45 from charly-vibes/feat/ddl-yo1a-arming); e08e1c2cdf4ca1a1a6527617cfe5e0c250697272 (fix: pre-existing chain failures blocking arming (DDL-yo1a)); e2d0fc2a96105f4bb979a800dc4eb8d31a2b5238 (chore: arm ddl gates (DDL-yo1a))"
     },
     "truncation": {
       "applied": true,
       "omitted_counts": {
-        "blocked": 11,
-        "in_flight": 65,
-        "next": 55,
         "recent": 195
       }
     },
-    "head_sha": "9282af884f596a705aaec68178669c2a93a1e185",
-    "source_hash": "be8551eeff748c385c43b17060de10b49b46280ed3de424a807f2d9d9e68a21d",
+    "head_sha": "b6046505c7d07b4602e93588d1ff931d4d04c270",
+    "source_hash": "a3d49066a7479f540fa0fa45ed002f68da100e9ddb63a2a615bc9ef04fbebb8a",
     "warnings": []
   },
   "warnings": [],
